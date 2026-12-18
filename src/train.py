@@ -41,7 +41,8 @@ def main():
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--epochs", type=float, default=2)
     ap.add_argument("--lr", type=float, default=2e-4)
-    ap.add_argument("--batch", type=int, default=16)
+    ap.add_argument("--batch", type=int, default=4, help="sentences per forward pass")
+    ap.add_argument("--accum", type=int, default=4, help="forward passes per optimiser step (effective batch = batch x accum)")
     ap.add_argument("--rank", type=int, default=16)
     ap.add_argument("--max-len", type=int, default=768)
     ap.add_argument("--evals", type=int, default=8, help="validation checks per run")
@@ -67,11 +68,11 @@ def main():
         print(path, len(rows), "rows,", sum(e is None for e in enc), "too long")
         return [e for e in enc if e]
     train, val = load(a.train), load(a.val)
-    steps = max(1, int(len(train) / a.batch * a.epochs))
+    steps = max(1, int(len(train) / (a.batch * a.accum) * a.epochs)) if a.max_steps < 0 else a.max_steps
     every = max(1, steps // a.evals)
     trainer = Trainer(model=model, data_collator=collate(tok), train_dataset=train, eval_dataset=val, args=TrainingArguments(
-        output_dir=a.out + "/ckpt", seed=a.seed, num_train_epochs=a.epochs, learning_rate=a.lr, per_device_train_batch_size=a.batch,
-        per_device_eval_batch_size=2 * a.batch, warmup_steps=max(1, steps // 20), lr_scheduler_type="cosine", weight_decay=0.0, max_grad_norm=1.0,
+        output_dir=a.out + "/ckpt", seed=a.seed, num_train_epochs=a.epochs, learning_rate=a.lr, per_device_train_batch_size=a.batch, gradient_accumulation_steps=a.accum,
+        per_device_eval_batch_size=2 * a.batch, eval_accumulation_steps=None, warmup_steps=max(1, steps // 20), lr_scheduler_type="cosine", weight_decay=0.0, max_grad_norm=1.0,
         logging_steps=max(1, every // 5), eval_strategy="steps", eval_steps=every, save_strategy="steps", save_steps=every, save_total_limit=2,
         load_best_model_at_end=True, metric_for_best_model="eval_loss", greater_is_better=False, report_to="none", remove_unused_columns=False, fp16=a.fp16, bf16=False, max_steps=a.max_steps))
     start = time.time()

@@ -22,7 +22,7 @@ FP16 = '''FP16 = "--fp16" if open("logs/precision.log").read().count("NaN or inf
 print("training precision:", "float16 autocast" if FP16 else "float32")'''
 cells = [
  md("# Hindi NER as JSON: baseline, LoRA training and evaluation\nUse a T4 GPU. Each step skips work that is already done."),
- code("import os\nif not os.path.exists('hindi-ner-json'):\n    !git clone -q https://github.com/akashlamani835-web/hindi-ner-json.git\n%cd hindi-ner-json\n!git pull -q\n!pip -q install -r requirements.txt\n!mkdir -p raw && [ -f raw/hi.zip ] || curl -sL -o raw/hi.zip https://huggingface.co/datasets/ai4bharat/naamapadam/resolve/9d4f21ac57d11ed4f9ea64854fdc9f5618e61acc/data/hi_IndicNER_v1.0.zip\n!python -m pytest -q tests | tail -1\n!nvidia-smi --query-gpu=name,memory.total --format=csv"),
+ code("import os\nROOT = '/content/hindi-ner-json' if os.path.exists('/content') else '/kaggle/working/hindi-ner-json'\nif not os.path.exists(ROOT):\n    !git clone -q https://github.com/akashlamani835-web/hindi-ner-json.git {ROOT}\n%cd {ROOT}\n!git pull -q\n!pip -q install -r requirements.txt\n!mkdir -p raw && [ -f raw/hi.zip ] || curl -sL -o raw/hi.zip https://huggingface.co/datasets/ai4bharat/naamapadam/resolve/9d4f21ac57d11ed4f9ea64854fdc9f5618e61acc/data/hi_IndicNER_v1.0.zip\n!python -m pytest -q tests | tail -1\n!nvidia-smi --query-gpu=name,memory.total --format=csv"),
  code(HELP),
  md("## Precision check\nIs float16 safe for Gemma 3 on this GPU? Compares float16 GPU logits with float32 CPU logits."),
  code("if not os.path.exists('logs/precision.log'):\n    !python src/check_precision.py > logs/precision.log 2>&1\n!tail -3 logs/precision.log\n" + FP16),
