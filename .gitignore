@@ -1,7 +1,10 @@
 .venv/
 raw/
-runs/
 __pycache__/
 .pytest_cache/
 *.tgz
 smoke/
+colab_out/
+runs/*/ckpt/
+runs/*/adapter_model.safetensors
+runs/*/tokenizer.json

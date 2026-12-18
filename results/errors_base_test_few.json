@@ -1,0 +1,12 @@
+{
+ "counts": {
+  "invalid": 84,
+  "spurious": 560,
+  "missed": 580,
+  "not_copied": 343,
+  "boundary": 138,
+  "both": 46,
+  "type": 61
+ },
+ "sentences_with_mistakes": 731
+}
