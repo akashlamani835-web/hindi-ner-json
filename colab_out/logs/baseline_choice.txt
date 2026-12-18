@@ -1,0 +1,4 @@
+results/base_val_zero.jsonl strict : F1 0.0000  P 0.0000  R 0.0000  invalid 500/500
+results/base_val_zero.jsonl lenient: F1 0.2801  P 0.2782  R 0.2821  invalid 86/500
+results/base_val_few.jsonl strict : F1 0.4080  P 0.3943  R 0.4227  invalid 45/500
+results/base_val_few.jsonl lenient: F1 0.4080  P 0.3943  R 0.4227  invalid 45/500

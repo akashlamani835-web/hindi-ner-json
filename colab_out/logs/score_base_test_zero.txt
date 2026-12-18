@@ -1,0 +1,6 @@
+PER  P 0.0000  R 0.0000  F1 0.0000  (tp 0 fp 0 fn 790)
+ORG  P 0.0000  R 0.0000  F1 0.0000  (tp 0 fp 0 fn 525)
+LOC  P 0.0000  R 0.0000  F1 0.0000  (tp 0 fp 0 fn 614)
+ALL  P 0.0000  R 0.0000  F1 0.0000  (tp 0 fp 0 fn 1929)
+invalid outputs 864/867 = 99.65%
+95% bootstrap interval of overall F1: 0.0000 to 0.0000

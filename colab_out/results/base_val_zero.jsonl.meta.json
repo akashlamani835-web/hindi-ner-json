@@ -1,0 +1,18 @@
+{
+ "args": {
+  "model": "unsloth/gemma-3-1b-it",
+  "adapter": null,
+  "split": "validation",
+  "shots": 0,
+  "batch": 32,
+  "max_new": 512,
+  "limit": 500,
+  "zip": "raw/hi.zip",
+  "out": "results/base_val_zero.jsonl"
+ },
+ "rows": 500,
+ "seconds": 178.8,
+ "hit_length_limit": 0,
+ "avg_sentence_tokens": 30.09,
+ "gpu": "Tesla T4"
+}

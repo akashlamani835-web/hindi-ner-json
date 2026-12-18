@@ -1,0 +1,867 @@
+```json {"entities": [{"text": "गुजरात हाईकोर्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": " शाहरुख खान", "type": "PER"}]} ```
+```json {"entities": [{"text": "परिणीति", "type": "PER"}]} ```
+```json {"entities": [{"text": "सोशल मीडिया", "type": "ORG"}, {"text": "इंडियन फॉरेस्ट सर्विस", "type": "ORG"}, {"text": "सुशांत", "type": "PER"}, {"text": "नंदा", "type": "PER"}]} ```
+```json {"entities": [{"text": "परीक्षण", "type": "LOC"}, {"text": "के", "type": "LOC"}, {"text": "समय", "type": "LOC"}, {"text": "के", "type": "LOC"}, {"text": "प्रतिभागियों", "type": "PER"}, {"text": "और", "type": "PER"}, {"text": "हमारे", "type": "PER"}, {"text": "कलाकारों", "type": "PER"}]} ```
+```json {"entities": [{"text": "सरकार", "type": "ORG"}, {"text": "Noviembre, 2007", "type": "DATE"}, {"text": "सिंगापुर", "type": "LOC"}, {"text": "आसियान", "type": "ORG"}, {"text": "भारत", "type": "LOC"}, {"text": "पूर्व एशिया", "type": "LOC"}, {"text": "शिखर सम्मेलनों", "type": "EVENT"}]} ```
+```json {"entities": [{"text": "लुक", "type": "PER"}]} ```
+```json {"entities": [{"text": "के कार्यान्वयन", "type": "PER"}]} ```
+```json {"entities": [{"text": "यूजीओवी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "स्वधर्म", "type": "PER"}]} ```
+```json {"entities": [{"text": "चार राज्यों", "type": "LOC"}, {"text": "तमिलनाडु", "type": "LOC"}, {"text": "गुजरात", "type": "LOC"}, {"text": "आंध्र प्रदेश", "type": "LOC"}]} ```
+```json {"entities": [{"text": "वीरभद्र सिंह", "type": "PER"}]} ```
+```json {"entities": [{"text": "भारत के राष्ट्रपति", "type": "PER"}]} ```
+```json {"entities": [{"text": "यह", "type": "ORG"}, {"text": "भाषाएँ", "type": "PER"}, {"text": "विषय", "type": "PER"}, {"text": "उपकरण", "type": "PER"}, {"text": "शैक्षिक सामग्रियां", "type": "PER"}, {"text": "अलग - अलग तरीके से", "type": "PER"}, {"text": "मांग", "type": "PER"}]} ```
+```json {"entities": [{"text": "सुल्ताना", "type": "PER"}, {"text": "पंजाब सरकार", "type": "ORG"}, {"text": "केंद्रीय पर्यावरण मंत्री एवं वन मंत्रालय", "type": "ORG"}]} ```
+```json {"entities": [{"text": "शिकांग", "type": "LOC"}, {"text": "बोरोडिन", "type": "PER"}, {"text": "वाशिंगटन", "type": "LOC"}, {"text": "रूसी व्यापार संघ", "type": "ORG"}]} ```
+```json {"entities": [{"text": "विश्व", "type": "LOC"}, {"text": "सबसे", "type": "ORG"}, {"text": "बड़ी", "type": "ORG"}, {"text": "राष्ट्र", "type": "LOC"}, {"text": "निर्माण", "type": "PER"}, {"text": "डिजिटल", "type": "ORG"}, {"text": "पहल", "type": "PER"}, {"text": "स्मार्ट इंडिया", "type": "ORG"}, {"text": "हैकथन", "type": "PER"}, {"text": "2017", "type": "PER"}, {"text": "बदद", "type": "PER"}, {"text": "श्री", "type": "PER"}, {"text": "प्रकाश", "type": "PER"}anzia"]} ```
+```json {"entities": [{"text": "646 बचन सिंह बनाम पंजाब राज्य", "type": "ORG"}]} ```
+```json {"entities": [{"text": "हाफिज सईद", "type": "PER"}]} ```
+```json {"entities": [{"text": " राज्यपाल", "type": "LOC"}, {"text": "कुमारस्वामी", "type": "PER"}, {"text": "अखिल भारतीय कांग्रेस पार्टी", "type": "ORG"}, {"text": "कांग्रेस नेता", "type": "PER"}, {"text": "कांग्रेस", "type": "ORG"}, {"text": "कांग्रेस नेताओं का पत्र", "type": "ORG"}]} ```
+```json {"entities": [{"text": "एआईएफएफ", "type": "ORG"}, {"text": "पांच राज्यों", "type": "LOC"}, {"text": "दिल्ली", "type": "LOC"}, {"text": "पश्चिम बंगाल", "type": "LOC"}, {"text": "महाराष्ट्र", "type": "LOC"}, {"text": "कर्नाटक", "type": "LOC"}, {"text": "असम", "type": "LOC"}, {"text": "गोवा", "type": "LOC"}, {"text": "केरल", "type": "LOC"}, {"text": "किसी एक", "type": "LOC"}]} ```
+```json {"entities": [{"text": " सीबीआई", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सिफारिशों", "type": "ORG"}, {"text": "एफसीआईएल", "type": "ORG"}, {"text": "सिंदरी", "type": "LOC"}, {"text": "तलचर", "type": "LOC"}, {"text": "रामागुण्डम", "type": "LOC"}, {"text": "पीएसयू", "type": "ORG"}, {"text": "परिसंघ", "type": "ORG"}, {"text": "परिनियोजित आधार", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सिवानी", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सु सुप्रीम कोर्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "2015", "type": "DATE"}, {"text": "16", "type": "DATE"}, {"text": "ओवीएल", "type": "ORG"}, {"text": "2,093.50 करोड़ रुपये", "type": "MONEY"}]} ```
+```json {"entities": [{"text": "ग्राम सभा", "type": "ORG"}]} ```
+```json {"entities": [{"text": "केरल", "type": "LOC"}]} ```
+```json {"entities": [{"text": "काले", "type": "LOC"}]} ```
+```json {"entities": [{"text": "श्री रविशंकर प्रसाद", "type": "PER"}]} ```
+```json {"entities": [{"text": "किम", "type": "PER"}]} ```
+```json {"entities": [{"text": "कोलकाता", "type": "LOC"}]} ```
+```json {"entities": [{"text": "नेस्डैक", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सीएसएल", "type": "ORG"}, {"text": "यूएससी", "type": "ORG"}, {"text": "उच्च गति के जहाज", "type": "PER"}, {"text": "नदी", "type": "LOC"}, {"text": "समुद्र", "type": "LOC"}, {"text": "कार्गो जहाज", "type": "PER"}, {"text": "यात्री जहाज", "type": "PER"}, {"text": "ड्रेजर", "type": "ORG"}, {"text": "अंतर्देशीय जलमार्ग", "type": "LOC"}, {"text": "तटीय जहाजरानी", "type": "LOC"}]} ```
+```json {"entities": [{"text": "अनु मलिक", "type": "PER"}]} ```
+```json {"entities": [{"text": "Hyderabad", "type": "LOC"}, {"text": "international airport", "type": "ORG"}, {"text": "female कर्मी", "type": "PER"}, {"text": "two individuals", "type": "PER"}, {"text": "cased", "type": "VERB"}]} ```
+```json {"entities": [{"text": "तीन महीने", "type": "LOC"}, {"text": "पहले", "type": "LOC"}, {"text": "भारत में", "type": "LOC"}, {"text": "एक भी", "type": "PER"}]} ```
+```json {"entities": [{"text": "राज्य", "type": "LOC"}, {"text": "पुलिस प्रमुख", "type": "PER"}, {"text": "लोकनाथ बेहरा", "type": "PER"}]} ```
+```json {"entities": [{"text": "अदालत", "type": "ORG"}]} ```
+```json {"entities": [{"text": "उन्होंने", "type": "PER"}, {"text": "यह भी कहा कि", "type": "ORG"}, {"text": "नए हथियार और", "type": "ORG"}, {"text": "उच्च तकनीकी उपकरणों को", "type": "ORG"}, {"text": "शामिल करने के साथ", "type": "ORG"}, {"text": "हर गुजरते दिन के साथ", "type": "PER"}, {"text": "भारतीय सेना की क्षमता और", "type": "ORG"}, {"text": "घातकता लगातार बढ़ रही थी", "type": "PER"}]} ```
+```json {"entities": [{"text": "सौर", "type": "LOC"}, {"text": "जल", "type": "LOC"}, {"text": "पम्प", "type": "ORG"}]} ```
+```json {"entities": [   {     "text": "वेबिनार",     "type": "ORG"   },   {     "text": "भारतीय रक्षा कंपनियों",     "type": "PER"   },   {     "text": "अशोक लीलैंड",     "type": "ORG"   },   {     "text": "बीईएमएल",     "type": "ORG"   },   {     "text": "भारत इलेक्ट्रोनिक्स लिमिटेड",     "type": "ORG"   },   {     "text": "हिंदुस्तान एयरोनोटिक्स लिमिटेड",     "type": "ORG"   },   {     "text": "एल एंड टी डिफेंस",     "type": "ORG"   },   {     "text": "महिमांद्रा डिफेंस सिस्टम लिमिटेड",     "type": "ORG"   },   {     "text": "एमकेयू लिमिटेड",     "type": "ORG"   },   {     "text": "ओएफबी",     "type": "ORG"   },   {     "text": "एसएसएस स्प्रिंग्स",     "type": "ORG"   },   {     "text": "टॉक प्रो रेडियोज़",     "type": "ORG"   },   {     "text": "टाटा एडवांस सिस्टम लिमिटेड",     "type": "ORG"   },   {     "text": "यमन टेक्नोलॉजिज़ प्राइवेट लिमिटेड",     "type": "ORG"   } ]} ```
+```json {"entities": [{"text": "और", "type": "ORG"}, {"text": "वह", "type": "PER"}, {"text": "मुक्त हो जाएगा", "type": "VERB"}]} ```
+```json {"entities": [{"text": "पर्यटन", "type": "LOC"}, {"text": "व्यापार", "type": "ORG"}, {"text": "यात्रा", "type": "LOC"}, {"text": "भारत", "type": "LOC"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "उप उपराष्ट्रपति", "type": "PER"}, {"text": "श्री एम . वेंकैया नायडू", "type": "PER"}, {"text": "लोगों से", "type": "PER"}, {"text": "अपने प्रतिनिधियों और सरकारों का", "type": "PER"}, {"text": "उनके प्रदर्शन के आधार पर", "type": "PER"}, {"text": "चुनाव करने की", "type": "PER"}]} ```
+```json {"entities": [{"text": "वह", "type": "PER"}, {"text": "बॉक्स", "type": "LOC"}, {"text": "संगठन", "type": "ORG"}, {"text": "बाहर", "type": "LOC"}, {"text": "तकनीक", "type": "TECH"}]} ```
+```json {"entities": [{"text": "करण पटेल", "type": "PER"}]} ```
+```json {"entities": [{"text": " मोदी", "type": "PER"}, {"text": "जम्मू", "type": "LOC"}, {"text": "एम्स", "type": "ORG"}, {"text": "आईएम", "type": "ORG"}, {"text": "आईआयसीटी", "type": "ORG"}, {"text": "जम्मू - अखनूर रोड", "type": "LOC"}, {"text": "शाहपुरकंडी रोड", "type": "LOC"}, {"text": "सुंदरबनी कॉलेज", "type": "ORG"}, {"text": "आईएमसी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सुगी देवी", "type": "PER"}]} ```
+```json {"entities": [{"text": "तो", "type": "LOC"}], "entities": [{"text": "थर्ड अंपायर", "type": "PER"}, {"text": "कुमार धर्मसेना", "type": "PER"}]} ```
+```json {"entities": [{"text": "मिथकों की कहानियों के अनुसार", "type": "ORG"}, {"text": "ब्रह्मा", "type": "PER"}, {"text": "एक विशाल यज्ञ", "type": "PER"}, {"text": "कुरुक्षेत्र की भूमि", "type": "LOC"}, {"text": "ब्रह्माण्ड", "type": "PER"}]} ```
+```json {"entities": [{"text": "कम ब्याज दर", "type": "PER"}]} ```
+```json {"entities": [{"text": "बैठक", "type": "LOC"}, {"text": "भाग लेने वालों", "type": "PER"}, {"text": "क्षेत्रीय शांति एवं प्रगति", "type": "LOC"}, {"text": "जम्मू - कश्मीर", "type": "LOC"}, {"text": "सभी लंबित मुद्दों", "type": "LOC"}]} ```
+```json {"entities": [{"text": "गांधी", "type": "PER"}]} ```
+```json {"entities": [{"text": "आप", "type": "PER"}]} ```
+```json {"entities": [{"text": "लोकसभा", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "भारत निर्यात सब्सिडियों का बड़ा उपयोगकर्ता देश नहीं है", "type": "PER"}, {"text": "विश्व व्यापार संगठन ( डब्ल्यूटीओ )", "type": "ORG"}]} ```
+```json {"entities": [{"text": "फिल्म", "type": "PER"}, {"text": "अयान मुखर्जी", "type": "ORG"}, {"text": "ने", "type": "PER"}, {"text": "निर्देशित की है", "type": "PER"}]} ```
+```json {"entities": [{"text": "वैज्ञानिक", "type": "PER"}, {"text": "तकनीकी पत्रिकाओं में", "type": "LOC"}, {"text": "विज्ञापन के माध्यम से", "type": "ORG"}, {"text": "प्रस्ताव को सुलझाने", "type": "PER"}, {"text": "वेबसाइट पर", "type": "LOC"}, {"text": "प्रस्ताव के लिए", "type": "PER"}]} ```
+```json {"entities": [{"text": "बीएसपी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "बंगाल", "type": "LOC"}]} ```
+```json {"entities": [{"text": "शहर", "type": "LOC"}, {"text": "तीन", "type": "PER"}, {"text": "ओर", "type": "LOC"}, {"text": "मिण्टडू नदी", "type": "LOC"}, {"text": "पठार", "type": "LOC"}, {"text": "दक्षिणी", "type": "PER"}, {"text": "भारत", "type": "LOC"}, {"text": "बांग्लादेश सीमा", "type": "LOC"}, {"text": "लगभग", "type": "PER"}, {"text": "५० किमी", "type": "LOC"}, {"text": "दूर"}]} ```
+```json {"entities": [{"text": "भाजपा", "type": "ORG"}, {"text": "हंसराज हंस", "type": "PER"}]} ```
+```json {"entities": [{"text": "मूरे", "type": "PER"}, {"text": "गदसडेन", "type": "LOC"}, {"text": "ईश्वर की इच्छा", "type": "PER"}]} ```
+```json {"entities": [{"text": "रजनीकांत", "type": "PER"}, {"text": "मिशरा", "type": "PER"}, {"text": "बलों", "type": "ORG"}, {"text": "डोकलाम", "type": "ORG"}, {"text": "विवाद", "type": "ORG"}, {"text": "एसएसबी", "type": "ORG"}, {"text": "भारत", "type": "LOC"}, {"text": "भूटान", "type": "LOC"}, {"text": "सीमा", "type": "LOC"}]} ```
+```json {"entities": [{"text": "मोदी", "type": "ORG"}, {"text": "नीतीश", "type": "PER"}, {"text": "मीडिया", "type": "ORG"}, {"text": "कृषि कानूनों", "type": "LOC"}]} ```
+```json {"entities": [{"text": "इसन्राइली प्रधानमंत्री बेंजामिन नेत्नयाहू", "type": "PER"}]} ```
+```json {"entities": [{"text": "श्री प्रणब मुखर्जी", "type": "PER"}]} ```
+```json {"entities": [{"text": "उच्च प्रवाह दर", "type": "PER"}, {"text": "आर्सेनिक", "type": "LOC"}, {"text": "फ्लोराइड", "type": "LOC"}, {"text": "जल संसाधनों", "type": "LOC"}, {"text": "शुद्धिकरण", "type": "PER"}, {"text": "प्रबंधन", "type": "PER"}, {"text": "शहरी और ग्रामीण दोनों परिदृश्यों में", "type": "LOC"}]} ```
+```json {"entities": [{"text": "केरल", "type": "LOC"}, {"text": "अंडमान द्वीपसमूह", "type": "LOC"}]} ```
+```json {"entities": [{"text": "विजय सिंह", "type": "PER"}]} ```
+```json {"entities": [{"text": "पूर्वी गोदावरी जिला पुलिस अधीक्षक", "type": "ORG"}]} ```
+```json {"entities": [{"text": " पीठ ने कहा", "type": "PER"}]} ```
+```json {"entities": [{"text": "आप", "type": "PER"}, {"text": "बीमा पालिसी", "type": "ORG"}, {"text": "चेहरे हैं", "type": "VERB"}, {"text": "आप", "type": "PER"}, {"text": "निजी कंपनी के पास जाते हैं", "type": "LOC"}]} ```
+```json {"entities": [{"text": "शोनाली", "type": "LOC"}, {"text": "बोस", "type": "PER"}, {"text": "नीलेश", "type": "PER"}]} ```
+```json {"entities": [{"text": "शारीरिक कष्ट", "type": "PER"}]} ```
+```json {"entities": [{"text": "अमेरिका", "type": "LOC"}, {"text": "राष्ट्रपति", "type": "PER"}, {"text": "डोनल्ड ट्रंप", "type": "PER"}, {"text": "कनाडा", "type": "LOC"}, {"text": "प्रधानमंत्री", "type": "PER"}]} ```
+```json {"entities": [{"text": "प्रिच्चिया गांधी", "type": "PER"}, {"text": "वरुण गांधी", "type": "PER"}, {"text": "भारत", "type": "LOC"}]} ```
+```json {"entities": [{"text": "बैंक", "type": "ORG"}]} ```
+```json {"entities": [{"text": "मास्ट्रो", "type": "LOC"}, {"text": "डेबिट कार्ड", "type": "ORG"}, {"text": "बैंक", "type": "ORG"}, {"text": "किसी भी शाखा से", "type": "LOC"}, {"text": "ईएमवी चिप आधारित", "type": "PER"}, {"text": "नए डेबिट कार्ड", "type": "ORG"}]} ```
+```json {"entities": [{"text": "एडीजी सुरक्षा", "type": "ORG"}]} ```
+```json {"entities": [{"text": "टीएस", "type": "ORG"}, {"text": "आईएसआईएस", "type": "ORG"}, {"text": "टीएस ने", "type": "PER"}, {"text": "आईएसआईएस के", "type": "PER"}, {"text": "तर्ज पर", "type": "PER"}, {"text": "बनाए जा रहे", "type": "PER"}, {"text": "मॉड्यूल", "type": "PER"}]} ```
+```json {"entities": [{"text": " सूरक्षाबलों", "type": "ORG"}]} ```
+```json {"entities": [{"text": "जनवरी", "type": "DATE"}, {"text": "2018", "type": "DATE"}, {"text": "राष्ट्रीय पोषण मिशन", "type": "ORG"}]} ```
+```json {"entities": [{"text": "बगदाद", "type": "LOC"}]} ```
+```json {"entities": [{"text": "एम वेंकैया", "type": "PER"}, {"text": "पंजाब", "type": "LOC"}, {"text": "गुरदासपुर जिला", "type": "LOC"}, {"text": "26 नवंबर", "type": "DATE"}]} ```
+```json {"entities": [{"text": "कांग्रेस", "type": "ORG"}, {"text": "कल्कीपीठ", "type": "ORG"}, {"text": "आचार्य प्रमोद कृष्णम", "type": "PER"}]} ```
+```json {"entities": [{"text": "भगवान शिव", "type": "PER"}, {"text": "सावन", "type": "MONTH"}]} ```
+```json {"entities": [{"text": "टॉल्मी", "type": "PER"}]} ```
+```json {"entities": [{"text": "रेल मंत्रालय", "type": "ORG"}]} ```
+```json {"entities": [{"text": "कंपनी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "बाल", "type": "LOC"}, {"text": "विश्लेषण", "type": "PER"}, {"text": "मानव", "type": "PER"}, {"text": "तुलनात्मक", "type": "PER"}, {"text": "शारीरिक रचना", "type": "LOC"}, {"text": "विशेषज्ञ प्रोफ़ेसर", "type": "PER"}, {"text": "फ्रेडरिक वूड", "type": "PER"}]} ```
+```json {"entities": [{"text": "ब्रिटिश पुस्ताकलय", "type": "ORG"}, {"text": "लंदन - पश्चिमी चित्र", "type": "LOC"}, {"text": "जॉनसन की एल्बम", "type": "ORG"}, {"text": "प्राकृतिक इतिहास चित्र", "type": "LOC"}, {"text": "भारतीय लघु चित्रकला", "type": "LOC"}, {"text": "ओरिएंटल संग्रह", "type": "LOC"}]} ```
+```json {"entities": [{"text": "पंजाब", "type": "LOC"}, {"text": "आदमपुर", "type": "LOC"}, {"text": "सबसे ठंडा", "type": "PER"}]} ```
+```json {"entities": [{"text": "मीडियाटेक", "type": "ORG"}]} ```
+```json {"entities": [{"text": "एंडर", "type": "PER"}]} ```
+```json {"entities": [{"text": "भगवान शिव", "type": "PER"}]} ```
+```json {"entities": [{"text": "की", "type": "ORG"}, {"text": "जांच", "type": "PER"}, {"text": "की", "type": "ORG"}, {"text": "जा रही", "type": "PER"}]} ```
+```json {"entities": [{"text": "इन तीनों परियोजनाओं", "type": "ORG"}, {"text": "वर्ष 2008", "type": "DATE"}, {"text": "राष्ट्रीय परियोजनाओं", "type": "ORG"}, {"text": "के रूप में", "type": "GEN"}, {"text": "90 प्रतिशत", "type": "PERCENT"}, {"text": "वित्त पोषण", "type": "GEN"}, {"text": "भारत सरकार द्वारा", "type": "ORG"}, {"text": "केन्द्रीय सहायता", "type": "GEN"}, {"text": "आयोजन", "type": "GEN"}, {"text": "सिंचाई और पेयजल घटक", "type": "GEN"}, {"text": "लागत", "type": "GEN"}, {"text": "वहन", "type": "GEN"}]} ```
+```json {"entities": [{"text": "एमएफपी योजना", "type": "ORG"}, {"text": "एमएसपी", "type": "ORG"}, {"text": "जनजातीय अर्थव्यवस्था", "type": "LOC"}]} ```
+```json {"entities": [{"text": "अमित शाह", "type": "PER"}]} ```
+```json {"entities": [{"text": "इलेक्ट्रॉ निक्सव निकेतन", "type": "ORG"}, {"text": "6 सीजीओ काम्प्लेक्स", "type": "LOC"}, {"text": "लोदी रोड", "type": "LOC"}]} ```
+```json {"entities": [{"text": "1000 मेगावॉट", "type": "PER"}]} ```
+```json {"entities": [{"text": "हमारे", "type": "ORG"}]} ```
+```json {"entities": [{"text": "फेडरेशन", "type": "ORG"}]} ```
+```json {"entities": [{"text": "BHP", "type": "ORG"}, {"text": "टीएमसी", "type": "ORG"}, {"text": "BHP", "type": "ORG"}]} ```
+```json {"entities": [{"text": "हार्दिक पांड्या", "type": "PER"}]} ```
+```json {"entities": [{"text": "1950", "type": "DATE"}, {"text": "प्रथम अखिल भारतीय शान्ति सम्मेलन", "type": "ORG"}, {"text": "अमृतसर", "type": "LOC"}, {"text": "मोहन सिंह", "type": "PER"}, {"text": "कविताऍं", "type": "PER"}]} ```
+```json {"entities": [{"text": "1 मार्च 2012", "type": "DATE"}]} ```
+```json {"entities": [{"text": "डॉक्टर स्टीफन विन्सेंट स्ट्रेंज", "type": "PER"}]} ```
+```json {"entities": [{"text": "प्रधानमंत्री", "type": "PER"}]} ```
+```json {"entities": [{"text": "मानव संसाधन विकास मंत्रालय", "type": "ORG"}]} ```
+```json {"entities": [{"text": "तीन", "type": "PER"}, {"text": "पट्टियां", "type": "LOC"}, {"text": "राज्य", "type": "ORG"}, {"text": "तीन", "type": "LOC"}, {"text": "क्षेत्र", "type": "LOC"}, {"text": "जम्मू", "type": "LOC"}, {"text": "कश्मीर", "type": "LOC"}, {"text": "लद्दाख", "type": "LOC"}]} ```
+```json {"entities": [{"text": " शॉटवेल", "type": "PER"}]} ```
+```json {"entities": [{"text": "परिषद", "type": "ORG"}]} ```
+```json {"entities": [{"text": "1930 के दशक", "type": "DATE"}]} ```
+```json {"entities": [{"text": "मथुरा", "type": "LOC"}, {"text": "200 वृक्ष", "type": "PER"}, {"text": "सेवायन ट्रस्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "डॉ.", "type": "PER"}, {"text": "कलाम", "type": "PER"}, {"text": "को", "type": "PER"}, {"text": "48", "type": "LOC"}, {"text": "विश्वविद्यालयों", "type": "ORG"}, {"text": "से", "type": "PER"}, {"text": "मानद", "type": "PER"}, {"text": "डॉक्टरेट", "type": "PER"}, {"text": "अपाधि", "type": "PER"}, {"text": "हितमें", "type": "PER"}, {"text": "देश", "type": "LOC"}, {"text": "और", "type": "PER"}, {"text": "विश्व", "type": "LOC"}, {"text": "जगह", "type": "LOC"}, {"text": "कई", "type": "ORG"}, {"text": "राष्ट्रीय", "type": "ORG"}, {"text": "और", "type": "ORG"}, {"text": "अंतर्राष्ट्रीय", "type": "ORG"}, {"text": "सम्मान", "type": "PER"}]} ```
+```json {"entities": [{"text": "संविधान पीठ", "type": "ORG"}]} ```
+```json {"entities": [{"text": "चयन प्रक्रियाः", "type": "PER"}]} ```
+```json {"entities": [{"text": "आत्म", "type": "PER"}, {"text": "निर्भर", "type": "PER"}, {"text": "भारत", "type": "LOC"}, {"text": "ऐप", "type": "ORG"}, {"text": "Innovation Challenge Track 1", "type": "ORG"}, {"text": "8 व्यापक श्रेणियां", "type": "ORG"}, {"text": "एग्रीटेक", "type": "ORG"}, {"text": "फिन-टेक", "type": "ORG"}, {"text": "व्यवसाय समाचार", "type": "ORG"}, {"text": "खेल", "type": "ORG"}]} ```
+```json {"entities": [{"text": "जलाल उद्दीन मोहम्मद अकबर", "type": "PER"}]} ```
+```json {"entities": [{"text": "रायपुर", "type": "LOC"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "पाकिस्तान", "type": "LOC"}, {"text": "सिंह", "type": "PER"}, {"text": "साथी", "type": "PER"}]} ```
+```json {"entities": [{"text": "राष्ट्रीय", "type": "ORG"}, {"text": "नायक", "type": "PER"}]} ```
+```json {"entities": [{"text": " घोषित करें", "type": "ORG"}]} ```
+```json {"entities": [{"text": "केंद्रीय मंत्री", "type": "PER"}, {"text": "शाह", "type": "PER"}, {"text": "मोदी सरकार", "type": "ORG"}, {"text": "राष्ट्रीय सुरक्षा", "type": "LOC"}, {"text": "विकास", "type": "LOC"}, {"text": "गरीबों के कल्याण", "type": "LOC"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "राष्ट्रपति", "type": "PER"}, {"text": "श्री प्रणब मुखर्जी", "type": "PER"}]} ```
+```json {"entities": [{"text": "एमओयू", "type": "ORG"}, {"text": "एमओसी", "type": "ORG"}, {"text": "भारतीय रेल", "type": "LOC"}]} ```
+```json {"entities": [{"text": "आर बाल्की", "type": "PER"}, {"text": "सोशल एक्टिविस्ट", "type": "PER"}, {"text": "अरुणाचलम", "type": "LOC"}, {"text": "मुरुगनाथम", "type": "PER"}, {"text": "महिलाओं के लिए", "type": "PER"}, {"text": "सेनेटरी पैड्स", "type": "LOC"}]} ```
+```json {"entities": [{"text": "दूसरी मंत्री स्तरीय बैठक", "type": "PER"}]} ```
+```json {"entities": [{"text": "रोनाल कैल डे", "type": "PER"}, {"text": "लुईस", "type": "ORG"}, {"text": "1998", "type": "DATE"}]} ```
+```json {"entities": [{"text": "समाज", "type": "ORG"}, {"text": "workers", "type": "PER"}, {"text": "आरटीआई", "type": "ORG"}, {"text": "लोगों", "type": "PER"}, {"text": "लाभ", "type": "PER"}]} ```
+```json {"entities": [{"text": "Dinka", "type": "PER"}, {"text": " दक्षिणी सूडान", "type": "LOC"}, {"text": "में", "type": "LOC"}]} ```
+```json {"entities": [{"text": "नाडू", "type": "ORG"}, {"text": "चाचा", "type": "PER"}, {"text": "बेटी", "type": "PER"}]} ```
+```json {"entities": [{"text": "मुंबई", "type": "LOC"}, {"text": "धीरूभाई अंबानी इंटरनेशनल स्कूल", "type": "ORG"}]} ```
+```json {"entities": [{"text": "वाराणसी", "type": "LOC"}]} ```
+```json {"entities": [{"text": "अर्थशास्त्रियों", "type": "PER"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "पाकिस्तान", "type": "LOC"}, {"text": "विदेश मंत्री", "type": "PER"}]} ```
+```json {"entities": [{"text": "अलीगढ़ मुस्लिम यूनिवर्सिटी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "ओंटारियो", "type": "LOC"}, {"text": "कनाडा", "type": "LOC"}, {"text": "मेपल लीफ क्रिकेट क्लब", "type": "ORG"}, {"text": "जी रॉस भगवान पार्क", "type": "LOC"}]} ```
+```json {"entities": [{"text": "एएपीआई", "type": "ORG"}]} ```
+```json {"entities": [{"text": "प्रदेश", "type": "LOC"}]} ```
+```json {"entities": [{"text": "Sri Lanka", "type": "LOC"}]} ```
+```json {"entities": [{"text": "भाजपा नेता", "type": "PER"}, {"text": "विदेशी प्रतिनिधिमंडल", "type": "ORG"}, {"text": "जम्मू - कश्मीर", "type": "LOC"}, {"text": "अशांत क्षेत्र", "type": "LOC"}]} ```
+```json {"entities": [{"text": "कामराज", "type": "LOC"}]} ```
+```json {"entities": [{"text": "कोहली", "type": "PER"}, {"text": "पोंटिग", "type": "PER"}, {"text": "टेस्ट", "type": "ORG"}, {"text": "कप्तान", "type": "ORG"}, {"text": "के तौर पर", "type": "ORG"}, {"text": "19 शतक", "type": "PER"}]} ```
+```json {"entities": [{"text": "पूर्वी मध्य प्रदेश", "type": "LOC"}]} ```
+```json {"entities": [{"text": "एनएफडीसी", "type": "ORG"}, {"text": "और इसके पूर्ववर्ती फिल्म वित्त निगम", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भाजपा", "type": "ORG"}, {"text": "विधान परिषद", "type": "LOC"}, {"text": "कांग्रेस", "type": "ORG"}, {"text": "अध्यक्ष", "type": "PER"}]} ```
+```json {"entities": [{"text": "अमरीका राष्ट्रीय सुरक्षा परिषद", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सात सीटों पर", "type": "LOC"}, {"text": "भाजपा", "type": "ORG"}, {"text": "कांग्रेस", "type": "ORG"}, {"text": "झामुमो", "type": "ORG"}, {"text": "उम्मीदवारों", "type": "ORG"}]} ```
+```json {"entities": [{"text": "एक आधिकारिक बयान में बताया गया कि", "type": "ORG"}, {"text": "कार्यक्रम का शुभारंभ करने के बाद", "type": "ORG"}, {"text": "वह राष्ट्रीय खेल विश्वविद्यालय", "type": "ORG"}, {"text": "एक हजार आंगनवाड़ी केंद्रों और शिक्षकों", "type": "ORG"}, {"text": "डॉक्टरों और नर्सों के लिए", "type": "ORG"}, {"text": "19 आवासीय परिसरों की आधारशिला रखेंगे", "type": "ORG"}]} ```
+```json {"entities": [{"text": "रवजोत सिंह", "type": "PER"}]} ```
+```json {"entities": [{"text": "एसपी देवरिया श्रीपति मिश्रा", "type": "ORG"}]} ```
+```json {"entities": [{"text": "दक्षिणी क्षेत्र", "type": "LOC"}, {"text": "दक्षिणी क्षेत्र में", "type": "LOC"}, {"text": "आंध्र प्रदेश", "type": "LOC"}, {"text": "तेजेलंगाना", "type": "LOC"}, {"text": "एपी", "type": "LOC"}, {"text": "टीजी", "type": "LOC"}, {"text": "केरल", "type": "LOC"}, {"text": "तमिलनाडु", "type": "LOC"}]} ```
+{"entities": []}
+```json {"entities": [{"text": "बंगाल", "type": "LOC"}]} ```
+```json {"entities": [{"text": "अहमद पटेल", "type": "PER"}]} ```
+```json {"entities": [{"text": "देश", "type": "LOC"}, {"text": "पुलिस संचार व्यवस्था", "type": "PER"}, {"text": "गृह मंत्रालय", "type": "ORG"}, {"text": "नोडल सलाहकार निकाय", "type": "PER"}, {"text": "पुलिस वायरलेस ( डीसीपीडब्ल्यू)", "type": "ORG"}, {"text": "निर्देशिका", "type": "ORG"}, {"text": "सम्मेलन", "type": "PER"}]} ```
+```json {"entities": [{"text": "उसकी", "type": "PER"}]} ```
+```json {"entities": [{"text": "विधि आयोग", "type": "ORG"}]} ```
+```json {"entities": [{"text": "चीन", "type": "LOC"}, {"text": "आशियान", "type": "ORG"}, {"text": "भारत", "type": "LOC"}]} ```
+```json {"entities": [{"text": "जहानाबाद विधानसभा सीट", "type": "LOC"}]} ```
+```json {"entities": [{"text": "मास", "type": "ORG"}, {"text": "लिखा", "type": "ORG"}, {"text": "enwards", "type": "ORG"}, {"text": "यह", "type": "ORG"}, {"text": "बहुत", "type": "ADJ"}, {"text": "महत्वपूर्ण", "type": "ADJ"}, {"text": "हो गया है", "type": "VERB"}, {"text": "कि", "type": "CONJ"}, {"text": "हम", "type": "ORG"}, {"text": "अमेरिका", "type": "LOC"}, {"text": "से", "type": "LOC"}, {"text": "स्वतंत्र", "type": "ADJ"}, {"text": "भुगतान", "type": "NOUN"}, {"text": "रસ્તા", "type": "NOUN"}, {"text": "तैयार कर", "type": "VERB"}, {"text": "यूरोप", "type": "LOC"}, {"text": "की", "type": "GEN"}, {"text": "स्वायत्तता", "type": "NOUN"}, {"text": "को", "type": "LOC"}, {"text": "मजबूत करें", "type": "VERB"}, {"text": "एक", "type": "DET"}, {"text": "यूरोपीय", "type": "LOC"}, {"text": "मुद्रा", "type": "NOUN"}, {"text": "कोष", "type": "NOUN"}, {"text": "और", "type": "CONJ"}, {"text": "एक", "type": "DET"}, {"text": "स्वतंत्र", "type": "ADJ"}, {"text": "स्विच", "type": "NOUN"} Sicherheit"]} ```
+```json {"entities": [{"text": "पहले मौखिक संयुक्त राज्य अमेरिका के बाहर शुरू की", "type": "LOC"}, {"text": "ऑस्ट्रेलिया में है", "type": "LOC"}, {"text": "Schering ( norethindrone एसीटेट 4 मिलीग्राम #ERROR! ethinyl estradiol 50 μg )", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पवन कुमार चामलिंग", "type": "PER"}]} ```
+```json {"entities": [{"text": "तरावड़ी", "type": "LOC"}], "text": "17 अगस्त ( निस )"} ```
+```json {"entities": [{"text": "सीआईआई", "type": "ORG"}, {"text": "फिक्की", "type": "ORG"}, {"text": "एसोचैम", "type": "ORG"}, {"text": "पीएचडीसीसीआई", "type": "ORG"}, {"text": "एआईएफपीए", "type": "ORG"}, {"text": "आईसीसी", "type": "ORG"}, {"text": "एफआईएनईआर", "type": "ORG"}, {"text": "डीआईसीसीआई", "type": "ORG"}]} ```
+```json {"entities": [{"text": "हम", "type": "PER"}, {"text": "इसे", "type": "LOC"}, {"text": "बंद कर देंगे", "type": "VERB"}]} ```
+```json {"entities": [{"text": "पूर्व में", "type": "LOC"}, {"text": "माघ वंश", "type": "ORG"}, {"text": "बांधवगढ़ साम्राज्य", "type": "ORG"}, {"text": "राजधानी थी", "type": "PER"}]} ```
+```json {"entities": [{"text": "मैं", "type": "PER"}, {"text": "नेतृत्व", "type": "PER"}, {"text": "अमेरिका", "type": "LOC"}, {"text": "के लिए", "type": "ORG"}, {"text": "उनकी", "type": "ORG"}, {"text": "चाहत", "type": "PER"}]} ```
+```json {"entities": [{"text": "प्रेषित पौलुस", "type": "PER"}]} ```
+```json {"entities": [{"text": "बलिदान", "type": "PER"}, {"text": "चेटावा", "type": "PER"}, {"text": "तू", "type": "PER"}]} ```
+```json {"entities": [{"text": " पीठ", "type": "LOC"}, {"text": " न्यायमूर्ति", "type": "PER"}, {"text": " दीपक गुप्ता", "type": "PER"}, {"text": " संजीव खन्ना", "type": "PER"}]) ```
+```json {"entities": [{"text": "देश की", "type": "LOC"}, {"text": "आर्थिक राजधानी", "type": "ORG"}, {"text": "मुंबई", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सिविल अस्पताल", "type": "ORG"}]} ```
+```json {"entities": [{"text": " श्रीदेवी", "type": "PER"}, {"text": "फिल्म", "type": "ORG"}, {"text": "जाह्नवी कपूर", "type": "PER"}, {"text": "बॉलीवुड करियर", "type": "ORG"}, {"text": "फिल्म", "type": "ORG"}]} ```
+```json {"entities": [{"text": "धड़क", "type": "LOC"}]} ```
+```json {"entities": [{"text": " आगाज कर रही हैं", "type": "PER"}]} ```
+```json {"entities": [{"text": "द न्यूयॉर्क टाइम्स", "type": "ORG"}]} ```
+```json {"entities": [{"text": "मेरोनपान", "type": "LOC"}]} ```
+```json {"entities": [{"text": "क्रिप्टन", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "महिला", "type": "PER"}, {"text": "मुस्लिम", "type": "PER"}, {"text": "दुनिया", "type": "LOC"}, {"text": "महिला", "type": "PER"}]} ```
+```json {"entities": [{"text": "एनडीआरएफ", "type": "ORG"}, {"text": "एसडीआरएफ", "type": "ORG"}, {"text": "श्रीकाकुलम", "type": "LOC"}, {"text": "विजयनगरम", "type": "LOC"}]} ```
+```json {"entities": [{"text": "पहलगाम", "type": "LOC"}]} ```
+```json {"entities": [{"text": "1956", "type": "DATE"}, {"text": "ब्रिटिश गयाना", "type": "ORG"}, {"text": "चार टीम", "type": "TEAM"}, {"text": "आउट टूर्नामेंट", "type": "EVENT"}, {"text": "पांच साल बाद", "type": "DATE"}, {"text": "संयुक्त द्वीप समूह", "type": "LOC"}, {"text": "दोहराया गया था", "type": "VERB"}]} ```
+```json {"entities": [{"text": "उन्होंने", "type": "PER"}, {"text": "16", "type": "ORG"}, {"text": "अन्य", "type": "ORG"}, {"text": "छात्र", "type": "PER"}, {"text": "छह", "type": "PER"}, {"text": "निगरानी", "type": "PER"}, {"text": "मा लगाया गया है", "type": "PER"}]} ```
+```json {"entities": [{"text": "अल्पसंख्यक कार्य राज्यमंत्री", "type": "PER"}]} ```
+```json {"entities": [{"text": "159", "type": "LOC"}, {"text": "2017", "type": "DATE"}, {"text": "3", "type": "LOC"}, {"text": "एस . सी . सी . 362", "type": "LOC"}, {"text": "नाबम रबिया एंड बामग फेलिक्स ब . उपाध्यक्ष", "type": "PER"}]} ```
+```json {"entities": [{"text": "सिंह", "type": "PER"}, {"text": "निर्वाचन विभाग", "type": "ORG"}, {"text": "विधानसभा चुनाव", "type": "LOC"}]} ```
+```json {"entities": [{"text": "जम्मू", "type": "LOC"}, {"text": "अहमदाबाद", "type": "LOC"}, {"text": "भुväশালী", "type": "LOC"}, {"text": "कोलकाता", "type": "LOC"}, {"text": "डिंडीगुल", "type": "LOC"}]} ```
+```json {"entities": [{"text": "उन्होंने", "type": "PER"}]} ```
+```json {"entities": [{"text": "विश्व तीरंदाजी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "एएनआई", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सुजाता", "type": "PER"}]} ```
+```json {"entities": [{"text": " इंग्लिश", "type": "LOC"}]} ```
+```json {"entities": [{"text": "के अलावा", "type": "LOC"}]} ```
+```json {"entities": [{"text": "रांझणा", "type": "ORG"}]} ```
+```json {"entities": [{"text": "New Delhi", "type": "LOC"}]} ```
+```json {"entities": [{"text": " सलाम", "type": "ORG"}, {"text": " - ", "type": "ORG"}, {"text": " इश्क", "type": "ORG"}]} ```
+```json {"entities": [{"text": "और", "type": "PER"}]} ```
+```json {"entities": [{"text": "गोरी", "type": "PER"}]} ```
+```json {"entities": [{"text": "फिल्में", "type": "LOC"}]} ```
+```json {"entities": [{"text": "तीन दिनों के", "type": "PER"}, {"text": "इस", "type": "PER"}, {"text": "सम्मेलन", "type": "ORG"}, {"text": "का", "type": "PER"}, {"text": "आयोजन", "type": "PER"}, {"text": "कर्नाटक सरकार", "type": "ORG"}]} ```
+```json {"entities": [{"text": "कर्नाटक", "type": "LOC"}, {"text": "नवाचार एवं प्रौद्योगिकी सोसाइटी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "केआईटीएस", "type": "LOC"}, {"text": "कर्नाटक सरकार के इन्फॉर्मेशन टेक्नोलॉजी संबंधी विजन ग्रुप", "type": "ORG"}, {"text": "बायोटेक्नोलॉजी एंड स्टार्टअप", "type": "ORG"}, {"text": "सॉफ्टवेयर टेक्नोलॉजी पार्क ऑफ इंडिया ( एसटीपीआई)", "type": "ORG"}, {"text": "एम . एम . एक्टिव साइंस टेक कम्युनिकेशन्स", "type": "ORG"}]} ```
+```json {"entities": [{"text": "मनमोहन सिंह", "type": "PER"}]} ```
+```json {"entities": [{"text": "शिल्ला शेट्टी", "type": "PER"}]} ```
+```json {"entities": [{"text": "बैंकों", "type": "ORG"}]} ```
+```json {"entities": [{"text": "रोहित शेट्टी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "दिल्ली विधानसभा चुनाव", "type": "LOC"}, {"text": "164 उम्मीदवार", "type": "PER"}, {"text": "करोजीपति", "type": "ORG"}]} ```
+```json {"entities": [{"text": "आंध्र कांग्रेस", "type": "ORG"}, {"text": "सेवादल के सचिव", "type": "PER"}, {"text": "श्रीकाकुलम", "type": "LOC"}, {"text": "पलासा", "type": "LOC"}, {"text": "कांग्रेस सेवादल अधिकारी प्रशिक्षण प्रशिक्षण शिविर", "type": "PER"}]} ```
+```json {"entities": [{"text": "खान मंत्रालय", "type": "ORG"}, {"text": "भारत सरकार", "type": "ORG"}, {"text": "एनआईएमएच", "type": "ORG"}, {"text": "कर्नाटक सोसायटीज पंजीकरण अधिनियम", "type": "ORG"}, {"text": "1960", "type": "DATE"}]} ```
+```json {"entities": [{"text": "प्रदेश के तीन मंत्री", "type": "ORG"}, {"text": "एदल सिंह कंषाना", "type": "PER"}, {"text": "गिर्राज दंडोतिया", "type": "PER"}, {"text": "ओपीएस भदौरिया", "type": "PER"}]} ```
+```json {"entities": [{"text": "सम्मेलन", "type": "LOC"}, {"text": "प्रवर्तन एजेंसियां", "type": "ORG"}, {"text": "प्रतिनिधि", "type": "PER"}, {"text": "कई", "type": "ORG"}, {"text": "आईपी पेशेवर", "type": "PER"}, {"text": "वकील", "type": "PER"}, {"text": "ई - कॉमर्श", "type": "ORG"}, {"text": "साझेदार", "type": "PER"}, {"text": "उद्योग एसोसिएशनों", "type": "ORG"}]} ```
+```json {"entities": [{"text": "संयुक्त राज्य अमेरिका", "type": "LOC"}, {"text": "जापान", "type": "LOC"}, {"text": "बचपन में", "type": "DATE"}]} ```
+```json {"entities": [{"text": "वीरेंदर", "type": "PER"}]} ```
+```json {"entities": [{"text": "सुधा स्वराज", "type": "PER"}]} ```
+```json {"entities": [{"text": "कर्नाटक", "type": "LOC"}]} ```
+```json {"entities": [{"text": "नागरिक", "type": "ORG"}, {"text": "एयर इंडिया", "type": "ORG"}, {"text": "एयरलाइन", "type": "LOC"}]} ```
+```json {"entities": [{"text": " सहकारी अपील न्यायालयों द्वारा अपील या पुनरीक्षण में पारित किए गए आदेश", "type": "PER"}]} ```
+```json {"entities": [{"text": "राज्य सरकार", "type": "ORG"}]} ```
+```json {"entities": [{"text": "एलआईसी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "हटड", "type": "LOC"}, {"text": "होटल मालिकों", "type": "ORG"}, {"text": "द्वारा", "type": "ORG"}, {"text": "जड़े गये", "type": "ADV"}, {"text": "आरोप", "type": "PER"}, {"text": "को", "type": "ORG"}, {"text": "नकारते हुए", "type": "ADV"}, {"text": "पंजाब नेशनल बैंक", "type": "ORG"}, {"text": "के", "type": "ORG"}, {"text": "मुख्य", "type": "ORG"}, {"text": "एसएन गुप्ता", "type": "PER"}, {"text": "ने", "type": "AUX"}, {"text": "कहा", "type": "VERB"}, {"text": "कि", "text": "उनका", "type": "ORG"}, {"text": "स्टाफ", "type": "ORG"}, {"text": "होटल", "type": "LOC"}, {"text": "के", "type": "LOC"}]} ```
+```json {"entities": [{"text": "तृणमूल कांग्रेस", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पर्थ स्कॉर्चर्स टीम", "type": "ORG"}]} ```
+```json {"entities": [{"text": "कांग्रेस", "type": "ORG"}, {"text": "राहुल गांधी", "type": "PER"}, {"text": "जैकेट", "type": "LOC"}]} ```
+```json {"entities": [{"text": " नरेंद्र मोदी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "श्रीकांत दातार", "type": "PER"}]} ```
+```json {"entities": [{"text": "बांग्लादेश", "type": "LOC"}]} ```
+```json {"entities": [{"text": "LOGINV", "type": "ORG"}, {"text": "0.1.0.1", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पन्द्रहवीं", "type": "PER"}, {"text": "लोलहवीं", "type": "PER"}, {"text": "इम्मेर", "type": "ORG"}]} ```
+```json {"entities": [{"text": "DRDDO अर्जुन आर्मर्ड रिकवरी एंड रिपेयर व्हीकल", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "पांचवां पेनल्टी कॉर्नर", "type": "PER"}, {"text": "ऑस्ट्रेलियाई", "type": "LOC"}, {"text": "गोलकीपर", "type": "PER"}, {"text": "जॉन डुरस्ट", "type": "PER"}, {"text": "हरमनप्रीत", "type": "PER"}]} ```
+```json {"entities": [{"text": "पश्चिम मोसुल के बादुश जेल", "type": "LOC"}]} ```
+```json {"entities": [{"text": " न्यायालय", "type": "ORG"}, {"text": " केन्द्र सरकार", "type": "ORG"}, {"text": " गूगल", "type": "ORG"}, {"text": " ट्वीटर", "type": "ORG"}, {"text": " यू - ट्यूब", "type": "ORG"}, {"text": "अन्य", "type": "ORG"}, {"text": "13 सितम्बर", "type": "DATE"}]} ```
+```json {"entities": [{"text": "शैलेश गांधी", "type": "PER"}]} ```
+```json {"entities": [{"text": "सूचना देने से", "type": "ORG"}, {"text": "मना करते वक्त", "type": "ORG"}, {"text": "ये", "type": "LOC"}, {"text": "बताना चाहिए", "type": "ORG"}, {"text": "कि", "type": "ORG"}, {"text": "किस आधार पर", "type": "ORG"}, {"text": "इन", "type": "LOC"}, " धाराओं के तहत", "information", "not", "given", "can", "be", "है", "है"]} ```
+```json {"entities": [{"text": "अनुक्रम", "type": "PER"}]} ```
+```json {"entities": [{"text": "देश", "type": "LOC"}, {"text": "पहला", "type": "PER"}, {"text": "कार्बन फाइबर यूनिट", "type": "ORG"}, {"text": "लगेगी", "type": "VERB"}]} ```
+```json {"entities": [{"text": " राज्यपाल", "type": "PER"}, {"text": "मंडलायुक्त कश्मीर", "type": "LOC"}, {"text": "आईजीपी कश्मीर", "type": "LOC"}, {"text": "सेवा प्रदाता", "type": "PER"}, {"text": "यात्रा क्षेत्र", "type": "LOC"}]} ```
+```json {"entities": [{"text": "वर्तमान वित्तीय वर्ष", "type": "DATE"}, {"text": "अंत", "type": "DATE"}, {"text": "यूनिट", "type": "QUANTITY"}, {"text": " दोगुनी होने की उम्मीद है", "type": "VERB"}]} ```
+```json {"entities": [{"text": "चुनाव आयोग", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सुनिधि चौहान", "type": "PER"}]} ```
+```json {"entities": [{"text": "सरदार साहब", "type": "PER"}]} ```
+```json {"entities": [{"text": "प्रधानमंत्री नरेन्द्र मोदी", "type": "PER"}]} ```
+```json {"entities": [{"text": "चटर्जी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सिक्स सिग्मा", "type": "ORG"}]} ```
+```json {"entities": [{"text": "राष्ट्रपति", "type": "ORG"}, {"text": "राष्ट्रपति भवन", "type": "LOC"}, {"text": "आज ( 2 मई 2014 )", "type": "DATE"}]} ```
+```json {"entities": [{"text": "घटना", "type": "LOC"}, {"text": "सूचना", "type": "PER"}, {"text": "स्थानीय", "type": "LOC"}, {"text": "पुलिस", "type": "ORG"}, {"text": "जिला", "type": "LOC"}, {"text": "प्रशासन", "type": "ORG"}, {"text": "मिसर", "type": "LOC"}]} ```
+```json {"entities": [{"text": "राष्ट्रीय लोक अदालतें", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पेकनबरू", "type": "LOC"}]} ```
+```json {"entities": [{"text": "पालक", "type": "ORG"}]} ```
+```json {"entities": [{"text": "कोंगारी राष्ट्रीय उद्यान", "type": "LOC"}, {"text": "पौधों और जानवरों के लिए अभयारण्य", "type": "PER"}, {"text": "वैज्ञानिकों के लिए अनुसंधान की साइट", "type": "ORG"}, {"text": "चलने और आराम करने के लिए जंगल का शांत वातावरण", "type": "LOC"}]} ```
+```json {"entities": [{"text": "गृह मंत्री", "type": "PER"}, {"text": "अमित शाह", "type": "PER"}, {"text": "पश्चिम बंगाल", "type": "LOC"}, {"text": "दो दिवसीय दौरे", "type": "PER"}]} ```
+```json {"entities": [{"text": "ऍरिस", "type": "LOC"}], "text": " बौना ग्रह"} ```
+```json {"entities": [{"text": "नेपाल", "type": "LOC"}, {"text": "कुमार रामजली", "type": "PER"}, {"text": "अमेरिका", "type": "LOC"}]} ```
+```json {"entities": [{"text": "श्री नरेन्द्र मोदी", "type": "PER"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}], {"text": "धर्मनिरपेक्ष देश", "type": "ORG"}]} ```
+```json {"entities": [{"text": "महाराष्ट्र", "type": "LOC"}, {"text": "शिवसेना", "type": "ORG"}, {"text": "कांग्रेस", "type": "ORG"}, {"text": "नेशनलिस्ट कांग्रेस पार्टी ( एनसीपी)", "type": "ORG"}, {"text": "सूबे", "type": "LOC"}]} ```
+```json {"entities": [{"text": "रामफौसा", "type": "PER"}, {"text": "देश", "type": "LOC"}, {"text": "नेशनल यूनियन ऑफ मिनवर्कर्स", "type": "ORG"}, {"text": "NUM", "type": "ORG"}]} ```
+```json {"entities": [{"text": "उन्होंने कहा", "type": "PER"}, {"text": "ऐसा डर था कि", "type": "PER"}, {"text": "हमारे जैसे बड़े देश में", "type": "LOC"}, {"text": "इस चुनौती का सामना कैसे किया जाएगा", "type": "PER"}, {"text": "जहां के शासन का ढांचा", "type": "LOC"}, {"text": "संघीय है", "type": "LOC"}, {"text": "130 करोड़ लोगों की", "type": "LOC"}, {"text": "घनी आबादी है", "type": "LOC"}, {"text": "सत्ता की कमान की", "type": "LOC"}, {"text": "कोई एक श्रृंखला नहीं है", "type": "LOC"}]} ```
+```json {"entities": [{"text": "February 2016", "type": "DATE"}]} ```
+```json {"entities": [{"text": "अरविंद केजरीवाल", "type": "PER"}]} ```
+```json {"entities": [{"text": "तुम", "type": "PER"}, {"text": "यूरोप", "type": "LOC"}, {"text": "कब", "type": "PER"}, {"text": "जा रहे हो", "type": "PER"}]} ```
+```json {"entities": [{"text": "फिल्म", "type": "LOC"}, {"text": "अनुपम खेर", "type": "PER"}, {"text": "पूर्व प्रधानमंत्री", "type": "PER"}, {"text": "मनमोहन सिंह", "type": "PER"}]} ```
+```json {"entities": [{"text": "श्री सुरजीत भुजबल", "type": "PER"}]} ```
+```json {"entities": [{"text": "या", "type": "ORG"}, {"text": "हो सकते है", "type": "VERB"}]} ```
+```json {"entities": [{"text": "भाजपा", "type": "ORG"}, {"text": "सज्जाद लोन", "type": "PER"}, {"text": "राजनीतिक मुख्यधारा", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सु सुशील", "type": "PER"}, {"text": "भारतीय", "type": "ORG"}, {"text": "खिलाड़ी", "type": "PER"}, {"text": "दो", "type": "NUM"}, {"text": "व्यक्तिगत", "type": "NUM"}, {"text": "पदक", "type": "PER"}, {"text": "ओलिंपिक", "type": "LOC"}, {"text": "में", "type": "LOC"}, {"text": "दो", "type": "NUM"}]} ```
+```json {"entities": [{"text": "दिग्विजयী", "type": "PER"}, {"text": "त्रिवेदी", "type": "PER"}, {"text": "पालघर", "type": "LOC"}, {"text": "लंचिंग", "type": "LOC"}, {"text": "मामले की सुनवाई", "type": "PER"}, {"text": "दहानू", "type": "PER"}]} ```
+{"entities": []}
+```json {"entities": [{"text": "भारत", "type": "LOC"}]} ```
+```json {"entities": [{"text": "साउथ", "type": "LOC"}, {"text": "कोरियन", "type": "ORG"}, {"text": "फिल्म", "type": "PER"}]} ```
+```json {"entities": [{"text": "ओड", "type": "LOC"}, {"text": "माई", "type": "PER"}, {"text": "पाथर", "type": "LOC"}]} ```
+```json {"entities": [{"text": "हिन्दी रीमेक", "type": "PER"}]} ```
+```json {"entities": [{"text": "डुप्री संयुक्त राज्य अमेरिका", "type": "ORG"}, {"text": "दक्षिण डकोटा राज्य", "type": "LOC"}, {"text": "ज़ीबैक काउण्टी की काउण्टी सीट", "type": "PER"}]} ```
+```json {"entities": [{"text": "न", "type": "ORG"}, {"text": "ही", "type": "ORG"}, {"text": "ज्ञानेन", "type": "PER"}, {"text": "सदृशं", "type": "PER"}, {"text": "पवित्रमिह", "type": "PER"}, {"text": "विप्यतिते", "type": "PER"}]} ```
+```json {"entities": [{"text": "का जिसका", "type": "ORG"}]} ```
+```json {"entities": [{"text": " पठानकोट", "type": "LOC"}]} ```
+```json {"entities": [{"text": "CBI", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "सरकार", "type": "PER"}, {"text": "किसानों", "type": "PER"}, {"text": "मजदूरों", "type": "PER"}, {"text": "कॉरपोरेट जगत", "type": "ORG"}]} ```
+```json {"entities": [{"text": "वह", "type": "PER"}, {"text": "IED विशेषज्ञ", "type": "PER"}, {"text": "पाकिस्तान", "type": "ORG"}, {"text": "उग्रवादियों", "type": "PER"}, {"text": "उनके", "type": "GEN"}, {"text": "लहन", "type": "PER"}, {"text": "उग्रवादियों", "type": "PER"}, {"text": "लहन", "type": "PER"}]} ```
+```json {"entities": [{"text": "कुरुक्षेत्र", "type": "LOC"}, {"text": "12 अगस्त ( हप्र )", "type": "LOC"}]} ```
+```json {"entities": [{"text": "केंद्रीय गृह राज्य मंत्री", "type": "PER"}, {"text": "श्री नित्यानंद राय", "type": "PER"}, {"text": "भारतीय भूमि पत्तन प्राधिकरण ( एलपीएआई)", "type": "ORG"}, {"text": "नई दिल्ली", "type": "LOC"}, {"text": "8वें स्थापना दिवस", "type": "DATE"}]} ```
+```json {"entities": [{"text": "बैटल्शिप", "type": "ORG"}]} ```
+```json {"entities": [{"text": "दर्शकों के लिए", "type": "ORG"}, {"text": "शुक्रवार, शनिवार और रविवार", "type": "DATE"}, {"text": "सुबह 900 बजे से शाम 400 बजे तक", "type": "TIME"}, {"text": "राष्ट्रपति भवन", "type": "ORG"}]} ```
+```json {"entities": [{"text": "ईएफसी", "type": "ORG"}, {"text": "18 फरवरी, 2019", "type": "DATE"}, {"text": "572.61 करोड़ रुपये", "type": "MONEY"}]} ```
+```json {"entities": [{"text": "जगीर", "type": "LOC"}]} ```
+```json {"entities": [{"text": "राष्ट्रपति", "type": "PER"}]} ```
+```json {"entities": [{"text": "अनुपम खेर", "type": "PER"}]} ```
+```json {"entities": [{"text": "यदि", "type": "ORG"}, {"text": "चीन", "type": "LOC"}, {"text": "बर्फी", "type": "LOC"}, {"text": "28 दिनों के भीतर", "type": "OR"}]} ```
+```json {"entities": [{"text": "हम", "type": "PER"}, {"text": "सभी", "type": "PER"}, {"text": "कुले", "type": "PER"}, {"text": "जानते", "type": "PER"}, {"text": "कि", "type": "PER"}, {"text": "आज", "type": "LOC"}, {"text": "के", "type": "LOC"}, {"text": "प्रतिस्पर्धी", "type": "ORG"}, {"text": "कारो", "type": "ORG"}, {"text": "बाजार", "type": "LOC"}, {"text": "माहरेज", "type": "LOC"}, {"text": "में", "type": "LOC"}, {"text": "ग्राहकों", "type": "PER"}, {"text": "की", "type": "PER"}, {"text": "आवश्यकताओं", "type": "PER"}, {"text": "और", "type": "PER"}, {"text": "आवश्यकताओं", "type": "PER"}, {"text": "को", "type": "PER"}, {"text": "समर्थन", "type": "PER"}, {"text": "करने", "type": "VERB"}, {"text": " वाले", "type": "VERB"}, {"text": "उत्पादों", "type": "PER"}]} ```
+```json {"entities": [{"text": "यात्रा के दौरान", "type": "ORG"}, {"text": "अभियान दल", "type": "PER"}, {"text": "दो दुर्गम पर्वतीय पास - कुंजुम ला ( 15060 फीट ) और रोहतांग ला ( 13050 फीट )", "type": "LOC"}, {"text": "चंद्र ताल झील ( 14100 फीट )", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सड़क", "type": "LOC"}, {"text": "हाץ", "type": "PER"}, {"text": "बीपी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "जम्मू - कश्मीर", "type": "LOC"}, {"text": "केंद्र सरकार", "type": "ORG"}, {"text": "अखनूर", "type": "LOC"}, {"text": "श्री पीयूष गोयल", "type": "PER"}]} ```
+```json {"entities": [{"text": "खरीफ", "type": "PER"}, {"text": "2020 - 21", "type": "DATE"}, {"text": "पंजाब", "type": "LOC"}, {"text": "हरियाणा", "type": "LOC"}, {"text": "उत्तर प्रदेश", "type": "LOC"}, {"text": "तमिलनाडु", "type": "LOC"}, {"text": "उत्तराखंड", "type": "LOC"}, {"text": "कैCompoundButton", "type": "LOC"}, {"text": "चंडीगढ़", "type": "LOC"}, {"text": "जम्मू - कश्मीर", "type": "LOC"}, {"text": "केरल", "type": "LOC"}, {"text": "10.09 लाख", "type": "NUMBER"}]} ```
+```json {"entities": [{"text": "लुआ", "type": "PER"}]} ```
+```json {"entities": [{"text": "ashant", "type": "PER"}, {"text": "Rसेल", "type": "ORG"}, {"text": "Swantaston", "type": "ORG"}, {"text": "Burke Street", "type": "LOC"}]} ```
+```json {"entities": [{"text": "मण्डी जिला", "type": "LOC"}, {"text": "खयूरी ( बागी)", "type": "LOC"}, {"text": "हिमाचल प्रदेश", "type": "LOC"}, {"text": "राज्य", "type": "ORG"}, {"text": "नदी", "type": "LOC"}, {"text": "जल", "type": "LOC"}, {"text": "पवन", "type": "ORG"}, {"text": "सिंचाई", "type": "LOC"}, {"text": "अनापत्ति प्रमाण पत्र", "type": "ORG"}]} ```
+```json {"entities": [{"text": "फिल्म का निर्देशन", "type": "PER"}]} ```
+```json {"entities": [{"text": "केआरएसपीएल", "type": "ORG"}]} ```
+```json {"entities": [{"text": "लेह", "type": "LOC"}], {"text": "लद्दाख", "type": "LOC"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "भूटान", "type": "LOC"}, {"text": "द्विपक्षीय संबंध", "type": "ORG"}, {"text": "रिश्ते", "type": "ORG"}, {"text": "समझ", "type": "PER"}, {"text": "कार्यनीतिक समझ", "type": "PER"}, {"text": "विश्वास", "type": "PER"}, {"text": "पारदर्शिता", "type": "PER"}, {"text": "चिंताओं", "type": "PER"}, {"text": "हितों", "type": "PER"}, {"text": "महत्वपूर्ण", "type": "PER"}"]} ```
+```json {"entities": [{"text": "अहवाज", "type": "LOC"}]} ```
+```json {"entities": [{"text": "भारतीय नौसेना", "type": "ORG"}, {"text": "दिल्ली", "type": "LOC"}, {"text": "तरकश", "type": "LOC"}, {"text": "दिपक फ्लैग ऑफिसर कमांडिंग पश्चिमी बेड़ा", "type": "PER"}, {"text": "रिवर एडमिरल रवनीत सिंह", "type": "PER"}, {"text": "कुवैत", "type": "LOC"}]} ```
+```json {"entities": [{"text": "आइपीएल", "type": "ORG"}, {"text": "गवर्निंग काउंसिल", "type": "ORG"}, {"text": "2", "type": "NUM"}]} ```
+```json {"entities": [{"text": "क्यूबा", "type": "LOC"}, {"text": "प्रथम उपराष्ट्रपति", "type": "PER"}]} ```
+```json {"entities": [{"text": "श्रीभारत", "type": "PER"}]} ```
+```json {"entities": [{"text": "पुलिस", "type": "ORG"}, {"text": "1,533", "type": "PER"}, {"text": "बालटाल आधार शिविर", "type": "LOC"}, {"text": "जा रहे हैं", "type": "VERB"}, {"text": "2,634", "type": "PER"}, {"text": "पहलगाम आधार शिविर", "type": "LOC"}]} ```
+```json {"entities": [{"text": "विधि आयोग", "type": "ORG"}, {"text": "संवह भारत", "type": "LOC"}, {"text": "सभी नागरिक", "type": "PER"}, {"text": "धर्म", "type": "PER"}, {"text": "स्वीय विधि", "type": "PER"}, {"text": "विवाह और विवाह विच्छेद रजिस्ट्रीकरण अधिनियम", "type": "LAW"}]} ```
+```json {"entities": [{"text": "सलमान", "type": "PER"}]} ```
+```json {"entities": [{"text": " राजग", "type": "ORG"}, {"text": "तीन दल", "type": "PER"}, {"text": "भाजपा", "type": "ORG"}, {"text": " जद ( यू )", "type": "ORG"}, {"text": "लोजपा", "type": "ORG"}, {"text": "चुनाव", "type": "LOC"}]} ```
+```json {"entities": [{"text": "कोई", "type": "PER"}]} ```
+```json {"entities": [{"text": "शुरुआती कारोबार", "type": "ORG"}, {"text": "डॉलर", "type": "LOC"}, {"text": "रूपा", "type": "LOC"}, {"text": "13 पैसे", "type": "LOC"}]} ```
+```json {"entities": [{"text": " अजित पवार", "type": "PER"}]} ```
+```json {"entities": [{"text": "अशोक वाजपेयी", "type": "PER"}, {"text": "जेरी पिंटो", "type": "ORG"}, {"text": "इसा भास्कर", "type": "PER"}, {"text": "जीत थायिल", "type": "PER"}, {"text": "शम्सुल इस्लाम", "type": "PER"}, {"text": "टीएम कृष्णा", "type": "PER"}, {"text": "सबा दीवान", "type": "ORG"}]} ```
+```json {"entities": [{"text": "नाडू", "type": "PER"}, {"text": "स्वामी विवेकानंद", "type": "PER"}, {"text": "पश्चिम", "type": "LOC"}, {"text": "हिंदुत्व", "type": "ORG"}]} ```
+```json {"entities": [{"text": "अंबाला", "type": "LOC"}]} ```
+```json {"entities": [{"text": " बच्ची", "type": "PER"}]} ```
+```json {"entities": [{"text": " तेलंगाना", "type": "LOC"}, {"text": "असुदुद्दीन ओवैसी", "type": "PER"}, {"text": "चार अन्य", "type": "PER"}]} ```
+```json {"entities": [{"text": "दिल्ली", "type": "LOC"}, {"text": "शहर", "type": "LOC"}, {"text": "दिल्ली", "type": "LOC"}]} ```
+```json {"entities": [{"text": "कांग्रेस नेता", "type": "PER"}]} ```
+```json {"entities": [{"text": "भारत सरकार", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पंचायत", "type": "PER"}, {"text": "राज", "type": "ORG"}, {"text": "अधिनयम", "type": "LOC"}]} ```
+```json {"entities": [{"text": "प्रौद्योगिकी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "साउथ अफ्रीका", "type": "LOC"}, {"text": "फाफ डु प्लेसिस", "type": "PER"}, {"text": "कप्तान", "type": "PER"}, {"text": "डील एगर", "type": "PER"}, {"text": "एडेन मार्कराम", "type": "PER"}, {"text": "हाशिम अमला", "type": "PER"}, {"text": "थेनिस दे ब्रूने", "type": "PER"}, {"text": "किंटोन डिकाक", "type": "PER"}, {"text": "केशव கோமாளி", "type": "PER"}, {"text": "मोर्नी मोर्कल", "type": "PER"}, {"text": "ক্রিস மौरিস", "type": "PER"}, {"text": "वेर्नोन फिलैंडার", "type": "PER"}, {"text": "काগिसो ரபாடா", "type": "PER"}, {"text": "ইндеலி फेलुकवायো", "type": "PER"}, {"text": "लुंगी ஏanggaடி", "type": "PER"}, {"text": "ডुआனே ओलिवियर", "type": "PER"}]} ```
+```json {"entities": [{"text": "पंकज", "type": "PER"}]} ```
+```json {"entities": [{"text": "यूआईडीएआई", "type": "ORG"}]} ```
+```json {"entities": [{"text": "2006", "type": "DATE"}, {"text": " होली एंजेल्स", "type": "ORG"}, {"text": "आरसी चर्च", "type": "ORG"}, {"text": "हेल", "type": "LOC"}, {"text": "डेनिएला लॉयड", "type": "PER"}, {"text": "लंदन", "type": "LOC"}, {"text": "इंग्लैंड", "type": "LOC"}, {"text": "डेनिएला लॉयड से शादी की", "type": "EVENT"}]} ```
+{"entities": []}
+```json {"entities": [{"text": "गाडगिल", "type": "ORG"}, {"text": "लेनदेन", "type": "LOC"}, {"text": "डिजिटलीकरण", "type": "PER"}]} ```
+```json {"entities": [{"text": "InstaBIZ", "type": "ORG"}]} ```
+```json {"entities": [{"text": "देश", "type": "LOC"}]} ```
+```json {"entities": [{"text": "मूसा", "type": "PER"}, {"text": "ऑडियो क्लिप", "type": "ORG"}, {"text": "वॉट्सएप ग्रुप", "type": "ORG"}, {"text": "टेलिग्राम", "type": "ORG"}, {"text": "है", "type": "VERB"}]} ```
+```json {"entities": [{"text": "वाजपेयी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "जिंदल जिंदल", "type": "PER"}]} ```
+```json {"entities": [{"text": "पर्यावरण", "type": "LOC"}, {"text": "वन एवं जलवायु परिवर्तन मंत्रालय", "type": "ORG"}, {"text": "डीजल कृषि पम्पों के इस्तेमाल पर कोई प्रतिबंध नहीं है", "type": "PER"}]} ```
+```json {"entities": [{"text": "दिवेंदु शर्मा", "type": "PER"}]} ```
+```json {"entities": [{"text": " हिमांशी खुराना", "type": "PER"}]} ```
+```json {"entities": [{"text": "तिवारीने", "type": "ORG"}]} ```
+```json {"entities": [{"text": "80500", "type": "QUANTITY"}], "description": "Oxygen in liters per minute"} ```
+```json {"entities": [{"text": "1 जनवरी", "type": "DATE"}, {"text": "1912", "type": "DATE"}, {"text": "भारत में", "type": "LOC"}, {"text": "पेटेंट के लिए", "type": "ORG"}, {"text": "किया गया आवेदन के", "type": "ORG"}, {"text": "सत्यास में", "type": "ORG"}]} ```
+```json {"entities": [{"text": "जल प्रदूषण", "type": "LOC"}, {"text": "अलेप्पो", "type": "LOC"}, {"text": "नदी", "type": "LOC"}, {"text": "बीओडी अमोनिया", "type": "LOC"}, {"text": "पानी के नमूनों का विश्लेषण", "type": "PER"}]} ```
+```json {"entities": [{"text": " वहीं", "type": "LOC"}, {"text": " शाहिद कपूर", "type": "PER"}, {"text": " महारावल रतन सिंह", "type": "ORG"}, {"text": " की और", "type": "ORG"}, {"text": " रणवीर सिंह", "type": "PER"}, {"text": " अलाउद्दीन खिलजी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "ईयू", "type": "ORG"}, {"text": " सांसद", "type": "PER"}, {"text": "प्रशासन", "type": "ORG"}, {"text": "फर्जी खबरों", "type": "LOC"}, {"text": "पुलिस महानिरीक्षक", "type": "PER"}, {"text": "एस पी पाणि", "type": "PER"}]} ```
+```json {"entities": [{"text": "फेक", "type": "PER"}]} ```
+```json {"entities": [{"text": "के प्रसार पर लगाम लगाना", "type": "ORG"}]} ```
+```json {"entities": [{"text": "नेहरू विज्ञान केंद्र", "type": "ORG"}]} ```
+```json {"entities": [{"text": " ।", "type": "PER"}]} ```
+```json {"entities": [{"text": "संजय दत्त", "type": "PER"}]} ```
+```json {"entities": [{"text": "फेबर", "type": "ORG"}, {"text": "फेबर", "type": "ORG"}, {"text": "ट्विटर", "type": "ORG"}, {"text": "काजुओ इशिगुरो", "type": "PER"}]} ```
+```json {"entities": [{"text": "30 महीने", "type": "DURATION"}, {"text": "के भीतर", "type": "TIME"}, {"text": "पहली", "type": "PER"}, {"text": "मानव रहित", "type": "PER"}, {"text": "उड़ान", "type": "EVENT"}, {"text": "के साथ ही", "type": "TIME"}, {"text": "कुल", "type": "DURATION"}, {"text": "कार्यक्रम", "type": "EVENT"}, {"text": "2022", "type": "DATE"}, {"text": "से", "type": "TIME"}, {"text": "पूरा होने", "type": "VERB"} Sicherheit"]} ```
+```json {"entities": [{"text": " इसरो", "type": "ORG"}, {"text": "सभी", "type": "ORG"}, {"text": "प्रक्षेपण", "type": "PER"}, {"text": "यान", "type": "PER"}, {"text": "कार्यक्रम", "type": "PER"}, {"text": "दायित्व", "type": "PER"}, {"text": "देखने", "type": "PER"}, {"text": "जाने", "type": "PER"}, {"text": "नेता", "type": "PER"}, {"text": "केंद्र", "type": "LOC"}, {"text": "तिरुवनंतपुरम", "type": "LOC"}]} ```
+```json {"entities": [{"text": "विक्रम", "type": "PER"}, {"text": "साराभाई", "type": "ORG"}, {"text": "अंतरिक्ष केंद्र", "type": "LOC"}]} ```
+```json {"entities": [{"text": "एस सोमनाथ", "type": "PER"}]} ```
+```json {"entities": [{"text": "चंद्रयान", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पर", "type": "LOC"}, {"text": "रिपोर्ट", "type": "PER"}, {"text": "तैयार करने", "type": "VERB"}, {"text": "के", "type": "LOC"}, {"text": "लिए", "type": "LOC"}, {"text": "एक", "type": "PER"}, {"text": "उच्चस्तरीय", "type": "PER"}, {"text": "समिति", "type": "PER"}]} ```
+```json {"entities": [{"text": "हमारे", "type": "ORG"}, {"text": "विश्वविद्यालय", "type": "ORG"}, {"text": "में", "type": "LOC"}, {"text": "जिज्ञासा", "type": "PER"}, {"text": "परोश", "type": "PER"}, {"text": "करना", "type": "VERB"}, {"text": "वैज्ञानिक", "type": "PER"}]} ```
+```json {"entities": [{"text": "लिफ्ट", "type": "LOC"}]} ```
+```json {"entities": [{"text": "न नजदीकी तकहर प्रांत के पुलिस प्रमुख अब्दुल रहमान अक्ताश", "type": "ORG"}]} ```
+```json {"entities": [{"text": " वरुण धवन", "type": "PER"}, {"text": "श्रद्धा कपूर", "type": "PER"}, {"text": "स्ट्रीट डांसर 3डी", "type": "ORG"}, {"text": "सिनेमाघरों में", "type": "LOC"}]} ```
+```json {"entities": [{"text": "इस्लाबाद", "type": "LOC"}, {"text": "सोशल मीडिया अधिकार समूह", "type": "ORG"}]} ```
+```json {"entities": [{"text": "बायट्सफॉरऑल", "type": "LOC"}]} ```
+```json {"entities": [{"text": "के शाहजाद अहमद", "type": "PER"}]} ```
+```json {"entities": [{"text": "एपी", "type": "LOC"}]} ```
+```json {"entities": [{"text": "यह", "type": "LOC"}], []} ```
+```json {"entities": [{"text": "गृह मंत्रालय", "type": "ORG"}]} ```
+```json {"entities": [{"text": "खान", "type": "PER"}, {"text": "प्रधानमंत्री", "type": "PER"}, {"text": "भारत", "type": "LOC"}, {"text": "पाकिस्तान", "type": "LOC"}, {"text": "यह बातचीत", "type": "PER"}]} ```
+```json {"entities": [{"text": "दोनों", "type": "ORG"}, {"text": "लश्कर", "type": "PER"}, {"text": "ए", "type": "LOC"}, {"text": "तैयबा", "type": "PER"}, {"text": "से", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सिंह", "type": "PER"}]} ```
+```json {"entities": [{"text": "हम", "type": "PER"}]} ```
+```json {"entities": [{"text": "वडोदरा जंक्शन", "type": "LOC"}]} ```
+```json {"entities": [{"text": "पंजाब", "type": "LOC"}], [{"text": "पंजाब", "type": "LOC"}], [{"text": "स . नवजोत सिंह सिद्धू", "type": "PER"}], [{"text": "मिशन डायरैक्टोरेट", "type": "ORG"}], [{"text": "पंजाब", "type": "LOC"}]} ```
+```json {"entities": [{"text": "आगरा", "type": "LOC"}]} ```
+```json {"entities": [{"text": "अम्बाला शहर", "type": "LOC"}]} ```
+```json {"entities": [{"text": "भारतीय उत्तराधिकार अधिनियम", "type": "ORG"}]} ```
+```json {"entities": [{"text": "Jhapph", "type": "LOC"}], {"text": "जिन्नम", "type": "PER"}]} ```
+```json {"entities": [{"text": "कार्यशाला", "type": "LOC"}, {"text": "सफल आयोजन", "type": "PER"}, {"text": "विभिन्न समितियों", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सोनम कपूर", "type": "PER"}]} ```
+```json {"entities": [{"text": "वीरे दी वेडिंग", "type": "PER"}]} ```
+```json {"entities": [{"text": "1 जून", "type": "DATE"}]} ```
+```json {"entities": [{"text": "राज्य", "type": "LOC"}]} ```
+```json {"entities": [{"text": "खिलाड़ी", "type": "PER"}, {"text": "सपोर्ट स्टाफ", "type": "PER"}, {"text": "भारतीय खेल प्राधिकरण", "type": "ORG"}, {"text": "बेंगलुरू", "type": "LOC"}, {"text": "केंद्र", "type": "LOC"}]} ```
+```json {"entities": [{"text": "2013", "type": "DATE"}, {"text": "ऑस्ट्रेलिया", "type": "LOC"}, {"text": "भारत", "type": "ORG"}, {"text": "टेस्ट श्रृंखला", "type": "EVENT"}, {"text": "29 विकेट", "type": "QUANTITY"}, {"text": "चार", "type": "QUANTITY"}, {"text": "भारतीय गेंदबाज", "type": "PER"}]} ```
+```json {"entities": [{"text": "मम्मा", "type": "PER"}]} ```
+```json {"entities": [{"text": "2008", "type": "DATE"}]} ```
+```json {"entities": [{"text": "राहुल गांधी", "type": "PER"}]} ```
+```json {"entities": [{"text": "बैंक ऑफ महाराष्ट्र", "type": "ORG"}, {"text": "यूको बैंक", "type": "ORG"}, {"text": "युनाइटेड बैंक ऑफ इंडिया", "type": "ORG"}]} ```
+```json {"entities": [{"text": "बिहार", "type": "LOC"}, {"text": " करोड़", "type": "NUM"}, {"text": "युवा", "type": "PER"}]} ```
+```json {"entities": [{"text": "उनके", "type": "PER"}, {"text": "आनेगे", "type": "PER"}, {"text": "दो", "type": "PER"}, {"text": "लेख", "type": "PER"}, {"text": "1919", "type": "LOC"}, {"text": "और", "type": "PER"}, {"text": "1920", "type": "LOC"}]} ```
+```json {"entities": [{"text": "पैगंबर मोहम्मद", "type": "PER"}]} ```
+```json {"entities": [{"text": "दीपक डोबरियाल", "type": "PER"}]} ```
+```json {"entities": [{"text": "सभी", "type": "PER"}]} ```
+```json {"entities": [{"text": "भारतीय उच्चायोग", "type": "ORG"}]} ```
+```json {"entities": [{"text": "गाजियाबाद", "type": "LOC"}]} ```
+```json {"entities": [{"text": "निजी क्षेत्र के प्रतिष्ठान", "type": "ORG"}]} ```
+```json {"entities": [{"text": "थ्रोट स्वाब", "type": "LOC"}]} ```
+```json {"entities": [{"text": "पुलिस", "type": "ORG"}]} ```
+```json {"entities": [{"text": "आधिकारियों", "type": "ORG"}]} ```
+```json {"entities": [{"text": "अभिनेत्री", "type": "PER"}]} ```
+```json {"entities": [{"text": "रक्षा मंत्रालय", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पंजाब", "type": "LOC"}, {"text": "हरियाणा", "type": "LOC"}, {"text": "राजस्थान", "type": "LOC"}, {"text": "मध्य प्रदेश", "type": "LOC"}, {"text": " तेलंगाना", "type": "LOC"}, {"text": "आंध्र प्रदेश", "type": "LOC"}, {"text": "महाराष्ट्र", "type": "LOC"}, {"text": "गुजरात", "type": "LOC"}, {"text": " ओडिशा", "type": "LOC"}]} ```
+```json {"entities": [{"text": "उन्होंने", "type": "PER"}, {"text": "इस आरोप को", "type": "PER"}, {"text": "ठुकरा दिया", "type": "PER"}, {"text": "कि", "type": "ORG"}, {"text": "जर्मन खुफिया एजेंसी बीएनडी", "type": "ORG"}, {"text": "ने", "type": "PER"}, {"text": "अपने", "type": "PER"}, {"text": "अमेरिकी साथियों को", "type": "PER"}, {"text": "अवैध रूप से", "type": "PER"}, {"text": "जर्मन नागरिकों के", "type": "PER"}, {"text": "जानकारी दी", "type": "PER"}]} ```
+```json {"entities": [{"text": "विटामिन ए", "type": "PER"}]} ```
+```json {"entities": [{"text": "लॉस एंजिलिस टाइम्स", "type": "ORG"}]} ```
+```json {"entities": [{"text": "माइक्रोसॉफ्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "आईएचजीएफ", "type": "ORG"}, {"text": "1994", "type": "DATE"}]} ```
+```json {"entities": [{"text": "क्यूईएनएफ", "type": "ORG"}, {"text": "एडमिरल सुनील लांबा", "type": "PER"}, {"text": "पीवीएसएम", "type": "ORG"}, {"text": "एवीएसएम", "type": "ORG"}, {"text": "एडीसी", "type": "PER"}, {"text": "स्टाफ कमेटी के चेयरमेन चीफ", "type": "PER"}, {"text": "भारतीय नौसेना के अन्य वरिष्ठ अधिकारी", "type": "PER"}]} ```
+```json {"entities": [{"text": "हिंदू", "type": "ORG"}, {"text": "हिंदू धर्म", "type": "PER"}, {"text": "हम", "type": "PER"}, {"text": "हिंदू राष्ट्र", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "टैक्स", "type": "PER"}, {"text": "दरें", "type": "PER"}]} ```
+```json {"entities": [{"text": " केन्द्रीय", "type": "ORG"}, {"text": "शहरी विकास मंत्री", "type": "PER"}, {"text": "श्री जयपाल रेड्डी", "type": "PER"}, {"text": "उनके मंत्रालय ने", "type": "PER"}, {"text": "राज्य को", "type": "PER"}, {"text": "सलाह दी है", "type": "PER"}, {"text": "सड़क के निर्माण और चौड़ा करते समय", "type": "PER"}, {"text": "पैथ के पर्याप्त प्रावधान किए जाएं", "type": "PER"}]} ```
+```json {"entities": [{"text": "वेस्टइंडीज", "type": "ORG"}]} ```
+```json {"entities": [{"text": " बीएसए", "type": "ORG"}]} ```
+```json {"entities": [{"text": "मोदी", "type": "PER"}, {"text": "देश", "type": "LOC"}, {"text": "प्रधान न्यायाधीश", "type": "PER"}, {"text": "सुप्रीम कोर्ट", "type": "ORG"}, {"text": "की मौजूदगी", "type": "PER"}, {"text": "संगठन", "type": "ORG"}, {"text": "मुकदमा", "type": "PER"}, {"text": "प्रबंधन प्रणाली", "type": "ORG"}, {"text": "बुधवार को", "type": "DATE"}]} ```
+```json {"entities": [{"text": "7 दिसम्बर 2007", "type": "DATE"}]} ```
+```json {"entities": [{"text": "इराक", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सेंट थॉमस कॉलेज", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सलमान खान", "type": "PER"}]} ```
+```json {"entities": [{"text": " एक्सप्रेसवे", "type": "LOC"}, {"text": "राष्ट्रीय राजमार्ग आठ", "type": "LOC"}, {"text": "इंदिरागांधी एयरपोर्ट", "type": "ORG"}, {"text": "दालतपुरा", "type": "LOC"}, {"text": "राष्ट्रीय राजमार्ग - 8", "type": "LOC"}]} ```
+```json {"entities": [{"text": "दोनों", "type": "PER"}, {"text": "लक्षित नेता", "type": "PER"}, {"text": "कांग्रेस", "type": "ORG"}, {"text": " महासचिव", "type": "PER"}, {"text": "गुलाम नबी आजाद", "type": "PER"}, {"text": "सोनिया गांधी", "type": "PER"}, {"text": "राजनीतिक सचिव", "type": "PER"}, {"text": "अहमद पटेल", "type": "PER"}]} ```
+```json {"entities": [{"text": "Nूर", "type": "PER"}]} ```
+```json {"entities": [{"text": "मंत्रालय", "type": "ORG"}]} ```
+```json {"entities": [{"text": "संख्या", "type": "LOC"}]} ```
+```json {"entities": [{"text": "कॉरपोरेट मीडिया", "type": "ORG"}, {"text": "सोशल मीडिया", "type": "ORG"}, {"text": "यह बात", "type": "LOC"}]} ```
+```json {"entities": [{"text": "प्रधानमंत्री", "type": "PER"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "नेशनल एग्रीकल्चर मार्केट (एनएएम)", "type": "ORG"}, {"text": "केंद्र सरकार", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भारत", "type": "ORG"}]} ```
+```json {"entities": [{"text": "mukesser", "type": "PER"}, {"text": "स्थलों पर", "type": "LOC"}, {"text": "सुरक्षा बलों", "type": "ORG"}, {"text": "अभियानों", "type": "PER"}, {"text": "बचाने", "type": "PER"}, {"text": "के लिए", "type": "LOC"}, {"text": "कश्मीर", "type": "LOC"}, {"text": "में", "type": "LOC"}, {"text": "पथराव करने वालों", "type": "PER"}, {"text": "को", "type": "LOC"}, {"text": "उठाने", "type": "PER"}, {"text": ". . .", "type": "UNKNOWN"}]} ```
+```json {"entities": [{"text": "अगस्त 2015", "type": "DATE"}]} ```
+```json {"entities": [{"text": "कंगना रानौत", "type": "PER"}]} ```
+```json {"entities": [{"text": "उन्होंने", "type": "PER"}]} ```
+```json {"entities": [{"text": "हमारे", "type": "ORG"}, {"text": "नेटवर्क", "type": "LOC"}, {"text": "मोबाइल डाटा", "type": "LOC"}]} ```
+```json {"entities": [{"text": " कंगना रनौत", "type": "PER"}]} ```
+```json {"entities": [{"text": "मणिकर्णिकाः", "type": "PER"}]} ```
+```json {"entities": [{"text": "के रिलीज", "type": "PER"}]} ```
+```json {"entities": [{"text": "भाजपा", "type": "ORG"}, {"text": "प्रमोद महाजन", "type": "PER"}, {"text": "पूनम महाजन", "type": "PER"}, {"text": "सचिव", "type": "PER"}]} ```
+```json {"entities": [{"text": "डीसीएचएल", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भाजपा", "type": "ORG"}]} ```
+```json {"entities": [{"text": "आयरलैंड", "type": "LOC"}], {"text": "टीम", "type": "ORG"}]} ```
+```json {"entities": [{"text": "2002", "type": "DATE"}, {"text": "डेनमार्क", "type": "LOC"}, {"text": "36", "type": "AGE"}, {"text": "के", "type": "LOC"}, {"text": "सυνन्यास", "type": "EVENT"}]} ```
+```json {"entities": [{"text": "नियाल", "type": "PER"}, {"text": "ब्रायन", "type": "ORG"}, {"text": "आयरलैंड टीम", "type": "ORG"}, {"text": "विकेटकीपर", "type": "PER"}]} ```
+```json {"entities": [{"text": "यूक्रेन", "type": "LOC"}]} ```
+```json {"entities": [{"text": "रेस", "type": "PER"}, {"text": "3", "type": "LOC"}, {"text": "अदाय", "type": "PER"}]} ```
+```json {"entities": [{"text": "स्वदेशी", "type": "LOC"}, {"text": "फाइटर जेट", "type": "PER"}, {"text": "तेजस", "type": "PER"}, {"text": "लाइट कॉम्बेट हेलीकॉप्टर", "type": "PER"}, {"text": "एलसीएच", "type": "ORG"}]} ```
+```json {"entities": [{"text": "बलदेव", "type": "PER"}, {"text": "सूबेदार मेजर ब्रह्मू", "type": "ORG"}, {"text": " सीताराम भारद्वाज", "type": "PER"}, {"text": "पड़ोसी", "type": "LOC"}]} ```
+```json {"entities": [{"text": "20 हजार", "type": "NUM"}, {"text": "पुस्तकें", "type": "LOC"}, {"text": "रैन बसेरा परिसर", "type": "LOC"}]} ```
+```json {"entities": [{"text": "टॉयलेट", "type": "LOC"}, {"text": "बिलासपुर", "type": "LOC"}, {"text": "दिल्ली की टीम", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पश्चi ttk", "type": "LOC"}], {"text": "फ़िलिस्तीनियों", "type": "PER"}]} ```
+```json {"entities": [{"text": " जदयू", "type": "ORG"}]} ```
+```json {"entities": [{"text": "विधानसभा चुनाव", "type": "ORG"}]} ```
+```json {"entities": [{"text": "कन्व्", "type": "ORG"}, {"text": "नेशनल आरटीआई फोरम", "type": "ORG"}]} ```
+```json {"entities": [{"text": " महंगाई", "type": "LOC"}, {"text": "कांग्रेस", "type": "ORG"}, {"text": "विपक्षी पार्टियां", "type": "ORG"}, {"text": "मोदी सरकार", "type": "ORG"}, {"text": "18 जुलाई", "type": "DATE"}]} ```
+```json {"entities": [{"text": "Aussie team", "type": "ORG"}]} ```
+```json {"entities": [{"text": "प्रणब मुखर्जी", "type": "PER"}]} ```
+```json {"entities": [{"text": "हुसैनाबाद एसडीपीओ मनोज कुमार महतो", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सेरेना", "type": "PER"}, {"text": "मार्क नाइट", "type": "ORG"}, {"text": "हेराल्ड सन", "type": "LOC"}, {"text": "फिर से कैरीकेचर", "type": "PER"}]} ```
+```json {"entities": [{"text": "कॉलेज", "type": "ORG"}, {"text": "कला", "type": "ART"}, {"text": "विज्ञान", "type": "SCIENCE"}, {"text": "BA", "type": "DEG"}, {"text": "परीक्षा", "type": "EVENT"}, {"text": "महीना", "type": "DATE"}, {"text": "बीबीओयू", "type": "DATE"}, {"text": "समय तालिका", "type": "TABLE"}, {"text": "201 9 मार्च / अप्रैल में आयोजित करता है", "type": "EVENT"}]} ```
+```json {"entities": [{"text": "नथूराम", "type": "PER"}, {"text": "गौधीजी", "type": "ORG"}, {"text": "हत्या", "type": "PER"}, {"text": "किया गया", "type": "PER"}, {"text": "मृत्यु", "type": "PER"}, {"text": "सजा", "type": "PER"}]} ```
+```json {"entities": [{"text": "पाकिस्तान", "type": "LOC"}, {"text": "नेशनल असेंबली", "type": "ORG"}, {"text": "प्रधानमंत्री", "type": "PER"}]} ```
+```json {"entities": [{"text": "इमरान खान", "type": "PER"}]} ```
+```json {"entities": [{"text": "पाकिस्तान तहरीक - ए - इंसाफ पार्टी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "नीति आयोग", "type": "ORG"}]} ```
+```json {"entities": [{"text": "मध्य प्रदेश", "type": "LOC"}], [{"text": "एससी / एसटी एक्ट", "type": "ORG"}], [{"text": "BIPC", "type": "ORG"}]} ```
+```json {"entities": [{"text": "1971", "type": "DATE"}, {"text": "भारत", "type": "LOC"}, {"text": "बांग्लादेशी", "type": "LOC"}, {"text": "केंद्र", "type": "ORG"}]} ```
+```json {"entities": [{"text": "मनिश काका", "type": "PER"}]} ```
+```json {"entities": [{"text": "Jोधpur", "type": "LOC"}]} ```
+```json {"entities": [{"text": "क्रांतिदूत", "type": "PER"}, {"text": "आज़ादी", "type": "LOC"}, {"text": "पन्द्रह दिन", "type": "DATE"}, {"text": "14 अगस्त, 1947", "type": "DATE"}, {"text": "सुबह 9 बजे", "type": "TIME"}, {"text": "पाकिस्तान", "type": "ORG"}, {"text": "भारत", "type": "ORG"}, {"text": "आज़ाद", "type": "LOC"}]} ```
+```json {"entities": [{"text": "लघु उद्योग भारती", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सोमवार", "type": "DATE"}]} ```
+```json {"entities": [{"text": "भारतीय", "type": "ORG"}, {"text": "भाषाएँ", "type": "LOC"}, {"text": "सी – डैक", "type": "ORG"}, {"text": "मुंबई में", "type": "LOC"}, {"text": "इंडियन लेंग्वेज रिसोर्सेस सेंटर", "type": "ORG"}, {"text": "कंप्यूटर के क्षेत्र में", "type": "LOC"}, {"text": "अनुसंधान", "type": "PER"}]} ```
+```json {"entities": [{"text": "करण जौहर", "type": "ORG"}, {"text": "इंस्टाग्राम", "type": "LOC"}, {"text": "आलिया भट्ट", "type": "PER"}, {"text": "यश", "type": "PER"}]} ```
+```json {"entities": [{"text": "ट्रंप", "type": "PER"}]} ```
+```json {"entities": [{"text": "sऊदी अरब", "type": "ORG"}]} ```
+```json {"entities": [{"text": "इनेलो", "type": "ORG"}, {"text": "हर वर्ग", "type": "LOC"}, {"text": "लोगों", "type": "PER"}, {"text": "सुरक्षा", "type": "VERB"}]} ```
+```json {"entities": [{"text": "मोंगिया", "type": "PER"}, {"text": "चंडीगढ़", "type": "LOC"}, {"text": "गृह मंत्री", "type": "PER"}, {"text": "अमित शाह", "type": "PER"}, {"text": "समूचे संकट", "type": "LOC"}, {"text": "समाधान के लिये पुरजोर मांग करेंगें", "type": "PER"}]} ```
+```json {"entities": [{"text": "एक्सिडेंटल प्राइम मिनिस्टर", "type": "PER"}]} ```
+```json {"entities": [{"text": " शिल्पा", "type": "PER"}]} ```
+```json {"entities": [{"text": "मध्य प्रदेश", "type": "LOC"}, {"text": "सतना जिला", "type": "LOC"}, {"text": "तेलंगाना जिला", "type": "LOC"}, {"text": "कुर्नूल जिला", "type": "LOC"}, {"text": "ईसाई समुदाय", "type": "PER"}]} ```
+```json {"entities": [{"text": " तहसील स्तर पर", "type": "LOC"}, {"text": "रायपुर तहसील", "type": "LOC"}, {"text": "तहसील के लिए", "type": "LOC"}, {"text": "बाढ़ नियंत्रण प्रभारी", "type": "PER"}, {"text": "उमेश साहू", "type": "PER"}, {"text": "मोबाइल नंबर", "type": "PER"}, {"text": "83053 - 77283", "type": "PER"}, {"text": "प्रभागीय अधिकारी तथा नियंत्रण कक्ष", "type": "PER"}, {"text": "दूरभाष नंबर", "text": "0771 - 2224163", "type": "PER"}]} ```
+```json {"entities": [{"text": "Association", "type": "ORG"}]} ```
+```json {"entities": [{"text": "एनडीए", "type": "ORG"}, {"text": "बिहार के मुख्यमंत्री नीतीश कुमार", "type": "PER"}, {"text": "जनता दल यूनाइटेड ( जेडीयू )", "type": "ORG"}]} ```
+```json {"entities": [{"text": "श्रीनगर", "type": "LOC"}, {"text": "नौ अप्रैल", "type": "DATE"}, {"text": "जम्मू कश्मीर", "type": "LOC"}, {"text": "उच्च न्यायालय", "type": "ORG"}, {"text": "राष्ट्रीय राजमार्ग", "type": "LOC"}, {"text": "मंगलवार", "type": "DATE"}, {"text": "राज्यपाल", "type": "ORG"}, {"text": "राज्य", "type": "LOC"}, {"text": "भारत", "type": "LOC"}, {"text": "उच्च न्यायालय", "type": "ORG"}]} ```
+```json {"entities": [{"text": "वो", "type": "PER"}, {"text": "कई", "type": "PER"}, {"text": "मामले में", "type": "LOC"}, {"text": "या तो", "type": "ORG"}, {"text": "गवाह", "type": "PER"}, {"text": "हैं", "type": "PER"}, {"text": "या", "type": "ORG"}, {"text": "फिर", "type": "ORG"}, {"text": "शिकायतकर्ता", "type": "PER"}, {"text": "इसलिए", "type": "ORG"}, {"text": "राज्य पुलिस द्वारा", "type": "ORG"}, {"text": "उन्हें", "type": "PER"}, {"text": "सुरक्षा", "type": "LOC"}, {"text": "प्रदान की गई", "type": "PER"}]} ```
+```json {"entities": [{"text": "नीतीश कुमार", "type": "PER"}]} ```
+```json {"entities": [{"text": "एफआईआर", "type": "PER"}]} ```
+```json {"entities": [{"text": "मीडिया रिपोर्ट्स", "type": "ORG"}]} ```
+```json {"entities": [{"text": "1998", "type": "DATE"}, {"text": "मार्को एबी सक्सोन", "type": "ORG"}, {"text": "इंग्लैंड", "type": "LOC"}, {"text": "1998", "type": "DATE"}]} ```
+```json {"entities": [{"text": "एचजीएस", "type": "ORG"}, {"text": "धालीवाल", "type": "PER"}, {"text": "आईपीएस", "type": "PER"}, {"text": "दिल्ली में", "type": "LOC"}]} ```
+```json {"entities": [{"text": "49", "type": "LOC"}, {"text": "1", "type": "LOC"}, {"text": "over", "type": "PER"}, {"text": "Ramba Dhoni", "type": "ORG"}, {"text": "2", "type": "LOC"}]} ```
+```json {"entities": [{"text": "कॉलेज", "type": "ORG"}, {"text": " बीएससी तृतीय वर्ष", "type": "PER"}, {"text": "छात्रा", "type": "PER"}, {"text": "रितिका", "type": "PER"}, {"text": " बीएससी द्वितीय वर्ष", "type": "PER"}, {"text": "मानसी", "type": "PER"}, {"text": "मधु", "type": "PER"}, {"text": "काजल", "type": "PER"}, {"text": "गिल", "type": "PER"}, {"text": "मीनू", "type": "PER"}, {"text": " बीए द्वितीय वर्ष", "type": "PER"}, {"text": "टीनू", "type": "PER"}, {"text": "दहिया", "type": "PER"}, {"text": "पूजा", "type": "PER"}, {"text": "प्रियका", "type": "PER"}, {"text": "नेहा", "type": "PER"}, {"text": "दहिया", "type": "PER"}]} ```
+```json {"entities": [{"text": " ग्रेटर नोएडाः", "type": "LOC"}]} ```
+```json {"entities": [{"text": "तमीम इकबाल", "type": "PER"}]} ```
+```json {"entities": [{"text": "موقع", "type": "LOC"}], [{"text": "सदर अस्पताल", "type": "PER"}], [{"text": "जिले", "type": "LOC"}], [{"text": "उपायुक्त", "type": "PER"}], [{"text": "पुलिस अधीक्षक", "type": "PER"}], [{"text": "ग्रामीण", "type": "LOC"}], [{"text": "प्रश्न", "type": "PER"}]} ```
+```json {"entities": [{"text": "3 सितम्बर", "type": "DATE"}, {"text": "episodes", "type": "EVENT"}, {"text": "show", "type": "ORG"}, {"text": "Big B", "type": "PER"}, {"text": "woman", "type": "PER"}, {"text": " वचन दिया", "type": "ACTION"}]} ```
+```json {"entities": [{"text": "बागपत", "type": "LOC"}, {"text": "गोहत्या", "type": "ORG"}, {"text": "पुलिस", "type": "PER"}, {"text": "तुल्य मंत्री", "type": "PER"}, {"text": "कुलदीप उज्वल का पिता", "type": "PER"}, {"text": "धर्मपाल", "type": "PER"}, {"text": "डांट", "type": "PER"}]} ```
+```json {"entities": [{"text": "संदेह", "type": "PER"}]} ```
+```json {"entities": [{"text": "रेड कारपेट", "type": "LOC"}, {"text": "टीवी शो ' नागिन'", "type": "PER"}, {"text": "मौनी राय", "type": "PER"}, {"text": "जेनिफर विंगेट", "type": "PER"}, {"text": "श्मिर देसाई", "type": "PER"}, {"text": "काम्या पंजाबी", "type": "LOC"}, {"text": "देबिना बनर्जी", "type": "PER}]} ```
+```json {"entities": [{"text": "लीग", "type": "ORG"}]} ```
+```json {"entities": [{"text": "प्रशांत किशोर", "type": "PER"}]} ```
+```json {"entities": [{"text": " वैलेंटाइन्स डे", "type": "DATE"}]} ```
+```json {"entities": [{"text": "सुनीता", "type": "PER"}]} ```
+```json {"entities": [{"text": "प्रिंस नरुला", "type": "PER"}]} ```
+```json {"entities": [{"text": "बायर्न म्यूनिख", "type": "ORG"}]} ```
+```json {"entities": [{"text": " टोक्यो", "type": "LOC"}, {"text": "13 जून", "type": "DATE"}]} ```
+```json {"entities": [{"text": "मनाली", "type": "LOC"}, {"text": "SUDM बलवीर सिंह", "type": "PER"}, {"text": "SUDM बलवीर सिंह", "type": "PER"}]} ```
+```json {"entities": [{"text": "गृह मंत्री", "type": "PER"}, {"text": "अमित शाह", "type": "PER"}, {"text": "बेट", "type": "PER"}, {"text": "जय शाह बीसीसीआई के सचिव", "type": "PER"}, {"text": "जबकि", "type": "ORG"}, {"text": "अनु अनुराग ठाकुर", "type": "PER"}, {"text": "भाई", "type": "PER"}, {"text": "अरुण सिंह", "type": "PER"}, {"text": "टॉकर", "type": "PER"}, {"text": "बाрисо", "type": "PER"}, {"text": "टॉकर", "type": "PER"}]} ```
+```json {"entities": [{"text": "Home", "type": "ORG"}, {"text": "खेल", "type": "PER"}, {"text": "चैंपियंस लीग", "type": "ORG"}, {"text": "फाइनल", "type": "PER"}]} ```
+```json {"entities": [{"text": "शहरी विकास मंत्रालय", "type": "ORG"}]} ```
+```json {"entities": [{"text": "हजारकां", "type": "PER"}]} ```
+```json {"entities": [{"text": "सिलह", "type": "PER"}]} ```
+```json {"entities": [{"text": "इस ट्रायल में शामिल रहे", "type": "PER"}, {"text": "एक वरिष्ठ वैज्ञानिक डॉक्टर आरएस शर्मा", "type": "PER"}, {"text": "का कहना है", "type": "PER"}, {"text": "यह इंजेक्शन पूरी तरह तैयार है", "type": "PER"}, {"text": "केवल ड्रग कंट्रोलर से इसकी अनुमति लिया जाना बाक़ी है", "type": "PER"}]} ```
+```json {"entities": [{"text": "दीपिका पादुकोण", "type": "PER"}]} ```
+```json {"entities": [{"text": "पानीपत", "type": "LOC"}, {"text": "गांव न्यौल्था", "type": "LOC"}, {"text": "धर्मवीर", "type": "PER"}, {"text": "राजकुमार", "type": "PER"}, {"text": "65 वर्षीय", "type": "PER"}, {"text": "अगवानपुर - पुरखास रोड", "type": "LOC"}, {"text": "राहुल भट्ठा कंपनी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "टेंडर", "type": "PER"}]} ```
+```json {"entities": [{"text": "हिसार", "type": "LOC"}, {"text": "11 जनवरी", "type": "DATE"}, {"text": "सर्व कर्मचारी संघ से संबंधित", "type": "ORG"}, {"text": "हरियाणा राज्य", "type": "LOC"}, {"text": "चतुर्थ श्रेणी सरकारी कर्मचारी यूनियन की", "type": "ORG"}, {"text": "मीटिंग", "type": "ORG"}, {"text": "रामगोपाल", "type": "PER"}]} ```
+```json {"entities": [{"text": "ऐ", "type": "LOC"}, {"text": "जज़बा", "type": "PER"}]} ```
+```json {"entities": [{"text": "68वें गणतंत्र दिवस", "type": "PER"}]} ```
+```json {"entities": [{"text": " न्यायालय", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सुमन मल्लार", "type": "PER"}]} ```
+```json {"entities": [{"text": "टाटा ट्रस्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "प्रक्षेपण", "type": "ORG"}, {"text": "मिशन", "type": "PER"}, {"text": "पीएम", "type": "PER"}, {"text": "मोदी", "type": "PER"}, {"text": "टाटा ट्रस्ट", "type": "ORG"}, {"text": "कार्यक्रम", "type": "ORG"}, {"text": "सरकार", "type": "ORG"}]} ```
+```json {"entities": [{"text": "केंद्रीय मानव संसाधन विकास मंत्री", "type": "PER"}, {"text": "सोनिया", "type": "ORG"}, {"text": "पीक गांधी", "type": "PER"}]} ```
+```json {"entities": [{"text": "कराची", "type": "LOC"}, {"text": "पाकिस्तान", "type": "ORG"}, {"text": "मोहम्मद यूसुफ", "type": "PER"}]} ```
+```json {"entities": [{"text": "उत्तराखंड", "type": "LOC"}, {"text": "मुख्यमंत्री", "type": "PER"}, {"text": "हरीश रावत", "type": "PER"}]} ```
+```json {"entities": [{"text": "वही", "type": "PER"}, {"text": "आपदा जोखिम न्यूनीकरण", "type": "LOC"}, {"text": "राष्ट्रीय मंच", "type": "ORG"}, {"text": "सदस्य थे", "type": "PER"}]} ```
+```json {"entities": [{"text": " राजधानी", "type": "LOC"}, {"text": "के", "type": "ORG"}, {"text": "एक", "type": "PER"}, {"text": "निजी अस्पताल", "type": "ORG"}, {"text": "में", "type": "LOC"}, {"text": "कोटरा सुल्तानाबाद", "type": "ORG"}, {"text": "का", "type": "ORG"}, {"text": "एक", "type": "PER"}, {"text": "और", "type": "OR"}]} ```
+```json {"entities": [{"text": "एसीबी", "type": "ORG"}, {"text": "शा छापा मारकर", "type": "PER"}, {"text": "10 हजार रुपये", "type": "MONEY"}, {"text": "घूस", "type": "ACTION"}, {"text": "दीर्घ", "type": "LOC"}, {"text": "रंगेहाथों", "type": "PER"}, {"text": "पकड़ा", "type": "PER"}]} ```
+```json {"entities": [{"text": "सरकारी कंपनी", "type": "ORG"}, {"text": "गुजरात", "type": "LOC"}, {"text": "10 लाख टन क्षमता वाले स्मेल्टर", "type": "PER"}, {"text": "14 लाख टन क्षमता वाले स्मेल्टर", "type": "PER"}, {"text": "आंध्र प्रदेश में", "type": "LOC"}]} ```
+```json {"entities": [{"text": "बिजली विभाग", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सूमो", "type": "ORG"}, {"text": "कैराना", "type": "LOC"}, {"text": "मुजफ्फरनगर", "type": "LOC"}, {"text": "जगपाल", "type": "PER"}, {"text": "45", "type": "PER"}, {"text": "लोनी बार्डर", "type": "LOC"}]} ```
+```json {"entities": [{"text": "वह", "type": "PER"}, {"text": "पांच साथियों", "type": "PER"}, {"text": "ग्रेटर नोएडा", "type": "LOC"}, {"text": "परी चौक", "type": "LOC"}, {"text": "एक्सप्रेसवे", "type": "LOC"}, {"text": "सूमो", "type": "LOC"}, {"text": "शफीपुर", "type": "LOC"}]} ```
+```json {"entities": [{"text": "लखनऊ", "type": "LOC"}], [{"text": "कमलेष तिवारी", "type": "PER"}]} ```
+```json {"entities": [{"text": "एक साल तक", "type": "DATE"}, {"text": "टीवी चैनल", "type": "ORG"}, {"text": "रिलायंस रिलायंस", "type": "ORG"}, {"text": "होली बोनांजा", "type": "PRODUCT"}, {"text": "2018 - 03 - 04", "type": "DATE"}]} ```
+```json {"entities": [{"text": "अखिलेश", "type": "PER"}, {"text": "योगी", "type": "ORG"}, {"text": "यूपी", "type": "LOC"}, {"text": "शहजादे", "type": "ORG"}, {"text": " युवराज", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भारतीय जनता पार्टी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "अ hospitales", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सु सुप्रीम कोर्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पंजाब सरकार", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पंजाब सरकार", "type": "ORG"}]} ```
+```json {"entities": [{"text": "डिजिटल फोटोग्राफी", "type": "PER"}]} ```
+```json {"entities": [{"text": "भाजपा", "type": "ORG"}, {"text": "यम्बक तिवारी", "type": "PER"}, {"text": "मयंक तिवारी", "type": "PER"}]} ```
+```json {"entities": [{"text": "भाजपा विधायक", "type": "PER"}]} ```
+```json {"entities": [{"text": "राम मंदिर", "type": "LOC"}, {"text": "श्री श्री रविशंकर", "type": "PER"}, {"text": "भागवत", "type": "PER"}, {"text": "दो टूक", "type": "LOC"}]} ```
+```json {"entities": [{"text": "राष्ट्रीय स्वयंसेवक संघ", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पथ संचलन", "type": "PER"}]} ```
+```json {"entities": [{"text": "संगठन", "type": "ORG"}]} ```
+```json {"entities": [{"text": "उत्तराकावन", "type": "LOC"}], [{"text": "मुख्यमंत्री", "type": "PER"}], [{"text": "विजय बहुगुणा", "type": "PER"}], [{"text": "न्यायालय", "type": "ORG"}], [{"text": "न्यायालय", "type": "ORG"}], [{"text": "अदालत", "type": "ORG"}], [{"text": "ठण्डा", "type": "LOC"}], [{"text": "मामला", "type": "ORG"}], [{"text": "उत्तराकावन", "type": "LOC"}]} ```
+```json {"entities": [{"text": "ब्रिटेन", "type": "LOC"}, {"text": "राष्ट्रीय साइबर सुरक्षा केंद्र", "type": "ORG"}, {"text": "जीआरयू", "type": "ORG"}, {"text": "चार", "type": "NUM"}]} ```
+```json {"entities": [{"text": "ब्रिटिश अधिकारियों", "type": "ORG"}]} ```
+```json {"entities": [{"text": "यॉर्कशायर", "type": "LOC"}, {"text": "पुलिस ऑफिसर", "type": "PER"}, {"text": "मार्टिक विलीस", "type": "PER"}, {"text": " हाईवे", "type": "LOC"}, {"text": "ब्रिज", "type": "LOC"}, {"text": "दुर्घटनाग्रस्थ गाड़ी", "type": "PER"}]} ```
+```json {"entities": [   {     "text": "चंकी पांडे",     "type": "PER"   },   {     "text": "राजपाल यादव",     "type": "PER"   },   {     "text": "वरीना हुसैन",     "type": "PER"   },   {     "text": "टीवी ऐक्ट्रेस देवोलीना भट्टाचार्जी",     "type": "PER"   },   {     "text": "अंकिता लोखंडे",     "type": "PER"   },   {     "text": "रा राकेश वशिष्ठ",     "type": "PER"   },   {     "text": "महासिका शर्मा",     "type": "PER"   },   {     "text": "डैनी डी",     "type": "PER"   },   {     "text": "जीत",     "type": "PER"   },   {     "text": "सांसद चिराग पासवान",     "type": "ORG"   },   {     "text": "बॉक्सर विजेंद्र सिंह",     "type": "PER"   },   {     "text": "राहुल खंडेलवाल",     "type": "PER"   },   {     "text": "मेघना मलिक",     "type": "PER"   },   {     "text": "मिथुन चक्रवर्ती के बेटे महाक्षय चक्रवर्ती",     "type": "PER"   },   {     "text": "दयानंद शेट्टी",     "type": "PER"   },   {     "text": "फैजी बू",     "type": "PER"   },   {     "text": "सोनल चौहान",     "type": "PER"   },   {     "text": "सिद्धार्थ शुक्ला",     "type": "PER"   } ] ```
+```json {"entities": [{"text": "आईसीआईसीआई बैंक", "type": "ORG"}]} ```
+```json {"entities": [{"text": "कलेक्टर", "type": "ORG"}, {"text": "अदिम जाति कल्याण विभाग", "type": "ORG"}, {"text": "छात्रावास", "type": "LOC"}]} ```
+```json {"entities": [{"text": " मेरठ", "type": "LOC"}, {"text": "मेरठ", "type": "LOC"}, {"text": "खरगोन", "type": "LOC"}, {"text": "खरगोन", "type": "LOC"}, {"text": "अंग्रेजों के खिलाफ", "type": "PER"}, {"text": "सैनिकों", "type": "PER"}, {"text": "क्रांति", "type": "PER"}, {"text": "बिगुल", "type": "PER"}, {"text": "बजाया था", "type": "PER"}, {"text": "मेरठ", "type": "LOC"}, {"text": "महान योद्धा", "type": "PER"}, {"text": "स्वाधिनता सैनानी", "type": "PER"}, {"text": "आंदोलन", "type": "PER"}]} ```
+```json {"entities": [{"text": "एयर इंडिया", "type": "ORG"}]} ```
+```json {"entities": [{"text": "इन दोनों", "type": "ORG"}, {"text": "कंगारू टीम", "type": "ORG"}, {"text": "ग्लेन मैक्सवेल", "type": "PER"}, {"text": "31 गेंदो", "type": "QUANT"}, {"text": "47 रनों", "type": "QUANT"}]} ```
+```json {"entities": [{"text": "प्रधानमंत्री", "type": "PER"}]} ```
+```json {"entities": [{"text": "ज़फ़र हुसैन", "type": "PER"}]} ```
+```json {"entities": [{"text": "मुख्यमंत्री योगी आदित्यनाथ", "type": "PER"}]} ```
+```json {"entities": [{"text": "पीएम मोदी", "type": "PER"}]} ```
+```json {"entities": [{"text": "कीड़गंज", "type": "LOC"}, {"text": "इंद्रपुरी कॉलोनी", "type": "LOC"}, {"text": "सुमित कुमार", "type": "PER"}, {"text": "सचिन", "type": "PER"}, {"text": "विकास सिंह", "type": "PER"}, {"text": "शशांक कुमार यादव", "type": "PER"}]} ```
+```json {"entities": [{"text": "धोई", "type": "PER"}]} ```
+```json {"entities": [{"text": "बंगला", "type": "LOC"}, {"text": "विवाद", "type": "PER"}, {"text": "2017", "type": "DATE"}, {"text": "सत्ता से बेदखल", "type": "PER"}, {"text": "नीतीश सरकार", "type": "ORG"}, {"text": "तेज़िश यादव", "type": "PER"}, {"text": "उपस्थानी", "type": "LOC"}, {"text": "पोलो रोड बंगला", "type": "LOC"}, {"text": "5", "type": "NUMBER"}]} ```
+```json {"entities": [{"text": "मप्र हाईकोर्ट", "type": "ORG"}, {"text": "भोपाल", "type": "LOC"}, {"text": "लाइन", "type": "LOC"}, {"text": "बाजार मूल्य", "type": "PER"}]} ```
+```json {"entities": [{"text": "विराट", "type": "PER"}]} ```
+```json {"entities": [{"text": "अस्पताल", "type": "LOC"}]} ```
+```json {"entities": [{"text": "एक दिन बाद", "type": "DATE"}, {"text": "देश की संघीय जांच एजेंसी", "type": "ORG"}, {"text": "नेपाल दूरसंचार अथॉरिटी", "type": "ORG"}, {"text": "PUBG", "type": "ORGANIZATION"}, {"text": "मोबाईल प्रोवाइडर्स", "type": "ORGANIZATION"}, {"text": "नेटवर्क सेवा प्रदाताओं", "type": "ORGANIZATION"}, {"text": "Metropolitan Crime Division", "type": "ORG"}, {"text": "धीरज प्रताप सिंह", "type": "PERSON"}]} ```
+```json {"entities": [{"text": "प्रकाश बादल", "type": "PER"}]} ```
+```json {"entities": [{"text": "इलाहाबाद हाइकोर्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "उत्तराक्शा", "type": "LOC"}, {"text": "आयुर्वेद", "type": "ORG"}, {"text": "विश्व विघालय", "type": "ORG"}, {"text": "केलेजों", "type": "PER"}, {"text": "फी", "type": "PER"}, {"text": "बढ़ोत्तरी", "type": "PER"}, {"text": "एंव", "type": "PER"}, {"text": "छात्रों", "type": "PER"}, {"text": "उत्तराक्ला", "type": "PER"}, {"text": "कार्यकताओं", "type": "PER"}, {"text": "आज", "type": "DATE"}, {"text": "घंटाघर", "type": "LOC"}, {"text": "इंद्रमणी", "type": "LOC"}, {"text": "बडोनी", "type": "LOC"}, {"text": "की", "type": "LOC"}, {"text": "प्रतिमा", "type": "LOC"}, {"text": "समीप", "type": "LOC"}, {"text": "आज", "type": "DATE"}]} ```
+```json {"entities": [{"text": "आपको बता दें", "type": "ORG"}, {"text": "घर पर", "type": "LOC"}, {"text": "मसाला डोसा", "type": "FOOD"}, {"text": "बना बनाना", "type": "VERB"}, {"text": "बढ़ाना", "type": "VERB"}, {"text": "एक क्लासिक ट्विस्ट देना चाहिए", "type": "VERB"}, {"text": "स्टफ्ड सिंघाड़े", "type": "FOOD"}, {"text": "सिंघाड़े", "type": "FOOD"}, {"text": "मसाला डोसा", "type": "FOOD"}]} ```
+```json {"entities": [{"text": " हरियाणा", "type": "LOC"}, {"text": "मनोहर लाल", "type": "PER"}, {"text": "फरीदाबाद जिला", "type": "LOC"}, {"text": "बडखल विधानसभा निर्वाचन क्षेत्र", "type": "LOC"}]} ```
+```json {"entities": [{"text": "आर", "type": "LOC"}, {"text": "पार", "type": "LOC"}, {"text": "दूसरी", "type": "LOC"}]} ```
+```json {"entities": [{"text": " राजीव गांधी", "type": "PER"}]} ```
+```json {"entities": [{"text": "मुलाना", "type": "LOC"}]} ```
+```json {"entities": [{"text": "संघ", "type": "ORG"}, {"text": "प्रांतीय सचिव", "type": "PER"}, {"text": "व कोषाध्यक्ष", "type": "PER"}, {"text": "बिजली विभाग", "type": "ORG"}, {"text": "ट्रांसफार्मर", "type": "PER"}, {"text": "तेल", "type": "LOC"}, {"text": "केबल", "type": "LOC"}, {"text": "किसान", "type": "PER"}]} ```
+```json {"entities": [{"text": " जेटली", "type": "PER"}]} ```
+```json {"entities": [{"text": "सार्वजनिक क्षेत्र", "type": "ORG"}, {"text": "तेल कंपनियां", "type": "ORG"}, {"text": "भारत सरकार", "type": "ORG"}, {"text": "देश", "type": "LOC"}, {"text": "12 एथनॉल रिफाइनरी", "type": "ORG"}, {"text": "11 राज्यों", "type": "LOC"}]} ```
+```json {"entities": [{"text": "नई दिल्ली", "type": "LOC"}, {"text": "निर्वाचन आयोग", "type": "ORG"}, {"text": "असम", "type": "LOC"}, {"text": "लोकसभा चुनाव", "type": "EVENT"}]} ```
+```json {"entities": [{"text": "हमीर दवा निर्माता संघ", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पूर्व सांसद", "type": "PER"}]} ```
+```json {"entities": [{"text": "भारतीय सेना", "type": "ORG"}]} ```
+```json {"entities": [{"text": "डॉ राजेन्द्र प्रसाद", "type": "PER"}]} ```
+```json {"entities": [{"text": "कवि श्रेष्ठ रवींद्रनाथ ठाकुर", "type": "ORG"}]} ```
+```json {"entities": [{"text": "राष्ट्रीय क्रिकेट अकादमी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "अरुण गुप्ता", "type": "PER"}]} ```
+```json {"entities": [{"text": "तमिलनाडु", "type": "LOC"}, {"text": "शिवगंगा लोकसभा क्षेत्र", "type": "LOC"}, {"text": "गढ़ माना जाता है", "type": "PER"}]} ```
+```json {"entities": [{"text": "देश", "type": "LOC"}, {"text": "कोलकता", "type": "LOC"}, {"text": "बीसी रॉय बच्चा अस्पताल", "type": "ORG"}, {"text": "गोर गोरखपुर", "type": "LOC"}, {"text": "आयुर्विज्ञान महाविद्यालय", "type": "ORG"}, {"text": "गोरपूरक", "type": "LOC"}, {"text": "साठ", "type": "NUM"}]} ```
+```json {"entities": [{"text": "एसके", "type": "PER"}, {"text": "डीएन", "type": "PER"}, {"text": "मनोज श्रीवास्तव", "type": "PER"}, {"text": "अनुप शर्मा", "type": "PER"}, {"text": "आरके पांडेय", "type": "ORG"}, {"text": "दलजीत सिंह", "type": "ORG"}, {"text": "सीएसएस बाजवा", "type": "ORG"}, {"text": "राजेश चौबे", "type": "PER"}]} ```
+```json {"entities": [{"text": "दिल्ली", "type": "LOC"}, {"text": "पंजाब", "type": "LOC"}, {"text": "हरियाणा", "type": "LOC"}, {"text": "हिमाचल प्रदेश", "type": "LOC"}, {"text": "उत्तराखंड", "type": "LOC"}, {"text": "यूपी", "type": "LOC"}]} ```
+```json {"entities": [{"text": " आंध्रप्रदेश", "type": "LOC"}, {"text": " पश्चिम बंगाल", "type": "LOC"}, {"text": " सीबीआई", "type": "ORG"}]} ```
+```json {"entities": [{"text": "ज्योतिर्विद जनार्दन शुक्ला", "type": "ORG"}]} ```
+```json {"entities": [{"text": "कांग्रेस", "type": "ORG"}, {"text": " नरेंद्र मोदी सरकार", "type": "ORG"}, {"text": "सोमवार", "type": "DATE"}]} ```
+```json {"entities": [{"text": " हरियाणा", "type": "LOC"}, {"text": "वित्त एवं राजस्व मंत्री", "type": "PER"}, {"text": "कैप्टन अभिमन्यु", "type": "PER"}, {"text": "भारत", "type": "LOC"}, {"text": "खाप व्यवस्था", "type": "PER"}]} ```
+```json {"entities": [{"text": "ली", "type": "PER"}]} ```
+```json {"entities": [{"text": "न्यूज 24 एनडीटीवी इंडिया", "type": "ORG"}]} ```
+```json {"entities": [{"text": "कांग्रेस", "type": "ORG"}]} ```
+```json {"entities": [{"text": "इस देश ने", "type": "ORG"}, {"text": "1941 से 1942 के बीच", "type": "DATE"}, {"text": "थाइलैंड", "type": "LOC"}, {"text": "मलेशिया", "type": "LOC"}, {"text": "ईन्डोनेशिया", "type": "LOC"}, {"text": "सिंगापुर", "type": "LOC"}, {"text": "फिलिपीन", "type": "LOC"}, {"text": "बर्मा", "type": "LOC"}]} ```
+```json {"entities": [{"text": "मुख्यमंत्री", "type": "PER"}, {"text": "श्रीमती वसुन्धरा राजे", "type": "PER"}, {"text": "प्रदेश", "type": "LOC"}, {"text": "ऐतिहासिक उपलब्धियों", "type": "LOC"}, {"text": "क्षेत्र में", "type": "LOC"}, {"text": "नई नई ऊँचाइयों", "type": "LOC"}]} ```
+```json {"entities": [{"text": "दिल्ली", "type": "LOC"}, {"text": "टेलीवन", "type": "ORG"}, {"text": "कंज्यूमर प्राइवेट लिमिटेड", "type": "ORG"}, {"text": "टेल्मार्केटिंग कंपनी", "type": "ORG"}, {"text": "दिव्या जीवन किट", "type": "LOC"}, {"text": "पुलिस", "type": "ORG"}]} ```
+```json {"entities": [{"text": "मोदी", "type": "ORG"}, {"text": "सरकार", "type": "ORG"}, {"text": "युवा", "type": "PER"}, {"text": "नौकरी", "type": "PER"}, {"text": "व्यवसाय", "type": "PER"}, {"text": "अपना", "type": "PER"}, {"text": "व्यवसाय", "type": "PER"}, {"text": "प्रारंभ करें", "type": "PER"}, {"text": "कौशल विकास योजना", "type": "PROGRAM"}, {"text": "मेक इन इंडिया", "type": "PROGRAM"}, {"text": "स्टार्टअप इंडियन", "type": "PROGRAM"}, {"text": "प्रधानमंत्री युवा उद्यमी योजना", "type": "PROGRAM"}, {"text": "प्रधानमंत्री मुद्रा योजना", "type": "PROGRAM"}]} ```
+```json {"entities": [{"text": "अमेरिकन एकेडमी ऑफ पीडियाट्रिक्स", "type": "ORG"}]} ```
+```json {"entities": [{"text": "देश", "type": "LOC"}, {"text": "जम्मू", "type": "LOC"}, {"text": "राजौंद", "type": "LOC"}]} ```
+```json {"entities": [{"text": " बाबरिया", "type": "LOC"}], [{"text": "बसपा", "type": "ORG"}], [{"text": "नर्मदा प्रसाद अहिरवार", "type": "PER"}], [{"text": "कांग्रेस", "type": "ORG"}], [{"text": "नर्मदा प्रसाद अहिरवार", "type": "PER"}], [{"text": "कांग्रेस", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भारतीय मुक्केबाजी फैडरेशन के चेयरमैन", "type": "ORG"}, {"text": "इंडियन ओलंपिक एसोसिएशन ( आईओए)", "type": "ORG"}, {"text": "इनेलो विधायक अभय सिंह चौटाला", "type": "PER"}, {"text": "चौधरी केसर डागर", "type": "PER"}]} ```
+```json {"entities": [{"text": "नारायण साईं", "type": "PER"}]} ```
+```json {"entities": [{"text": "कपिल शर्मा", "type": "ORG"}, {"text": "अमिताभ बच्चन", "type": "PER"}, {"text": "फिल्म", "type": "ORG"}, {"text": "गेस्ट", "type": "PER"}]} ```
+```json {"entities": [{"text": "मंत्री के खिलाफ दर्ज एफआईआर", "type": "PER"}]} ```
+```json {"entities": [{"text": "स्वामी", "type": "PER"}, {"text": "अग्निवेश", "type": "LOC"}, {"text": "के साथ", "type": "LOC"}, {"text": "हुई", "type": "LOC"}, {"text": "घटना", "type": "LOC"}, {"text": "पर", "type": "LOC"}, {"text": "अभी", "type": "LOC"}, {"text": "तक", "type": "LOC"}, {"text": "भाजपा", "type": "ORG"}, {"text": "या", "type": "LOC"}, {"text": "भाजपा के", "type": "LOC"}, {"text": "किसी", "type": "LOC"}, {"text": "नेता", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पीएम मोदी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "आप्सी", "type": "PER"}]} ```
+```json {"entities": [{"text": "सविता", "type": "PER"}]} ```
+```json {"entities": [{"text": "विदेश मंत्री", "type": "ORG"}]} ```
+```json {"entities": [{"text": "ट्विटर", "type": "ORG"}]} ```
+```json {"entities": [{"text": "जींद", "type": "LOC"}, {"text": "हप्र", "type": "LOC"}, {"text": "शहर के एकलव्य स्टेडियम", "type": "ORG"}, {"text": "गेट", "type": "LOC"}, {"text": "रविवार सायं", "type": "DATE"}, {"text": "4 बाइकों पर", "type": "ORG"}, {"text": "सخير", "type": "ORG"}, {"text": "8 - 10 युवकों ने", "type": "ORG"}, {"text": "अर्बन एस्टेट", "type": "LOC"}, {"text": "अक्षय ( 18 )", "type": "LOC"}]} ```
+```json {"entities": [{"text": "नई दिल्ली", "type": "LOC"}, {"text": "1993", "type": "DATE"}, {"text": "बम धमाकों के दोषी", "type": "PER"}, {"text": "याकूब मेमन", "type": "PER"}]} ```
+```json {"entities": [{"text": "सुप्रीम कोर्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "New Delhi", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सु सुप्रीम कोर्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "Salman khan", "type": "PER"}]} ```
+```json {"entities": [{"text": "भारतीय हॉकी टीम", "type": "ORG"}]} ```
+```json {"entities": [{"text": "शिमला", "type": "LOC"}, {"text": "कानपुर", "type": "LOC"}, {"text": "नाциона स्कूल ताइक्वांडो स्पर्धा", "type": "ORG"}, {"text": "प्रदेश टीम", "type": "PER"}, {"text": "प्रदेश का नाम रोशन किया है", "type": "PER"}]} ```
+```json {"entities": [{"text": "आयकर", "type": "ORG"}, {"text": "अधिकारियों", "type": "PER"}, {"text": "फाइनैंशल इंटेलिजेंस यूनिट", "type": "ORG"}, {"text": "बैंक", "type": "LOC"}, {"text": "काल धन", "type": "LOC"}]} ```
+```json {"entities": [{"text": "उसका घर", "type": "LOC"}]} ```
+```json {"entities": [{"text": "बैंक ऑफ इंडिया", "type": "ORG"}]} ```
+```json {"entities": [{"text": "फिल्मकार", "type": "PER"}, {"text": "संजय लीला भंसाली", "type": "PER"}, {"text": "पद्मावती", "type": "LOC"}, {"text": "सेट", "type": "LOC"}, {"text": "दीपिका पादुकोण", "type": "PER"}]} ```
+```json {"entities": [{"text": "गंगा", "type": "LOC"}], {"text": "हज़ार", "type": "NUM"}]} ```
+```json {"entities": [{"text": "राज्य वित्त आयोग", "type": "ORG"}]} ```
+```json {"entities": [{"text": "इस्लामिक स्टेट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "Kejriwal", "type": "PER"}]} ```
+```json {"entities": [{"text": "सुप्रीम कोर्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "BCCI", "type": "ORG"}, {"text": " धोनी", "type": "PER"}, {"text": "रांची", "type": "LOC"}, {"text": "उनके लिए", "type": "PREP"}]} ```
+```json {"entities": [{"text": "राम", "type": "PER"}]} ```
+```json {"entities": [{"text": "उधर", "type": "LOC"}, {"text": "जिला", "type": "ORG"}, {"text": "सामाजिक न्याय एवं अधिकारिता विभाग", "type": "ORG"}, {"text": "ऑसूचना", "type": "PER"}, {"text": "80", "type": "NUM"}, {"text": "27", "type": "NUM"}]} ```
+```json {"entities": [{"text": "पेरो", "type": "ORG"}, {"text": "होस्टल", "type": "ORG"}, {"text": "सीज", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सीएम पद", "type": "PER"}, {"text": "अड़े", "type": "PER"}, {"text": "भूटका", "type": "LOC"}]} ```
+```json {"entities": [{"text": "अमेरिकी महिला", "type": "PER"}]} ```
+```json {"entities": [{"text": "हाल ही में", "type": "DATE"}, {"text": "उस महिला का बयान", "type": "PER"}, {"text": "जर्मन मैगजीन ( Der Spiegel )", "type": "ORG"}]} ```
+```json {"entities": [{"text": "नए वैश्विक उत्सर्जन मानकों", "type": "ORG"}, {"text": "समुद्री शिपिंग उद्योग", "type": "LOC"}, {"text": "उच्च - सल्फर बंकर", "type": "ORG"}, {"text": "शिपिंग और ऊर्जा अधिकारियों", "type": "ORG"}, {"text": "वैश्विक गैस शिखर सम्मेलन", "type": "ORG"}]} ```
+```json {"entities": [{"text": "आधिकारियों", "type": "ORG"}, {"text": "इंडिया", "type": "LOC"}, {"text": " चाइना बॉर्डर रोड", "type": "LOC"}, {"text": "आइ का हिस्सा है", "type": "LOC"}]} ```
+```json {"entities": [{"text": "धोलेड़ा क्रेशर जोन", "type": "ORG"}]} ```
+```json {"entities": [{"text": "इंडिया", "type": "LOC"}, {"text": "ग्रीन", "type": "LOC"}, {"text": "151", "type": "LOC"}, {"text": "277", "type": "LOC"}, {"text": "सुरेश रैना", "type": "PER"}, {"text": "72", "type": "PER"}, {"text": "रॉबिन उथप्पा", "type": "PER"}, {"text": "88", "type": "PER"}, {"text": "कुलदीप यादव", "type": "PER"}, {"text": "6", "type": "PER"}]} ```
+```json {"entities": [{"text": " अरुण जेटली", "type": "PER"}]} ```
+```json {"entities": [{"text": "वादा", "type": "LOC"}, {"text": "पुलिस", "type": "ORG"}, {"text": "मेदांता अस्पताल", "type": "LOC"}, {"text": "जद", "type": "PER"}, {"text": "रितु", "type": "PER"}]} ```
+```json {"entities": [{"text": "राष्ट्रीय उत्थान", "type": "ORG"}, {"text": "रामलीला क्लब", "type": "ORG"}, {"text": "रामलीला कलाकार", "type": "PER"}, {"text": "दशहरा उत्सव", "type": "LOC"}, {"text": "चीख", "type": "LOC"}, {"text": "बच्चे", "type": "PER"}, {"text": "बच्ची", "type": "PER"}, {"text": "बच्चा", "type": "PER"}, {"text": "बच्चे", "type": "PER"}]} ```
+```json {"entities": [{"text": "चुनाव आचार संहिता", "type": "ORG"}]} ```
+```json {"entities": [{"text": "मनोज चुघ", "type": "PER"}]} ```
+```json {"entities": [{"text": "मुख्यमंत्री जयराम ठाकुर", "type": "PER"}]} ```
+```json {"entities": [{"text": "वि किशन", "type": "PER"}, {"text": "साल 1992", "type": "DATE"}, {"text": "पीताम्बर फिल्म", "type": "FILM"}, {"text": "बॉलीवुड", "type": "LOC"}, {"text": "बी ग्रेड फिल्म", "type": "FILM"}]} ```
+```json {"entities": [{"text": "उत्तर प्रदेशः", "type": "LOC"}, {"text": "इलाहाबाद", "type": "LOC"}, {"text": "बहुजन समाज पार्टी", "type": "ORG"}, {"text": "नेता", "type": "PER"}]} ```
+```json {"entities": [{"text": "धार", "type": "LOC"}, {"text": "बदनावर", "type": "LOC"}, {"text": "चक्काजाम", "type": "EVENT"}]} ```
+```json {"entities": [{"text": "मध्य प्रदेश के बरवानी ज़िले के बलवाड़ी", "type": "LOC"}]} ```
+```json {"entities": [{"text": "देश", "type": "LOC"}, {"text": "75 हजार करोड़ रुपये", "type": "MONEY"}, {"text": "ऑटो कंपोनेंट बाजार", "type": "ORG"}]} ```
+```json {"entities": [{"text": "इटली", "type": "LOC"}, {"text": "इंडोनेशिया", "type": "LOC"}, {"text": "इंस्टाग्राम ऐप", "type": "ORG"}]} ```
+```json {"entities": [{"text": "इंगलैंड", "type": "LOC"}, {"text": "टेस्ट शृृंखला", "type": "EVENT"}, {"text": "टीम इंडिया", "type": "ORG"}, {"text": " आईपीएल", "type": "ORG"}, {"text": "भारत", "type": "LOC"}, {"text": "भारत में क्रिकेट का जन्म", "type": "EVENT"}, {"text": "आईपील्स", "type": "EVENT"}]} ```
+```json {"entities": [{"text": "2007", "type": "DATE"}]} ```
+```json {"entities": [{"text": "बठिंडा", "type": "LOC"}, {"text": "शनिवार", "type": "DATE"}, {"text": "केंद्रीय मंत्री", "type": "PER"}, {"text": "अर्जुन राम मेघवाल", "type": "PER"}, {"text": "सीएए व एनआरसी", "type": "ORG"}, {"text": "जागरूकता अभियान", "type": "EVENT"}]} ```
+```json {"entities": [{"text": "रोहतक", "type": "LOC"}, {"text": " सांसद", "type": "PER"}, {"text": "दीपेंद्र हुड्डा", "type": "PER"}]} ```
+```json {"entities": [{"text": "राज्य सरकार", "type": "ORG"}]} ```
+```json {"entities": [{"text": " नरेंद्र", "type": "PER"}, {"text": "अत्री", "type": "PER"}, {"text": "प्रदेश विश्वविद्यालय", "type": "ORG"}, {"text": "तीन", "type": "NUM"}, {"text": "मर्तबा", "type": "NUM"}, {"text": "चुनाव", "type": "PER"}, {"text": "युवाओं", "type": "PER"}]} ```
+```json {"entities": [{"text": "फरीदाबाद", "type": "LOC"}, {"text": "12 मार्च ( हप्र ) एनएसयूआई कार्यकर्ताओं ने", "type": "PER"}, {"text": "प्रदेश के बजट के खिलाफ", "type": "PER"}]} ```
+```json {"entities": [{"text": "1982", "type": "DATE"}]} ```
+```json {"entities": [{"text": "अबीरल तिवारी", "type": "PER"}, {"text": "र राकेश", "type": "PER"}, {"text": "सдер एचडीएम", "type": "ORG"}, {"text": "अुल कलाम", "type": "ORG"}, {"text": "डेवआनंद", "type": "ORG"}, {"text": "संजय कुमार", "type": "PER"}, {"text": "Sூர்", "type": "PER"}, {"text": "Irfan नासिर खान", "type": "ORG"}, {"text": "सூர்"}} ```
+```json {"entities": [{"text": "को कोहली", "type": "PER"}]} ```
+```json {"entities": [{"text": "श्रीमती शीला त्यागी", "type": "PER"}]} ```
+```json {"entities": [{"text": "9 अप्रैल 2014", "type": "DATE"}]} ```
+```json {"entities": [{"text": "धनतेरस", "type": "PER"}]} ```
+```json {"entities": [{"text": "महेश भट्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": " ईशान", "type": "LOC"}, {"text": "नैऋत्य", "type": "LOC"}, {"text": "उत्तर दिशा", "type": "LOC"}]} ```
+```json {"entities": [{"text": "लिन", "type": "PER"}, {"text": "एंगस सैंपसन", "type": "ORG"}, {"text": "ली व्हेनल", "type": "ORG"}, {"text": "फिल्म", "type": "LOC"}, {"text": "फिल्म का मुख्य विलेन", "type": "PER"}]} ```
+```json {"entities": [{"text": "बागवानी", "type": "ORG"}, {"text": "विश्वविद्यालय", "type": "ORG"}, {"text": "नौणा", "type": "LOC"}, {"text": "डा . एच . सी . शर्मा", "type": "PER"}, {"text": "के कुलपति", "type": "PER"}, {"text": "हाँ", "type": "ADV"}]} ```
+```json {"entities": [{"text": "मल्लिका दुआ", "type": "PER"}]} ```
+```json {"entities": [{"text": "रवी कांबळे", "type": "PER"}]} ```
+```json {"entities": [{"text": " अखिल भारतीय विद्यार्थी परिषद", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पॉल एलन", "type": "PER"}]} ```
+```json {"entities": [{"text": "पी चिदंबरम", "type": "PER"}]} ```
+```json {"entities": [{"text": "1947", "type": "DATE"}, {"text": "पटना", "type": "LOC"}, {"text": "आदमी", "type": "PER"}, {"text": "प्रति बीघे", "type": "QUANTITY"}]} ```
+```json {"entities": [{"text": "गीदम", "type": "ORG"}, {"text": "जावंगा एजुकेशन सिटी", "type": "LOC"}, {"text": "आस्टाई विद्या मंदिर", "type": "ORG"}, {"text": "ख्याति", "type": "PER"}]} ```
+```json {"entities": [{"text": "भाजपा", "type": "ORG"}, {"text": "गिरिगराज सिंह", "type": "PER"}, {"text": "आरडीएपी", "type": "ORG"}, {"text": "तनवीर हसन", "type": "PER"}]} ```
+```json {"entities": [{"text": "Justices पीके जायसवाल", "type": "PER"}]} ```
+```json {"entities": [{"text": "विश्व हिंदू परिषद", "type": "ORG"}]} ```
+```json {"entities": [{"text": "अध्यक्ष", "type": "PER"}, {"text": "उपाध्यक्ष", "type": "PER"}, {"text": "जिला पंचायत", "type": "LOC"}]} ```
+```json {"entities": [{"text": "ऑटोमोटिव टायर मैन्युफैक्चरर्स एसोसिएशन", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सिता बेक तिर्की", "type": "PER"}]} ```
+```json {"entities": [{"text": "युवाओं", "type": "PER"}]} ```
+```json {"entities": [{"text": "सलमान खान", "type": "PER"}]} ```
+```json {"entities": [{"text": "ऑस्ट्रेलिया", "type": "LOC"}, {"text": "रविवार", "type": "DATE"}, {"text": "छह विकेट", "type": "EVENT"}, {"text": "धमाशी", "type": "EVENT"}, {"text": "टीम इंडिया", "type": "ORG"}]} ```
+```json {"entities": [{"text": "राष्ट्रपति भवन", "type": "LOC"}, {"text": "विज्ञप्ति", "type": "PER"}, {"text": "जरदारी", "type": "PER"}, {"text": "खेल", "type": "ORG"}, {"text": "रिश्ते", "type": "ORG"}, {"text": "दोनों देशों", "type": "LOC"}, {"text": "लोगों", "type": "LOC"}, {"text": "शांति और मित्रता", "type": "ORG"}]} ```
+```json {"entities": [{"text": "अनुर्ग", "type": "ORG"}]} ```
+```json {"entities": [{"text": "दोनों", "type": "ORG"}, {"text": "अनुराग", "type": "PER"}, {"text": "शुभ्रा शेट्टी", "type": "PER"}, {"text": "2016", "type": "DATE"}]} ```
+```json {"entities": [{"text": "सावरकर", "type": "PER"}]} ```
+```json {"entities": [{"text": "पुणे", "type": "LOC"}, {"text": "हिमानी सावरकर", "type": "PER"}]} ```
+```json {"entities": [{"text": "शिवाजी मराठा", "type": "PER"}, {"text": "लोकमान्य तिलक", "type": "PER"}, {"text": "हिन्दुत्व की पाती", "type": "PER"}, {"text": "सावरकर की फिलास्फी", "type": "PER"}, {"text": "गोडसे की थ्योरी", "type": "PER"}]} ```
+```json {"entities": [{"text": "बैठक", "type": "LOC"}, {"text": "धर्म", "type": "PER"}, {"text": "सम्राट स्वामी करपात्री जी", "type": "PER"}, {"text": "गोरक्षा पीठ", "type": "ORG"}, {"text": "मंहत दिग्विजय नाथ", "type": "PER"}, {"text": "शंकराचार्य स्वामी स्वरुपानंद", "type": "PER"}]} ```
+```json {"entities": [{"text": "जम्मू - कश्मीर", "type": "LOC"}, {"text": "पुलिस", "type": "ORG"}, {"text": "का खुलासा", "type": "PER"}, {"text": "कुलगाम मुठभेड़", "type": "LOC"}, {"text": "में मारे गए", "type": "PER"}, {"text": "तीनों आतंकवादी", "type": "PER"}, {"text": "पाकिस्तानी थे", "type": "ORG"}]} ```
+```json {"entities": [{"text": "शहर", "type": "LOC"}, {"text": "पानी", "type": "LOC"}, {"text": "सीवरेज", "type": "LOC"}, {"text": "निगम", "type": "ORG"}, {"text": "सात करोड़ रुपए", "type": "MONEY"}, {"text": "यूरोपीय यूनियन", "type": "ORG"}, {"text": "समाधान", "type": "LOC"}]} ```
+```json {"entities": [{"text": "र रजत संघ संचालक", "type": "ORG"}]} ```
+```json {"entities": [{"text": "उत्तर कोरिया", "type": "ORG"}]} ```
+```json {"entities": [{"text": "पी चिदंबरम", "type": "PER"}, {"text": "भारत", "type": "LOC"}, {"text": "अर्थशास्त्रियों", "type": "PER"}, {"text": "राजनेताओं", "type": "PER"}]} ```
+```json {"entities": [{"text": "यूआईएडीआई", "type": "ORG"}]} ```
+```json {"entities": [{"text": "अमित शाह", "type": "PER"}]} ```
+```json {"entities": [{"text": "वहाबी विचारधारा", "type": "ORG"}, {"text": " आले ख़लीफ़ा परिवार", "type": "ORG"}, {"text": " आले सऊद परिवार", "type": "ORG"}, {"text": "काफ़ी निकट संबंध है", "type": "RELATION"}]} ```
+```json {"entities": [{"text": "सऊद", "type": "ORG"}, {"text": "सऊदी अरब", "type": "LOC"}, {"text": "शिया", "type": "ORG"}]} ```
+```json {"entities": [{"text": "केंद्रीय मंत्रिमंडल", "type": "ORG"}, {"text": "खेल एवं युवा मामलों के राज्यमंत्री", "type": "PER"}, {"text": "स्वतंत्र प्रभार", "type": "PER"}]} ```
+```json {"entities": [{"text": "मई २०१६", "type": "DATE"}]} ```
+```json {"entities": [{"text": "गोल्ड", "type": "LOC"}, {"text": "भारत", "type": "LOC"}, {"text": "सेफगोल्ड", "type": "ORG"}]} ```
+```json {"entities": [{"text": "मन मनीष सिसोदिया", "type": "PER"}]} ```
+```json {"entities": [{"text": "बिहार फाउंडेशन", "type": "ORG"}, {"text": "मुंबई चैप्टर", "type": "ORG"}, {"text": "आर एस श्रीवास्तव", "type": "PER"}]} ```
+```json {"entities": [{"text": " श्रीदेवी", "type": "PER"}, {"text": "Director", "type": "PER"}, {"text": " अनुराग बासु", "type": "PER"}, {"text": " सरस्वती पूजा", "type": "LOC"}, {"text": "के लिए", "type": "PREPH"}]} ```
+```json {"entities": [{"text": "इंडिया", "type": "LOC"}, {"text": "रैंकिंग", "type": "PER"}, {"text": "2017", "type": "DATE"}, {"text": "देश का", "type": "LOC"}, {"text": "टॉप", "type": "PER"}, {"text": "इंजीनियरिंग", "type": "PER"}, {"text": "कॉलेज", "type": "PER"}, {"text": "Madrass", "type": "LOC"}]} ```
+```json {"entities": [{"text": "चित्रांगदा", "type": "LOC"}, {"text": "नेहा", "type": "PER"}, {"text": "धूपिया", "type": "ORG"}, {"text": "बिखे हुस्न के जलवे", "type": "PER"}]} ```
+```json {"entities": [{"text": "राजकुमार रावसाहेब सावंत", "type": "PER"}]} ```
+```json {"entities": [{"text": "अंजिनी", "type": "PER"}, {"text": "धवन लाइमलाइट", "type": "ORG"}, {"text": "लाइमलाइट", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सीमा पूनिया", "type": "PER"}]} ```
+```json {"entities": [{"text": "तुम", "type": "PER"}, {"text": "पत्रकार", "type": "PER"}, {"text": "ठप्पा", "type": "PER"}, {"text": "आम", "type": "LOC"}, {"text": "पत्र पत्रकारिता जगत", "type": "ORG"}, {"text": "का बदनाम होता", "type": "PER"}, {"text": "शलभ भदौरिया", "type": "ORG"}, {"text": "का बदनाम हो", "type": "PER"}]} ```
+```json {"entities": [{"text": "सोहन सिंह", "type": "PER"}]} ```
+```json {"entities": [{"text": "जापान ओपन", "type": "LOC"}, {"text": "पी . वी सिंधु", "type": "PER"}]} ```
+```json {"entities": [{"text": " आईपीएल", "type": "ORG"}, {"text": "टीम", "type": "ORG"}, {"text": "किंग्स इलेवन पंजाब", "type": "ORG"}, {"text": "वीरेंद्र सहवाग", "type": "PER"}]} ```
+```json {"entities": [{"text": "सहवाग", "type": "PER"}]} ```
+```json {"entities": [{"text": "एक लाख लोग", "type": "people"}, {"text": "काला कपड़ा", "type": "clothing"}, {"text": "विरोध", "type": "event"}]} ```
+```json {"entities": [{"text": "माउण्ट आबू", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सीएनआर राव", "type": "PER"}]} ```
+```json {"entities": [{"text": "राहुल गांधी", "type": "PER"}]} ```
+```json {"entities": [{"text": "उत्तर प्रदेश के उन्नाव शहर में", "type": "LOC"}]} ```
+```json {"entities": [{"text": "राहुल गांधी", "type": "PER"}]} ```
+```json {"entities": [{"text": "BHP", "type": "ORG"}, {"text": "आम चुनाव", "type": "EVENT"}, {"text": "गठबंधन की पार्टियों", "type": "ORG"}, {"text": "बागियों", "type": "PER"}]} ```
+```json {"entities": [{"text": "12 जून", "type": "DATE"}, {"text": "देश", "type": "LOC"}, {"text": "जाने माने", "type": "VERB"}, {"text": "कलाकार", "type": "PER"}, {"text": "नेक चंद सैनी", "type": "PER"}, {"text": "चल बसे", "type": "VERB"}]} ```
+```json {"entities": [{"text": "उन्झ", "type": "PER"}]} ```
+```json {"entities": [{"text": "पार्थी", "type": "PER"}, {"text": "उस पर", "type": "ORG"}, {"text": "जूस की दुकान", "type": "LOC"}, {"text": "से", "type": "LOC"}, {"text": "आकाश सिंह चंदेल", "type": "PER"}]} ```
+```json {"entities": [{"text": "सलमान खान", "type": "PER"}]} ```
+```json {"entities": [{"text": "अंबेडकर जयंती", "type": "PER"}]} ```
+```json {"entities": [{"text": "कुल्लू", "type": "LOC"}]} ```
+```json {"entities": [{"text": "नेपाली", "type": "LOC"}, {"text": "माता", "type": "PER"}, {"text": "पिता", "type": "PER"}, {"text": "कालू सिंह", "type": "ORG"}, {"text": "तमांग", "type": "LOC"}, {"text": "और", "type": "ORG"}, {"text": "धान", "type": "LOC"}, {"text": "माया", "type": "LOC"}, {"text": "तमांग", "type": "LOC"}, {"text": "गोले", "type": "PER"}, {"text": "पांच", "type": "DATE"}, {"text": "फरवरी", "type": "DATE"}, {"text": "1968", "type": "DATE"}]} ```
+```json {"entities": [{"text": "कुरुक्षेत्र", "type": "LOC"}, {"text": "हप्र", "type": "ORG"}, {"text": "विश्वविद्यालय के यूआईआईटी संस्थान में आयोजित खेल प्रतिस्पर्धा का दूसरा दिन", "type": "DATE"}]} ```
+```json {"entities": [{"text": "सु सुप्रीम कोर्ट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "बैठकें", "type": "PER"}]} ```
+```json {"entities": [{"text": "14 जून 1997", "type": "DATE"}, {"text": "राष्ट्रपति", "type": "PER"}, {"text": "शंकर दयाल शर्मा", "type": "PER"}, {"text": "विमला शर्मा", "type": "PER"}, {"text": "सीता मन्दिर", "type": "LOC"}, {"text": "आधारािला रखी", "type": "VERB"}]} ```
+```json {"entities": [{"text": "शंकरदयाल शर्मा", "type": "PER"}]} ```
+```json {"entities": [{"text": " आशीष", "type": "PER"}]} ```
+```json {"entities": [{"text": "पति", "type": "PER"}, {"text": "पत्नी", "type": "PER"}, {"text": "इशांत शर्मा", "type": "ORG"}, {"text": "करारा", "type": "PER"}]} ```
+```json {"entities": [{"text": "गुरु पूर्णिमा", "type": "PER"}]} ```
+```json {"entities": [{"text": "इडार", "type": "LOC"}], [{"text": "एसडीओ", "type": "ORG"}], [{"text": "कर्मबीर", "type": "PER"}], [{"text": "सिंह", "type": "PER"}], [{"text": "ने", "type": "PER"}], [{"text": "बताया", "type": "PER"}], [{"text": "की", "type": "PER"}], [{"text": "इसका", "type": "LOC"}], [{"text": "प्रस्ताव", "type": "LOC"}], [{"text": "पास", "type": "PER"}], [{"text": "करो", "type": "PER"}], [{"text": "ब भेजा", "type": "PER"}], [{"text": "हुआ", "type": "PER"}], [{"text": "है", "type": "PER"}]} ```
+```json {"entities": [{"text": "फायर ऑफिसर", "type": "PER"}]} ```
+```json {"entities": [{"text": "hussain malikie", "type": "PER"}, {"text": "ताजीकिस्तान", "type": "LOC"}, {"text": "दोशम्बे", "type": "LOC"}, {"text": "अमेरिका", "type": "ORG"}, {"text": "मादक पदार्थ", "type": "LOC"}]} ```
+```json {"entities": [{"text": "Atal Bihari Vajpayee", "type": "PER"}]} ```
+```json {"entities": [{"text": "उनकी", "type": "PER"}, {"text": "अस्थि", "type": "LOC"}, {"text": "कलश यात्रा", "type": "PER"}]} ```
+```json {"entities": [{"text": " केन्द्रीय गृह मंत्री एवं लखनऊ लोकसभा सीट", "type": "PER"}, {"text": "लखनऊ", "type": "LOC"}, {"text": " बीजेपी के उत्तर प्रदेश अध्यक्ष", "type": "ORG"}, {"text": "महेन्द्र नाथ पाण्डेय", "type": "ORG"}, {"text": "वाजपेयी के परिजनों के साथ अस्थि कलश", "type": "PER"}]} ```
+```json {"entities": [{"text": "गौतम", "type": "PER"}, {"text": "गंभीर", "type": "PER"}]} ```
+```json {"entities": [{"text": "टीम इंडिया", "type": "ORG"}, {"text": "जेम्स नीशाम", "type": "PER"}, {"text": "खलील अहमद", "type": "PER"}]} ```
+```json {"entities": [{"text": "भाजपा", "type": "ORG"}, {"text": "ऑल इंडिया लीगल सैल", "type": "ORG"}, {"text": "सत्यपाल जैन", "type": "PER"}]} ```
+```json {"entities": [{"text": "मंडी", "type": "LOC"}, {"text": "मंडी जिला", "type": "LOC"}, {"text": "जॉनी चौधरी", "type": "PER"}]} ```
+```json {"entities": [{"text": "राजस्थान स्कूल शिक्षा परिषद्", "type": "ORG"}]} ```
+```json {"entities": [{"text": "खगड़िया अस्पताल", "type": "LOC"}, {"text": "मानसी जीआरपी थानाध्यक्ष", "type": "PER"}, {"text": "सहरसा जिले", "type": "LOC"}, {"text": "नवहट्टा प्रखंड", "type": "LOC"}, {"text": "विन्देश्वरी मुखिया", "type": "PER"}]} ```
+```json {"entities": [{"text": "लंबी कूद", "type": "LOC"}, {"text": "धुधला प्रथम", "type": "PER"}, {"text": "प्रथम", "type": "PER"}, {"text": "हाई जंप", "type": "LOC"}, {"text": "द्वितीय", "type": "PER"}, {"text": "शिवानी पोलिया बीट तृतीय", "type": "LOC"}, {"text": "धुधला प्रथम", "type": "PER"}, {"text": "जूसलिंन थ्रो में दीक्षा", "type": "LOC"}, {"text": "प्रथम", "type": "PER"}, {"text": "डोगरा धुधला प्रथम", "type": "PER"}, {"text": "रीना संतोषगढ़ द्वितीय", "type": "LOC"}, {"text": "दीक्षा धुधला रही", "type": "PER"}]} ```
+```json {"entities": [{"text": "दशरथ", "type": "ORG"}]} ```
+```json {"entities": [{"text": "फिल्म पद्मावत", "type": "LOC"}, {"text": "भाजपा", "type": "ORG"}, {"text": " इस्तीफा", "type": "PER"}]} ```
+```json {"entities": [{"text": "हार्पर", "type": "ORG"}, {"text": "भारत", "type": "LOC"}, {"text": "प्रधानमंत्री", "type": "PER"}, {"text": "मनमोहन सिंह", "type": "PER"}]} ```
+```json {"entities": [{"text": "लाला ओमप्रकाश गुप्ता", "type": "PER"}]} ```
+```json {"entities": [{"text": "पाकिस्तान", "type": "LOC"}, {"text": "प्रधानमंत्री", "type": "PER"}, {"text": "हिजबुल मुजाहिदीन", "type": "ORG"}, {"text": "बुरहान वानी", "type": "PER"}, {"text": "कश्मीर की मिट्टी का लाल", "type": "PER"}]} ```
+```json {"entities": [{"text": "16वें ओवर", "type": "EVENT"}, {"text": "पहली ही बॉल", "type": "LOC"}, {"text": "च चहल ने", "type": "PER"}, {"text": "अनुभवी मोईन अली को", "type": "PER"}]} ```
+```json {"entities": [{"text": "चिकित्सा मंत्री", "type": "PER"}, {"text": "कालीचरण सराफ", "type": "PER"}, {"text": "कार्यभार ग्रहण", "type": "PER"}]} ```
+```json {"entities": [{"text": "जानू गायकर", "type": "PER"}]} ```
+```json {"entities": [{"text": "महिलाओं", "type": "PER"}, {"text": "ग्रैंड स्लेम", "type": "LOC"}, {"text": "चैंपियन", "type": "PER"}, {"text": "सैम स्टोसुर", "type": "PER"}, {"text": "लि ना", "type": "PER"}, {"text": "दूसरे", "type": "PER"}, {"text": "राउंड", "type": "LOC"}]} ```
+```json {"entities": [{"text": "भाजपा प्रत्याशी", "type": "ORG"}, {"text": "भोजराम राजवाड़े", "type": "PER"}, {"text": "राजकुमार अग्रवाल", "type": "PER"}, {"text": "कार्यकर्ता", "type": "PER"}, {"text": "दो - दो हजार रुपए", "type": "LOC"}]} ```
+```json {"entities": [{"text": "दिल्ली सरकार", "type": "ORG"}]} ```
+```json {"entities": [{"text": "दिल्ली सरकार", "type": "ORG"}]} ```
+```json {"entities": [{"text": "Allah", "type": "PER"}]} ```
+```json {"entities": [{"text": "नेशनल क्रिकेट अकादमी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "नोएडा", "type": "LOC"}, {"text": "नोएडा मेट्रो लाइन", "type": "PER"}, {"text": "आईजीबीसी ग्रीन प्लैटिनम प्लॉक", "type": "LOC"}, {"text": "आईजीबीसी प्लैटिनम रेटिंग वाले 100 से ज्यादा मेट्रो स्टेशन", "type": "PER"}, {"text": "डीएमआरसी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "मेक्सिको", "type": "LOC"}, {"text": "रूस", "type": "ORG"}, {"text": "कजान एरेना", "type": "LOC"}]} ```
+```json {"entities": [{"text": "रूस", "type": "LOC"}, {"text": "एलेक्सजेंडर सामेदोव", "type": "PER"}, {"text": "मैच", "type": "EVENT"}]} ```
+```json {"entities": [{"text": "नेस्टर अराउजो", "type": "ORG"}]} ```
+```json {"entities": [{"text": "मध्य प्रदेश", "type": "LOC"}, {"text": "नीमेच", "type": "LOC"}, {"text": "शासींद्र चंद्रशेखर गौड़", "type": "PER"}]} ```
+```json {"entities": [{"text": "बलिया", "type": "LOC"}, {"text": "ब्रजेश यादव", "type": "PER"}, {"text": "संघ परिवार", "type": "ORG"}, {"text": "फेसबुक टिप्पणी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "सांसद", "type": "PER"}, {"text": "रामशंकर कठेरिया", "type": "PER"}, {"text": "आगरा", "type": "LOC"}, {"text": "इनर रिंग रोड", "type": "LOC"}, {"text": "रहनकला टोल", "type": "LOC"}, {"text": "सुरक्षाकर्मी", "type": "PER"}]} ```
+```json {"entities": [{"text": "छतरपुर", "type": "LOC"}, {"text": "नगर", "type": "LOC"}, {"text": "पांच एमजीडी क्षमता का पंप हाउस", "type": "ORG"}]} ```
+```json {"entities": [{"text": "UN", "type": "ORG"}]} ```
+```json {"entities": [{"text": "रजबी रोड", "type": "LOC"}, {"text": "अकबर मैरिज हाल", "type": "PER"}, {"text": "मो", "type": "PER"}]} ```
+```json {"entities": [{"text": "भानू", "type": "PER"}, {"text": "बीबी", "type": "PER"}, {"text": "कांग्रेस", "type": "ORG"}, {"text": "पंचायत", "type": "ORG"}, {"text": "चुनाव", "type": "ORG"}, {"text": "हार", "type": "PER"}]} ```
+```json {"entities": [{"text": "राज्य", "type": "LOC"}, {"text": "महिला आयोग", "type": "ORG"}, {"text": "धनेश्वरी ठाकुर", "type": "PER"}]} ```
+```json {"entities": [{"text": "सादिक खान", "type": "PER"}]} ```
+```json {"entities": [{"text": " हिंदुस्तान", "type": "LOC"}, {"text": "औरैया से", "type": "LOC"}, {"text": "खबर है कि", "type": "PER"}, {"text": " हिमांशु गुप्ता ने", "type": "PER"}]) ```
+```json {"entities": [{"text": "दिल्ली", "type": "LOC"}, {"text": "आलोक कुमार वर्मा", "type": "PER"}, {"text": "श्री केजरीवाल", "type": "PER"}, {"text": "इस बारे में", "type": "LOC"}, {"text": "एक पत्र", "type": "PER"}, {"text": "लिखा है", "type": "PER"}, {"text": "कि", "type": "LOC"}, {"text": "में", "type": "LOC"}, {"text": "उन्होंने", "type": "PER"}, {"text": "आरोप लगाया है", "type": "PER"}, {"text": "कि", "type": "LOC"}, {"text": "न्यायधीशों के फोन", "type": "LOC"}, {"text": "टेप किए जा रहे हैं", "type": "PER"}]} ```
+```json {"entities": [{"text": " तहसील कर्नलगंज", "type": "LOC"}, {"text": "जिला स्तरीय तहसील दिवस", "type": "ORG"}, {"text": "नान्हू", "type": "PER"}, {"text": "देवी", "type": "PER}]} ```
+```json {"entities": [{"text": " आईपीएल", "type": "EVENT"}, {"text": "शुरु होनें", "type": "DATE"}, {"text": "सनराइजर्स हैदराबाद", "type": "ORGANIZATION"}, {"text": "टीम की मुश्किलें", "type": "EVENT"}]} ```
+```json {"entities": [{"text": "अमित शाह", "type": "PER"}]} ```
+```json {"entities": [{"text": "सपाट", "type": "LOC"}, {"text": "MLCC भुक्कल", "type": "PER"}, {"text": " यशवंत सिंह", "type": "PER"}, {"text": "मधुकर जेटली", "type": "PER"}]} ```
+```json {"entities": [{"text": "बर्नी", "type": "ORG"}, {"text": "बीजेपी", "type": "ORG"}, {"text": "विधान परिषद", "type": "LOC"}]} ```
+```json {"entities": [{"text": "योगी आदित्यनाथ", "type": "PER"}, {"text": "दिनेश्ा चंद्र शर्मा", "type": "PER"}, {"text": "मोहसिन रजा", "type": "PER"}, {"text": "स्वतंत्र देव सिंह", "type": "PER"}]} ```
+```json {"entities": [{"text": "सपाट", "type": "PER"}]} ```
+```json {"entities": [{"text": "उन्मुक्त अनासक्त", "type": "LOC"}, {"text": "प्रशांत", "type": "LOC"}, {"text": "श्रंगार", "type": "PER"}, {"text": "संवारने", "type": "PER"}]} ```
+```json {"entities": [{"text": " पालिका", "type": "ORG"}, {"text": "पार्षदों", "type": "PER"}, {"text": "13 फरवरी", "type": "DATE"}, {"text": " महम", "type": "LOC"}, {"text": "14 फरवरी", "type": "DATE"}, {"text": "जलघर", "type": "LOC"}, {"text": "मुख्य गेट", "type": "LOC"}]} ```
+```json {"entities": [{"text": "इस संबंध में", "type": "ORG"}, {"text": "एक दिलचस्प मामला", "type": "EVENT"}, {"text": "हाल में", "type": "DATE"}, {"text": "देखने को मिला", "type": "VERB"}, {"text": "जब", "type": "CONJUNCTION"}, {"text": "बिहार के", "type": "LOC"}, {"text": "एक पूर्व विधायक", "type": "PER"}, {"text": "चुनाव प्रचार में", "type": "VERB"}, {"text": "खड़े तो निकले", "type": "VERB"}, {"text": "उस", "type": "PRON"}, {"text": "निर्दलीय उम्मीदवार", "type": "PER"}, {"text": "का", "type": "PRON"}, {"text": "साथ देने के", "type": "VERB"}, {"text": "लिए", "type": "VERB"}, {"text": "स़िर्फ", "type": "ADV"}, {"text": "उनके", "type": "PRON"}, {"text": "फंड के", "type": "LOC"}, {"text": "दो", "type": "NUM"}, {"text": "ठेकेदार", "type": "PER"}]} ```
+```json {"entities": [{"text": "विपिन राठौर", "type": "PER"}]} ```
+```json {"entities": [{"text": "रिंकू सियार", "type": "ORG"}]} ```
+```json {"entities": [{"text": "शिल्ला", "type": "PER"}]} ```
+```json {"entities": [{"text": " हरियाणा", "type": "LOC"}, {"text": "बीजेपी", "type": "ORG"}, {"text": "रामवीर भट्टी", "type": "PER"}, {"text": "लड़की", "type": "PER"}]} ```
+```json {"entities": [{"text": "चेतन", "type": "PER"}]} ```
+```json {"entities": [{"text": "रांची", "type": "LOC"}, {"text": "रांची युनिवर्सिटी", "type": "ORG"}, {"text": "रांची", "type": "LOC"}]} ```
+```json {"entities": [{"text": "मुरैना", "type": "LOC"}, {"text": "नेвинव सिंह", "type": "PER"}, {"text": "कोरबा", "type": "LOC"}, {"text": "किसी कंपनी में", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भाजपा नेता", "type": "PER"}]} ```
+```json {"entities": [{"text": "कांग्रेस", "type": "ORG"}, {"text": "भाजपा", "type": "ORG"}, {"text": "मोदी", "type": "ORG"}, {"text": "प्रकाश अंबेडकर", "type": "PER"}]} ```
+```json {"entities": [{"text": "महाधिवक्ता अजीत कुमार", "type": "PER"}]} ```
+```json {"entities": [{"text": "विधानसभा", "type": "ORG"}, {"text": "स्टैच्यू ऑफ यूनिटी", "type": "LOC"}]} ```
+```json {"entities": [{"text": "लोकसभा चुनाव", "type": "PER"}]} ```
+```json {"entities": [{"text": "ओपनर मनन वोहरा", "type": "PER"}]} ```
+```json {"entities": [{"text": "BHP", "type": "ORG"}, {"text": "राधामोहन सिंह", "type": "PER"}, {"text": "चुनाव अधिकारी", "type": "PER"}, {"text": "21 जनवरी", "type": "DATE"}, {"text": "सुबह 10 बजे", "type": "TIME"}]} ```
+```json {"entities": [{"text": "पावरप्ले", "type": "ORG"}]} ```
+```json {"entities": [{"text": "इस दौरान", "type": "ORG"}, {"text": "फ्लैटों के निर्माण", "type": "PER"}, {"text": "संबंध में", "type": "ORG"}, {"text": "नगर निगम के अधिकारियों", "type": "PER"}]} ```
+```json {"entities": [{"text": "पलवल", "type": "LOC"}, {"text": "होडल", "type": "LOC"}, {"text": "कस्तूरबा गांधी बालिका विद्यालय", "type": "ORG"}]} ```
+```json {"entities": [{"text": "बीबीएन", "type": "ORG"}, {"text": "उद्योग संघ", "type": "ORG"}, {"text": "यसमुख गुलेरिया", "type": "PER"}]} ```
+```json {"entities": [{"text": "गूसए युवक", "type": "PER"}]} ```
+```json {"entities": [{"text": "साथ ही", "type": "ORG"}, {"text": "उसने कहा", "type": "PER"}, {"text": "गिलानी साहब", "type": "PER"}]} ```
+```json {"entities": [{"text": "मनोज सिंह", "type": "PER"}]} ```
+```json {"entities": [{"text": "31 दिसंबर", "type": "DATE"}, {"text": "2010", "type": "DATE"}, {"text": "88019393", "type": "MONEY"}]} ```
+```json {"entities": [{"text": "अभिनेता", "type": "PER"}]} ```
+```json {"entities": [{"text": "दिल्ली", "type": "LOC"}, {"text": "राजकुमार राव", "type": "PER"}, {"text": "कृति सेनन", "type": "PER"}]} ```
+```json {"entities": [{"text": "भारतीय कानून", "type": "ORG"}, {"text": "सुप्रीम कोर्ट", "type": "PER"}, {"text": "सरदारों", "type": "PER"}, {"text": "कोहिनूर हीरा", "type": "LOC"}]} ```
+```json {"entities": [{"text": "मंडी", "type": "LOC"}, {"text": "30 नवंबर", "type": "DATE"}, {"text": "निस सरकाघाट के", "type": "LOC"}, {"text": "ब्राड़ता चौक से", "type": "LOC"}, {"text": "कुछ दूरी पर", "type": "LOC"}, {"text": "बारातियों की", "type": "PER"}, {"text": "एक कार दुर्घटनाग्रस्त हो गई", "type": "EVENT"}]} ```
+```json {"entities": [{"text": "साहित्य", "type": "PER"}]} ```
+```json {"entities": [{"text": "बिहारः गया", "type": "LOC"}, {"text": "पखवारे", "type": "DATE"}, {"text": "पटना", "type": "LOC"}, {"text": "दिली लामा", "type": "PER"}, {"text": "सीएम नीतीश", "type": "ORG"}, {"text": "से मिले", "type": "PER"}]} ```
+```json {"entities": [{"text": "चुनाव आयोग", "type": "ORG"}]} ```
+```json {"entities": [{"text": " डॉन", "type": "ORG"}, {"text": "अपने इस दावे पर कायम रहा", "type": "PER"}, {"text": "लेकिन", "type": "ORG"}, {"text": "यह ख़बर लिखने वाली पत्रकार", "type": "PER"}, {"text": "सिरिल अलमेडा", "type": "PER"}, {"text": "के", "type": "ORG"}, {"text": "विदेश जाने पर रोक लगा दी गई थी", "type": "PER"}]} ```
+```json {"entities": [{"text": "जम्मू कश्मीर", "type": "LOC"}, {"text": "प्रशासन", "type": "ORG"}, {"text": "घाटी", "type": "LOC"}, {"text": "विपक्षी दलों", "type": "PER"}]} ```
+```json {"entities": [{"text": " उज्जैन", "type": "LOC"}, {"text": "ज्योतिषाचार्य", "type": "PER"}, {"text": "पंडित मनीष शर्मा", "type": "PER"}, {"text": "शुक्र ग्रह", "type": "LOC"}, {"text": "अनुकूल बनाए रखने से", "type": "PER"}, {"text": "देवी लक्ष्मी मां", "type": "PER"}]} ```
+```json {"entities": [{"text": "लक्ष्मी", "type": "PER"}]} ```
+```json {"entities": [{"text": "इलायची", "type": "LOC"}, {"text": "शुक्रवार", "type": "DATE"}, {"text": "मां लक्ष्मी", "type": "PER"}, {"text": "धन - संपत्ति", "type": "LOC"}]} ```
+```json {"entities": [{"text": "उत्तर प्रदेश लोक सेवा आयोग", "type": "ORG"}]} ```
+```json {"entities": [{"text": "Mehdrendre district", "type": "LOC"}, {"text": "Nangal Chaudhary area", "type": "LOC"}, {"text": "Water", "type": "LOC"}]} ```
+```json {"entities": [{"text": "यान", "type": "LOC"}], []} ```
+```json {"entities": [{"text": "रविवार", "type": "DATE"}, {"text": "दोपहर बाद", "type": "TIME"}, {"text": "3 से 4 बजे", "type": "TIME"}, {"text": "सुभाष राय के घर में", "type": "LOC"}]} ```
+```json {"entities": [{"text": "आईजी विवेकानंद सिन्हा", "type": "PER"}]} ```
+```json {"entities": [{"text": "रविवार", "type": "DATE"}, {"text": "बिहार", "type": "LOC"}, {"text": "मुज्जफरपुर", "type": "LOC"}, {"text": "मोहन", "type": "PER"}, {"text": "देश", "type": "ORG"}, {"text": "हमारी जरूरत पड़े", "type": "VERB"}, {"text": "हमारा संविधान और कानून", "type": "ORG"}, {"text": "इजाजत दे", "type": "VERB"}, {"text": "हम तुरंत तैयार हो जाएंगे", "type": "VERB"}]} ```
+```json {"entities": [{"text": "सत्येेंद्र सिंह चौहान", "type": "PER"}]} ```
+```json {"entities": [{"text": "पंजाब", "type": "LOC"}, {"text": "पटियाला", "type": "LOC"}, {"text": "सद्धू", "type": "PER"}, {"text": "सिख", "type": "PER"}, {"text": "पंजाब में", "type": "LOC"}, {"text": "पटियाला", "type": "LOC"}, {"text": "सद्धू", "type": "PER"}, {"text": "शाकाहारी", "type": "PER"}, {"text": "पंजाब", "type": "LOC"}, {"text": "पटियाला", "type": "LOC"}, {"text": "सद्धू", "type": "PER"}, {"text": "सिख", "type": "PER"}, {"text": "देश", "type": "LOC"}]} ```
+```json {"entities": [{"text": "बीजेपी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "भारत", "type": "LOC"}, {"text": "रामेश्वर", "type": "PER"}, {"text": "सेना", "type": "ORG"}, {"text": "तहलका की निशा सूसन", "type": "ORG"}, {"text": "अन्ना", "type": "PER"}, {"text": "जनलोकपाल", "type": "ORG"}, {"text": "अन्ना", "type": "PER"}]} ```
+```json {"entities": [{"text": "ऑस्ट्रेलिया", "type": "LOC"}, {"text": "क्रिकेट टीम", "type": "ORG"}, {"text": "उस्मान ख्वाजा", "type": "PER"}, {"text": "भारत", "type": "LOC"}, {"text": "सरजमीं", "type": "LOC"}, {"text": "पराजित करना", "type": "VERB"}]} ```
+```json {"entities": [{"text": "हाजी मस्तान", "type": "PER"}]} ```
+```json {"entities": [{"text": "पीयूष चावला", "type": "PER"}]} ```
+```json {"entities": [{"text": "2007", "type": "DATE"}]} ```
+```json {"entities": [{"text": "श्रीनिवासन जैन", "type": "PER"}]} ```
+```json {"entities": [{"text": "ग्रामीण", "type": "LOC"}, {"text": "जनता", "type": "PER"}, {"text": "ग्रामीण सूचना एवं संचार प्रौद्योगिकी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "शहर", "type": "ORG"}]} ```
+```json {"entities": [{"text": "कश्मीर", "type": "LOC"}, {"text": "अमेरिका", "type": "ORG"}, {"text": "राष्ट्रपति डोनाल्ड ट्रंप", "type": "PER"}, {"text": "प्रधानमंत्री नरेंद्र मोदी", "type": "ORG"}, {"text": "राहुल गांधी", "type": "PER"}, {"text": "प्रधानमंत्री नरेंद्र मोदी", "type": "ORG"}]} ```
+```json {"entities": [{"text": "इराकी", "type": "ORG"}, {"text": "जॉइंट मिलिट्री", "type": "ORG"}, {"text": "बगदाद", "type": "LOC"}, {"text": "ग्रीन जोन", "type": "LOC"}, {"text": "कत्यूशा रॉकेट", "type": "ORG"}]} ```
+```json {"entities": [{"text": "महाराष्ट्र सरकार", "type": "ORG"}, {"text": "कलकत्ता हाई कोर्ट", "type": "LOC"}, {"text": "जेएन पटेल", "type": "PER"}, {"text": "भीमा कोरेगांव", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सपरिवार", "type": "PER"}, {"text": "बाहर निकलने", "type": "PER"}, {"text": "दिन", "type": "PER"}, {"text": "राष्ट्रकवि", "type": "PER"}, {"text": "उश्री", "type": "PER"}, {"text": "पेंटिंग प्रदर्शनी", "type": "PER"}, {"text": "को", "type": "PER"}]} ```
+```json {"entities": [{"text": "मैं", "type": "PER"}, {"text": "मेरी", "type": "PER"}, {"text": "श्रीमति", "type": "PER"}, {"text": "रितु रंजन", "type": "PER"}, {"text": "अभिषेक सागर", "type": "PER"}, {"text": "रचना सागर", "type": "PER"}, {"text": "अजय यादव", "type": "PER"}, {"text": "वे", "type": "PER"}]} ```
+```json {"entities": [{"text": "सऊदी अरब", "type": "LOC"}, {"text": "विश्वविद्यालय", "type": "ORG"}, {"text": "धार्मिक अध्ययन", "type": "PER"}]} ```
+```json {"entities": [{"text": "जून माह", "type": "DATE"}, {"text": "सर्राफा की दुकान", "type": "ORG"}, {"text": "कोतवाफा", "type": "LOC"}, {"text": "कोतवाफा नगर", "type": "LOC"}, {"text": "कोतवाफा", "type": "LOC"}, {"text": "कोतवाफा", "type": "LOC"}, {"text": "पुलिस", "type": "ORG"}, {"text": "कोतवाफा", "type": "LOC"}, {"text": "सही पता", "type": "LOC"}]} ```
+```json {"entities": [{"text": "इस बीच", "type": "LOC"}, {"text": "उत्तर प्रदेश सरकार", "type": "ORG"}, {"text": "तीन सदस्यीय टीम", "type": "PER"}, {"text": "इस निर्माणाधीन फ्लाईओवर के दो बीम", "type": "LOC"}, {"text": "ढहने की", "type": "PER"}]} ```
+```json {"entities": [{"text": "वहाँ", "type": "LOC"}, {"text": "एक", "type": "PER"}, {"text": "चमकती हुई", "type": "ADJ"}, {"text": "स्कोडा रैपिड कार", "type": "LOC"}, {"text": "खड़ी हुई थी", "type": "VERB"}]} ```
+```json {"entities": [{"text": "विराट कोहली", "type": "PER"}]} ```
+```json {"entities": [{"text": "called", "type": "PER"}, {"text": "woman", "type": "PER"}, {"text": " मोहन सिंग", "type": "PER"}, {"text": "रायपाली", "type": "LOC"}, {"text": "सरायपाली का निर्माणाधीन मकान", "type": "LOC"}, {"text": "9 महीने", "type": "DURATION"}]} ```
+```json {"entities": [{"text": "10 लाख रुपए", "type": "MONEY"}]} ```
+```json {"entities": [{"text": "सद्दाम", "type": "PER"}, {"text": "मोहम्मद रज़ा पहलवी", "type": "PER"}, {"text": "ईरान", "type": "LOC"}, {"text": "इस्लामी क्रांति", "type": "PER"}, {"text": "लेले", "type": "PER"}]} ```
+```json {"entities": [{"text": "राबड़ी देवी", "type": "PER"}]} ```
+```json {"entities": [{"text": "कांग्रेस", "type": "ORG"}, {"text": "विपक्ष", "type": "ORG"}, {"text": "भाजपा", "type": "ORG"}, {"text": "शोक सभा", "type": "LOC"}]} ```
+```json {"entities": [{"text": "सेंट पीटर्सबर्ग", "type": "LOC"}, {"text": "सम्मेलन", "type": "ORG"}, {"text": "अमेरिका", "type": "ORG"}, {"text": "विदेश मंत्री", "type": "PER"}, {"text": "विश्व बैंक", "type": "ORG"}, {"text": "अध्यक्ष", "type": "PER"}, {"text": "चीन", "type": "ORG"}, {"text": "प्रधानमंत्री", "type": "PER"}]} ```
+```json {"entities": [{"text": "2010", "type": "DATE"}]} ```
+```json {"entities": [{"text": " लालू प्रसाद", "type": "PER"}]} ```
+```json {"entities": [{"text": "ननकाना साहिब", "type": "LOC"}]} ```
+```json {"entities": [{"text": "BJP", "type": "ORG"}, {"text": " ममता", "type": "PER"}, {"text": " बंगाल", "type": "LOC"}, {"text": "बुद्धिजीवी", "type": "PER"}, {"text": " BJP", "type": "ORG"}]} ```
+```json {"entities": [{"text": "इनमें से एक गुट", "type": "ORG"}, {"text": "ख़ुद हुड्डा का", "type": "PER"}, {"text": "दूसरा", "type": "ORG"}, {"text": "पूर्व प्रदेश अध्यक्ष", "type": "PER"}, {"text": "तीसरा", "type": "PER"}, {"text": "वर्तमान प्रदेश अध्यक्ष", "type": "PER"}, {"text": "चौथा", "type": "ORG"}, {"text": "कांग्रेस विधायक दल की पूर्व नेता", "type": "ORG"}, {"text": "पाँचवा", "type": "ORG"}, {"text": "कांग्रेस संचार विभाग के राष्ट्रीय प्रभारी", "type": "ORG"}, {"text": "रणदीप सुरजेवाला", "type": "ORG"}]} ```

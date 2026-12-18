@@ -23,6 +23,19 @@ def score(name, lenient=False, baseline=None):
     subprocess.call(f"{sys.executable} src/scorer.py results/{name}.jsonl --json {out}{extra} | tee logs/score_{name}{'_lenient' if lenient else ''}.txt", shell=True)
 
 
+def choose_baseline():
+    """The prompt with the higher strict F1 on the validation rows (machine labels)."""
+    sys.path.insert(0, "src")
+    from scorer import parse, read_predictions, score as score_rows
+    gold = [parse(json.loads(l)["output"]) for l in open("data/validation.jsonl", encoding="utf-8")]
+    f1 = {}
+    for name in ("zero", "few"):
+        out = read_predictions(f"results/base_val_{name}.jsonl")
+        f1[name] = score_rows(gold[:len(out)], out)[0]["ALL"]["f1"]
+    json.dump(f1, open("results/baseline_choice.json", "w"), indent=1)
+    return "base_test_" + max(f1, key=f1.get)
+
+
 def pack(stage, paths):
     files = " ".join(p for p in paths if os.path.exists(p))
     subprocess.call(f"tar czf stage_{stage}.tgz {files} logs", shell=True)
@@ -40,6 +53,8 @@ def main():
     sh("base_val_zero", f"src/predict.py --split validation --limit {VAL_ROWS} --out results/base_val_zero.jsonl", "results/base_val_zero.jsonl")
     sh("base_val_few", f"src/predict.py --split validation --limit {VAL_ROWS} --shots 4 --out results/base_val_few.jsonl", "results/base_val_few.jsonl")
     subprocess.call(f"{sys.executable} src/score_validation.py results/base_val_zero.jsonl results/base_val_few.jsonl | tee logs/baseline_choice.txt", shell=True)
+    best = choose_baseline()
+    print("baseline prompt chosen on validation:", best, flush=True)
     for shots, name in ((0, "base_test_zero"), (4, "base_test_few")):
         sh(name, f"src/predict.py --shots {shots} --out results/{name}.jsonl", f"results/{name}.jsonl")
         score(name); score(name, lenient=True)
@@ -51,7 +66,7 @@ def main():
         sh(f"train_{run}", f"src/train.py --epochs 1 {FP16} --seed {seed} --out runs/{run}{data}", f"runs/{run}/training_log.json")
         subprocess.call(f"rm -rf runs/{run}/ckpt", shell=True)
         sh(f"test_{run}", f"src/predict.py --adapter runs/{run} --out results/{run}.jsonl", f"results/{run}.jsonl")
-        score(run, baseline="base_test_zero")
+        score(run, baseline=best)
         pack(run, ["results", f"runs/{run}"])
     print("all stages done")
 
