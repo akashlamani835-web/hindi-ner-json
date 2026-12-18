@@ -8,3 +8,6 @@ colab_out/
 runs/*/ckpt/
 runs/*/adapter_model.safetensors
 runs/*/tokenizer.json
+runs/*/README.md
+runs/*/chat_template.jinja
+runs/*/tokenizer_config.json

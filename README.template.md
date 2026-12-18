@@ -1,6 +1,6 @@
 # Hindi named entities as JSON with a small fine-tuned model
 
-**Status: work in progress (18 Dec 2026).** Data preparation, the scorer and the training code are done and tested. Baseline and fine-tuning results are not in yet.
+{{status}}
 
 Task: fine-tune an open model with fewer than 2B parameters to return
 `{"entities": [{"text": ..., "type": "PER|ORG|LOC"}]}` for each Hindi sentence of
@@ -88,9 +88,93 @@ entity back into its output. Gemma is almost as efficient as BLOOMZ and is a new
 * The 3 empty test sentences get `{"entities": []}` without calling a model, for every system.
 * Variance: 95% bootstrap intervals over sentences, and a paired bootstrap for the gain over the baseline.
 
-## Results
+## Results on the test split (867 hand-labelled sentences)
 
-Pending.
+All scores are strict (see the scorer section) and computed by `src/scorer.py` from the prediction files in `results/`.
+The submitted `predictions.jsonl` is `results/filtered_s1.jsonl`, the run picked before any test score was seen
+(seed 1 was planned as the main run from the start).
+
+{{results_table}}
+
+Paired bootstrap over test sentences (2,000 resamples, seed 0):
+
+{{comparisons}}
+
+**Is the gain larger than the noise?** {{verdict}}
+
+### Baseline
+
+The base model was run with two prompts, zero-shot and 4-shot (`src/prompts.py`), on 500 validation sentences;
+the 4-shot prompt had the higher strict F1 (`results/baseline_choice.json`), so it is the baseline. Both are reported.
+Even when told "no markdown or code fences", the zero-shot model wraps every answer in a ```json fence, so under the
+strict format rule almost all of its outputs are invalid. The lenient view shows what it would score if that one
+habit were forgiven. The 4-shot baseline's invalid outputs come from inventing types outside PER/ORG/LOC
+(for example DATE), which the format forbids. It also returns 343 entity texts that are not in the sentence;
+19 of those are copied from the 4 examples in the prompt (सुषमा स्वराज, एस जयशंकर).
+
+### Training
+
+LoRA rank 16, alpha 32, dropout 0.05, on all attention and MLP projections (13,045,760 trainable parameters, 1.3% of the 1.0B in the base model).
+1 epoch over 16,000 rows, effective batch 16 (2 sentences per pass, 8 passes per step), learning rate 2e-4 with cosine decay
+and 5% warm-up, maximum 768 tokens. Loss only on the answer tokens, not the prompt. Validation loss on the 1,000 validation
+rows is checked 5 times per run; the best checkpoint is kept.
+
+Precision: the T4 has no fast bfloat16. `src/check_precision.py` compared float16 logits on the T4 with float32 logits
+on the CPU for 20 training sentences: no NaN or infinity, and the same next token at 2,518 of 2,520 positions (99.92%),
+largest logit difference 0.27. So training uses float16 autocast with float32 weights and float32 LoRA parameters.
+Memory: Gemma's 262,144-word vocabulary makes the output layer large. With 16 sentences per pass the logits alone
+needed 1.4 GB more than the T4 had; 4 per pass ran out at step 36 on a batch of long sentences; 2 per pass with
+8 passes per step fits (peak 10.4 GB). Validation computes only the loss; keeping full-vocabulary logits for
+validation ran out of memory.
+
+{{training_table}}
+
+Training loss of the main run, by step: {{train_loss_filtered_s1}}
+
+### Cost
+
+{{cost_table}}
+
+Token counts are for the sentence alone with Gemma's tokenizer; the prompt adds 77 tokens. Inference is greedy
+decoding in float32, batch 32, sorted by length.
+
+### Error analysis
+
+Every mistake is first sorted automatically (`src/errors.py`): an entity is *missed* when no prediction overlaps it,
+*spurious* when it overlaps no gold entity, *boundary* or *type* when it overlaps one, and *not copied* when its text
+is not in the sentence.
+
+{{error_tables}}
+
+Then 40 sentences with mistakes were sampled (seed 0, `results/errors_filtered_s1.md`) and every mistake in them was
+read and labelled by hand (`results/error_reading_filtered_s1.py`). {{reading}}
+
+What each kind needs:
+
+* **Name-like non-entities** (awards, events, festivals, schemes: भारत रत्न, जापान ओपन, धनतेरस). The label set has no MISC type, so these should be left out. Training on sentences where such words occur with no label (the filtered data has 1,777 rows with no entity) helps; a short list of these kinds in the prompt, or a MISC class that is dropped at the end, would help more.
+* **Names not copied exactly** (जावेद written as जवाहर, कोटरा as कोतरा). The model rewrites rare names. Constrained decoding that only allows substrings of the sentence would remove this whole class; a cheaper fix is to snap each output to the closest span of the sentence.
+* **Gold labels that look wrong.** About 1 in 7 of the mistakes read are defensible predictions: भारत left unlabelled, साई (Sports Authority of India) labelled PER, एसएन आबिदी split into PER and ORG. The hand-labelled test set has its own noise, so small differences between systems should not be over-read.
+* **Boundaries.** Names cut short (राज कुंद्रा to कुंद्रा) or extended (अंबेडकर जयंती). More training data per name pattern, or the snapping step above, would help.
+* **Common nouns** (राज्यों, विधानसभा) still pass the filter when they are labelled often enough in the noisy data. A stricter labelled-rate threshold, checked on validation, is the fix.
+* **Titles kept in names** (न्यायमूर्ति, स्वामी). The training labels sometimes include them (श्री नरेन्द्र मोदी); stripping a fixed list of honorifics from training targets would make the convention consistent.
+* **Merged neighbours and type confusion** (महाराष्ट्र सरकार as one ORG; राष्ट्रपति भवन as ORG). These follow real ambiguity in the guidelines; they need more examples, not a rule.
+* **One output loop** repeated the same entity until the 512-token limit. A repetition penalty or a maximum number of entities would stop it.
+
+## What did not work, and limits
+
+* The zero-shot prompt: the base model ignores "no markdown" and fences every answer (strict F1 0).
+* Training with 16 or 4 sentences per pass ran out of GPU memory (details above).
+* Kaggle was not used: its GPUs need a verified phone number. The runs used free Google Colab T4 sessions.
+* A Colab session ended during the ablation run (step 574 of 1,000); the run was restarted from the start on a new session. Finished results had already been saved.
+* The checkpoint is chosen by validation loss on machine-made labels, which are noisy; validation F1 would be closer to the goal but costs a full decoding pass per check.
+* The label-noise rules were judged by reading their removed examples (`data/rule_examples.json`), not by a hand-labelled sample, so their precision is not measured.
+
+## With one more week, and with a bigger GPU
+
+One more week: hand-label 100 validation sentences to measure the label noise and tune the filter thresholds on them;
+add the span-snapping step and a repetition limit; try 2 epochs and 32,000 rows; pick checkpoints by validation F1.
+A bigger GPU: bfloat16, larger batches without accumulation, full fine-tuning or a 2B model, constrained decoding,
+and five seeds instead of two.
 
 ## Reproduce
 
@@ -102,7 +186,14 @@ python -m pytest tests         # 27 tests
 python src/scorer.py predictions.jsonl
 ```
 
-`run.ipynb` runs the baseline, training and evaluation on a T4 (Colab or Kaggle).
+`run.ipynb` runs the baseline, training and evaluation on a T4 (Colab or Kaggle): setup, a precision check, then `pipeline.py`.
+
+To reproduce the test scores from the published adapter:
+
+```
+python src/predict.py --adapter {{hf_model}} --out results/check.jsonl
+python src/scorer.py results/check.jsonl
+```
 
 ## Tools used
 

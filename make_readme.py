@@ -83,12 +83,31 @@ def reading():
     return lines[0] + ":\n\n| Count | Kind |\n|---:|---|\n" + "\n".join(f"| {l[:3].strip()} | {l[5:].strip()} |" for l in lines[1:])
 
 
+def verdict():
+    sys.path.insert(0, "src")
+    from common import entities, load_split
+    from scorer import bootstrap, read_predictions, score
+    gold = [entities(r["words"], r["ner"]) for r in load_split("raw/hi.zip", "test")]
+    rows = []
+    for run in ("filtered_s1", "filtered_s2"):
+        if not os.path.exists(f"results/{run}.jsonl"): continue
+        a, pa = score(gold, read_predictions(f"results/{run}.jsonl")); b, pb = score(gold, read_predictions("results/base_test_few.jsonl"))
+        lo, hi = bootstrap(pa, pb); rows.append((run, a["ALL"]["f1"] - b["ALL"]["f1"], lo, hi))
+    if not rows: return "Pending."
+    ok = all(lo > 0 for _, _, lo, _ in rows)
+    parts = "; ".join(f"{r}: {d:+.3f} (interval {lo:+.3f} to {hi:+.3f})" for r, d, lo, hi in rows)
+    return ("Yes. " if ok else "Not for every run. ") + f"Gain over the 4-shot baseline, {parts}. " + ("The whole interval is above zero for every run." if ok else "")
+
+
+HF_MODEL = os.environ.get("HF_MODEL", "<huggingface user>/gemma-3-1b-hindi-ner-json-lora")
+DONE = all(os.path.exists(f"results/{k}.jsonl") for k, _ in SYSTEMS)
+STATUS = "" if DONE else "**Status: in progress.** Runs whose files are not in `results/` yet are missing from the tables."
 text = open("README.template.md", encoding="utf8").read()
 for k in ("validation_rules", "train_leakage", "train_filters"): text = text.replace("{{" + k + "}}", table(k))
 for n in ("train", "train_unfiltered", "validation"): text = text.replace("{{row_" + n + "}}", row(n))
 text = text.replace("{{pool}}", f"{s['train_filters'][-1]['left']:,}")
 repl = {"results_table": results_table, "comparisons": comparisons, "training_table": training_table, "cost_table": cost_table,
-        "error_tables": error_tables, "reading": reading, "train_loss_filtered_s1": lambda: train_loss("filtered_s1")}
+        "error_tables": error_tables, "reading": reading, "verdict": verdict, "status": lambda: STATUS, "hf_model": lambda: HF_MODEL, "train_loss_filtered_s1": lambda: train_loss("filtered_s1")}
 for k, fn in repl.items():
     if "{{" + k + "}}" in text: text = text.replace("{{" + k + "}}", fn())
 left = re.findall(r"\{\{\w+\}\}", text)
