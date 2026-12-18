@@ -50,16 +50,22 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--fp16", action="store_true", help="float16 autocast; weights and LoRA stay float32")
     ap.add_argument("--max-steps", type=int, default=-1, help="for timing runs only")
+    ap.add_argument("--fp16-weights", action="store_true", help="keep the frozen base weights in float16 (for 4 GB GPUs); LoRA stays float32")
+    ap.add_argument("--grad-ckpt", action="store_true", help="gradient checkpointing, to save memory")
     a = ap.parse_args()
     set_seed(a.seed)
     tok = AutoTokenizer.from_pretrained(a.model)
     if tok.pad_token_id is None: tok.pad_token = tok.eos_token
     # Weights stay float32 (the T4 has no native bfloat16). With --fp16 the matrix
     # products run in float16 under autocast; src/check_precision.py checks that this is safe.
-    model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.float32, attn_implementation="eager" if "gemma" in a.model else None)
+    model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.float16 if a.fp16_weights else torch.float32, attn_implementation="eager" if "gemma" in a.model else None)
+    if a.grad_ckpt:
+        model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False}); model.enable_input_require_grads()
     model.config.use_cache = False
     model = get_peft_model(model, LoraConfig(r=a.rank, lora_alpha=2 * a.rank, lora_dropout=0.05, task_type="CAUSAL_LM",
         target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]))
+    for p in model.parameters():
+        if p.requires_grad: p.data = p.data.float()  # LoRA weights train in float32 whatever the base dtype
     model.print_trainable_parameters()
 
     def load(path):

@@ -59,15 +59,29 @@ def main():
         sh(name, f"src/predict.py --shots {shots} --out results/{name}.jsonl", f"results/{name}.jsonl")
         score(name); score(name, lenient=True)
     pack("baseline", ["results"])
-    # Parts 3 and 4: training runs, each followed by its test predictions.
-    for kind, seed in (("filtered", 1), ("unfiltered", 1), ("filtered", 2)):
-        run = f"{kind}_s{seed}"
-        data = " --train data/train_unfiltered.jsonl" if kind == "unfiltered" else ""
-        sh(f"train_{run}", f"src/train.py --epochs 1 {FP16} --seed {seed} --out runs/{run}{data}", f"runs/{run}/training_log.json")
-        subprocess.call(f"rm -rf runs/{run}/ckpt", shell=True)
-        sh(f"test_{run}", f"src/predict.py --adapter runs/{run} --out results/{run}.jsonl", f"results/{run}.jsonl")
-        score(run, baseline=best)
-        pack(run, ["results", f"runs/{run}"])
+    # Parts 3 and 4: training runs, each followed by its test predictions. With two GPUs
+    # (Kaggle T4 x2) the runs that are not done yet go two at a time, one per GPU.
+    import torch
+    gpus = max(1, torch.cuda.device_count())
+    todo = [(k, s) for k, s in (("filtered", 1), ("unfiltered", 1), ("filtered", 2)) if not os.path.exists(f"results/{k}_s{s}.jsonl")]
+    for i in range(0, len(todo), gpus):
+        group, procs = todo[i:i + gpus], []
+        for gpu, (kind, seed) in enumerate(group):
+            run = f"{kind}_s{seed}"
+            data = " --train data/train_unfiltered.jsonl" if kind == "unfiltered" else ""
+            steps = [] if os.path.exists(f"runs/{run}/training_log.json") else [f"src/train.py --epochs 1 {FP16} --seed {seed} --out runs/{run}{data} > logs/train_{run}.log 2>&1"]
+            steps.append(f"src/predict.py --adapter runs/{run} --out results/{run}.jsonl > logs/test_{run}.log 2>&1")
+            cmd = " && ".join(f"{sys.executable} {c}" for c in steps)
+            print(f"run {run} on GPU {gpu}", flush=True)
+            procs.append((run, subprocess.Popen(cmd, shell=True, env={**os.environ, "CUDA_VISIBLE_DEVICES": str(gpu)})))
+        for run, p in procs:
+            code = p.wait()
+            print(f"  {run}: exit {code}", flush=True)
+            subprocess.call(f"rm -rf runs/{run}/ckpt", shell=True)
+            if code == 0:
+                score(run, baseline=best)
+                pack(run, ["results", f"runs/{run}"])
+        if any(p.returncode for _, p in procs): raise SystemExit("a run failed, see logs/")
     print("all stages done")
 
 
