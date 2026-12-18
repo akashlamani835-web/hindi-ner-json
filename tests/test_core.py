@@ -68,3 +68,14 @@ def test_lenient_only_strips_a_code_fence():
     assert parse(fenced) is None and parse(fenced, lenient=True) == [{"text": "भारत", "type": "LOC"}]
     assert parse('Here: {"entities": []}', lenient=True) is None
     assert score([G], [fenced.replace("भारत", "वाशिंगटन")], lenient=True)[0]["LOC"]["tp"] == 1
+
+
+def test_error_kinds():
+    from errors import kinds
+    s = "वाशिंगटन में रूसी व्यापार संघ और मोदी"
+    gold = G + [{"text": "मोदी", "type": "PER"}]
+    pred = [{"text": "वाशिंगटन", "type": "ORG"}, {"text": "व्यापार संघ", "type": "ORG"}, {"text": "में", "type": "LOC"}, {"text": "दिल्ली", "type": "LOC"}]
+    got = sorted(k for k, _, _ in kinds(s, gold, pred))
+    assert got == ["boundary", "missed", "not_copied", "spurious", "type"]
+    assert kinds(s, gold, None) == [("invalid", None, None)]
+    assert kinds(s, gold, gold) == []
