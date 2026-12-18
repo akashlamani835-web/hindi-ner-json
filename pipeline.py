@@ -82,6 +82,14 @@ def main():
                 score(run, baseline=best)
                 pack(run, ["results", f"runs/{run}"])
         if any(p.returncode for _, p in procs): raise SystemExit("a run failed, see logs/")
+    # Same-machine check: the seed 1 adapter (trained on Colab) is downloaded from the GitHub
+    # release and run here, so every system can be compared on one software setup.
+    subprocess.call(f"{sys.executable} -c \"import torch, transformers, peft, sys; print(sys.version.split()[0], torch.__version__, transformers.__version__, peft.__version__, torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'cpu')\" > logs/env_{os.uname().nodename}.txt", shell=True)
+    if not os.path.exists("runs/filtered_s1/adapter_model.safetensors") and not os.path.exists("results/filtered_s1_here.jsonl"):
+        subprocess.call("curl -sL -o s1.zip https://github.com/akashlamani835-web/hindi-ner-json/releases/download/adapter-filtered-s1/adapter_filtered_s1.zip && python -m zipfile -e s1.zip runs_release && rm s1.zip", shell=True)
+        sh("test_filtered_s1_here", "src/predict.py --adapter runs_release/filtered_s1 --out results/filtered_s1_here.jsonl", "results/filtered_s1_here.jsonl")
+        score("filtered_s1_here", baseline=best)
+        pack("filtered_s1_here", ["results", "logs"])
     print("all stages done")
 
 
