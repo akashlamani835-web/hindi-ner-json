@@ -9,6 +9,13 @@ training on machine-made labels and testing on the hand-labelled test split.
 
 Author: Akash Lamani. Resume: [link](https://drive.google.com/file/d/1BuzwhvvW1FnoEISyGKsjd_-_9rVj9kAr/view)
 
+| Deliverable | Where |
+|---|---|
+| Fine-tuned adapter, with model card | {{model_link}} · [MODEL_CARD.md](MODEL_CARD.md) |
+| Processed training set, with dataset card | {{data_link}} · [DATASET_CARD.md](DATASET_CARD.md) |
+| Test predictions (one line per test row, in test order) | [`predictions.jsonl`](predictions.jsonl) |
+| Data preparation, training, evaluation code and the scorer | `src/`, `pipeline.py`, `run.ipynb` |
+
 ## The data, checked against its card
 
 The dataset is pinned to revision `9d4f21ac57d11ed4f9ea64854fdc9f5618e61acc` of the Hub repo.
@@ -188,9 +195,10 @@ python src/scorer.py predictions.jsonl
 
 `run.ipynb` runs the baseline, training and evaluation on a T4 (Colab or Kaggle): setup, a precision check, then `pipeline.py`.
 
-To reproduce the test scores from the published adapter:
+To reproduce the test scores from the published adapter (download and unzip it first if you use the GitHub release):
 
 ```
+curl -LO https://github.com/akashlamani835-web/hindi-ner-json/releases/download/adapter-filtered-s1/adapter_filtered_s1.zip && unzip adapter_filtered_s1.zip
 python src/predict.py --adapter {{hf_model}} --out results/check.jsonl
 python src/scorer.py results/check.jsonl
 ```

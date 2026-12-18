@@ -107,7 +107,9 @@ for k in ("validation_rules", "train_leakage", "train_filters"): text = text.rep
 for n in ("train", "train_unfiltered", "validation"): text = text.replace("{{row_" + n + "}}", row(n))
 text = text.replace("{{pool}}", f"{s['train_filters'][-1]['left']:,}")
 repl = {"results_table": results_table, "comparisons": comparisons, "training_table": training_table, "cost_table": cost_table,
-        "error_tables": error_tables, "reading": reading, "verdict": verdict, "status": lambda: STATUS, "hf_model": lambda: HF_MODEL, "train_loss_filtered_s1": lambda: train_loss("filtered_s1")}
+        "error_tables": error_tables, "reading": reading, "verdict": verdict, "status": lambda: STATUS, "hf_model": lambda: HF_MODEL if os.environ.get("HF_MODEL") else "filtered_s1",
+        "model_link": lambda: f"[Hugging Face](https://huggingface.co/{HF_MODEL})" if os.environ.get("HF_MODEL") else "[GitHub release download](https://github.com/akashlamani835-web/hindi-ner-json/releases/download/adapter-filtered-s1/adapter_filtered_s1.zip)",
+        "data_link": lambda: f"[Hugging Face](https://huggingface.co/datasets/{os.environ['HF_DATA']})" if os.environ.get("HF_DATA") else "[`data/`](data/)", "train_loss_filtered_s1": lambda: train_loss("filtered_s1")}
 for k, fn in repl.items():
     if "{{" + k + "}}" in text: text = text.replace("{{" + k + "}}", fn())
 left = re.findall(r"\{\{\w+\}\}", text)

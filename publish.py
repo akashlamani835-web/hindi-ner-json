@@ -25,7 +25,7 @@ tags: [ner, hindi, lora, json]
 
 Returns `{{"entities": [{{"text": ..., "type": "PER|ORG|LOC"}}]}}` for a Hindi sentence.
 LoRA adapter (rank {log['args']['rank']}, all attention and MLP projections) on `google/gemma-3-1b-it`
-(loaded from the identical ungated copy `unsloth/gemma-3-1b-it`), trained on {log['train_rows']:,} filtered rows of
+(loaded from the ungated copy `unsloth/gemma-3-1b-it` (same licence; its weights file has the same size as Google's)), trained on {log['train_rows']:,} filtered rows of
 naamapadam (Hindi) for {log['args']['epochs']} epoch, seed {log['args']['seed']}, on one {log['gpu']} in {log['train_seconds'] / 60:.0f} minutes.
 Checkpoint chosen by validation loss ({log['best_validation_loss']:.4f}, {log['best_checkpoint']}); the validation set contains no test sentence.
 
