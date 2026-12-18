@@ -45,7 +45,7 @@ def main():
     ap.add_argument("--accum", type=int, default=4, help="forward passes per optimiser step (effective batch = batch x accum)")
     ap.add_argument("--rank", type=int, default=16)
     ap.add_argument("--max-len", type=int, default=768)
-    ap.add_argument("--evals", type=int, default=8, help="validation checks per run")
+    ap.add_argument("--evals", type=int, default=5, help="validation checks per run")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--fp16", action="store_true", help="float16 autocast; weights and LoRA stay float32")
     ap.add_argument("--max-steps", type=int, default=-1, help="for timing runs only")
@@ -72,7 +72,7 @@ def main():
     every = max(1, steps // a.evals)
     trainer = Trainer(model=model, data_collator=collate(tok), train_dataset=train, eval_dataset=val, args=TrainingArguments(
         output_dir=a.out + "/ckpt", seed=a.seed, num_train_epochs=a.epochs, learning_rate=a.lr, per_device_train_batch_size=a.batch, gradient_accumulation_steps=a.accum,
-        per_device_eval_batch_size=2 * a.batch, eval_accumulation_steps=None, warmup_steps=max(1, steps // 20), lr_scheduler_type="cosine", weight_decay=0.0, max_grad_norm=1.0,
+        per_device_eval_batch_size=a.batch, prediction_loss_only=True, warmup_steps=max(1, steps // 20), lr_scheduler_type="cosine", weight_decay=0.0, max_grad_norm=1.0,
         logging_steps=max(1, every // 5), eval_strategy="steps", eval_steps=every, save_strategy="steps", save_steps=every, save_total_limit=2,
         load_best_model_at_end=True, metric_for_best_model="eval_loss", greater_is_better=False, report_to="none", remove_unused_columns=False, fp16=a.fp16, bf16=False, max_steps=a.max_steps))
     start = time.time()
