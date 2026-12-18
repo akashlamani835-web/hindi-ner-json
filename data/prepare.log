@@ -1,0 +1,22 @@
+-- validation
+same sentence as a test row                                removed     359  left   13101
+near-duplicate of a test row                               removed      36  left   13065
+duplicate inside validation                                removed      13  left   13052
+-- train, leakage
+same sentence as a test row                                removed      49  left  985738
+near-duplicate of a test row                               removed     480  left  985258
+same sentence as a validation row                          removed    1909  left  983349
+near-duplicate of a validation row                         removed   11740  left  971609
+-- train, label noise
+copies of one sentence with different entities             removed    6969  left  964640
+duplicate, first copy kept                                 removed   55711  left  908929
+shorter than 4 or longer than 60 tokens                    removed   32217  left  876712
+entity starts or ends with a function word or punctuation  removed   23225  left  853487
+entity longer than 8 tokens or crossing a sentence end     removed    5597  left  847890
+labels a word that is an entity under 10% of the time      removed   43611  left  804279
+type differs from the type that form has 95% of the time   removed    6454  left  797825
+leaves out a form that is an entity 80% of the time        removed   53809  left  744016
+train {'rows': 16000, 'no_entities': 1777, 'entities': {'PER': 11103, 'ORG': 9235, 'LOC': 10791}, 'avg_tokens': 20.52}
+train_unfiltered {'rows': 16000, 'no_entities': 1610, 'entities': {'LOC': 11449, 'ORG': 10952, 'PER': 12342}, 'avg_tokens': 22.09}
+validation {'rows': 1000, 'no_entities': 99, 'entities': {'LOC': 772, 'ORG': 733, 'PER': 861}, 'avg_tokens': 23.65}
+SAME_TRAIN

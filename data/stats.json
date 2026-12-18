@@ -1,0 +1,165 @@
+{
+ "rows": {
+  "train": 985787,
+  "val": 13460,
+  "test": 867
+ },
+ "validation_rules": [
+  {
+   "rule": "same sentence as a test row",
+   "removed": 359,
+   "left": 13101
+  },
+  {
+   "rule": "near-duplicate of a test row",
+   "removed": 36,
+   "left": 13065
+  },
+  {
+   "rule": "duplicate inside validation",
+   "removed": 13,
+   "left": 13052
+  }
+ ],
+ "train_leakage": [
+  {
+   "rule": "same sentence as a test row",
+   "removed": 49,
+   "left": 985738
+  },
+  {
+   "rule": "near-duplicate of a test row",
+   "removed": 480,
+   "left": 985258
+  },
+  {
+   "rule": "same sentence as a validation row",
+   "removed": 1909,
+   "left": 983349
+  },
+  {
+   "rule": "near-duplicate of a validation row",
+   "removed": 11740,
+   "left": 971609
+  }
+ ],
+ "train_filters": [
+  {
+   "rule": "copies of one sentence with different entities",
+   "removed": 6969,
+   "left": 964640
+  },
+  {
+   "rule": "duplicate, first copy kept",
+   "removed": 55711,
+   "left": 908929
+  },
+  {
+   "rule": "shorter than 4 or longer than 60 tokens",
+   "removed": 32217,
+   "left": 876712
+  },
+  {
+   "rule": "entity starts or ends with a function word or punctuation",
+   "removed": 23225,
+   "left": 853487
+  },
+  {
+   "rule": "entity longer than 8 tokens or crossing a sentence end",
+   "removed": 5597,
+   "left": 847890
+  },
+  {
+   "rule": "labels a word that is an entity under 10% of the time",
+   "removed": 43611,
+   "left": 804279
+  },
+  {
+   "rule": "type differs from the type that form has 95% of the time",
+   "removed": 6454,
+   "left": 797825
+  },
+  {
+   "rule": "leaves out a form that is an entity 80% of the time",
+   "removed": 53809,
+   "left": 744016
+  }
+ ],
+ "surface_forms": {
+  "labelled under 10% of the time": 1704,
+  "labelled at least 80% of the time": 2926,
+  "one type at least 95% of the time": 6829,
+  "examples_common": [
+   "राज्य",
+   "देश",
+   "उन्होंने",
+   "सरकार",
+   "पुलिस",
+   "केंद्रीय",
+   "राष्ट्रपति",
+   "पार्टी",
+   "मुख्यमंत्री",
+   "राष्ट्रीय",
+   "प्रधानमंत्री",
+   "उत्तर",
+   "दक्षिण",
+   "रक्षा",
+   "संयुक्त",
+   "वित्त",
+   "कंपनी",
+   "श्री",
+   "संसद",
+   "मंत्री",
+   "मैं",
+   "केन्द्रीय",
+   "पूर्व",
+   "कृषि",
+   "ए",
+   "कोविड",
+   "उनके",
+   "भाषा",
+   "गया",
+   "किसान",
+   "मध्य",
+   "अरब",
+   "पीएम",
+   "संविधान",
+   "कैबिनेट",
+   "संगठन",
+   "पूर्वी",
+   "यहां",
+   "ली",
+   "प्रधान"
+  ]
+ },
+ "train": {
+  "rows": 16000,
+  "no_entities": 1777,
+  "entities": {
+   "PER": 11103,
+   "ORG": 9235,
+   "LOC": 10791
+  },
+  "avg_tokens": 20.52
+ },
+ "train_unfiltered": {
+  "rows": 16000,
+  "no_entities": 1610,
+  "entities": {
+   "LOC": 11449,
+   "ORG": 10952,
+   "PER": 12342
+  },
+  "avg_tokens": 22.09
+ },
+ "validation": {
+  "rows": 1000,
+  "no_entities": 99,
+  "entities": {
+   "LOC": 772,
+   "ORG": 733,
+   "PER": 861
+  },
+  "avg_tokens": 23.65
+ }
+}

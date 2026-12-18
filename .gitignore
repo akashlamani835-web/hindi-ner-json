@@ -1,0 +1,7 @@
+.venv/
+raw/
+runs/
+__pycache__/
+.pytest_cache/
+*.tgz
+smoke/
