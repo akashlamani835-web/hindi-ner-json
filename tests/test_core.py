@@ -61,3 +61,10 @@ def test_bootstrap_of_identical_systems_is_zero():
     assert bootstrap(per, per, n=50) == (0, 0)
     lo, hi = bootstrap(per, n=200)
     assert lo < 2 / 3 < hi
+
+
+def test_lenient_only_strips_a_code_fence():
+    fenced = '```json\n{"entities": [{"text": "भारत", "type": "LOC"}]}\n```'
+    assert parse(fenced) is None and parse(fenced, lenient=True) == [{"text": "भारत", "type": "LOC"}]
+    assert parse('Here: {"entities": []}', lenient=True) is None
+    assert score([G], [fenced.replace("भारत", "वाशिंगटन")], lenient=True)[0]["LOC"]["tp"] == 1
