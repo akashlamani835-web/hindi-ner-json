@@ -7,7 +7,7 @@ Task: fine-tune an open model with fewer than 2B parameters to return
 [ai4bharat/naamapadam](https://huggingface.co/datasets/ai4bharat/naamapadam) (config `hi`),
 training on machine-made labels and testing on the hand-labelled test split.
 
-Author: Akash Lamani. Resume: [link](https://drive.google.com/file/d/1BuzwhvvW1FnoEISyGKsjd_-_9rVj9kAr/view)
+Author: Akash Lamani. Resume: [Akash_Lamani_Resume.pdf](https://github.com/akashlamani835-web/hindi-ner-json/releases/download/adapter-filtered-s1/Akash_Lamani_Resume.pdf)
 
 | Deliverable | Where |
 |---|---|
