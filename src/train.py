@@ -2,6 +2,7 @@
 which contains no test sentence. The test split is never opened here."""
 import os
 os.environ.setdefault("USE_HUB_KERNELS", "NO")  # no downloaded kernels: same code path on every machine
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")  # less fragmentation on a 15 GB T4
 import argparse, json, time
 
 import torch
@@ -41,8 +42,8 @@ def main():
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--epochs", type=float, default=2)
     ap.add_argument("--lr", type=float, default=2e-4)
-    ap.add_argument("--batch", type=int, default=4, help="sentences per forward pass")
-    ap.add_argument("--accum", type=int, default=4, help="forward passes per optimiser step (effective batch = batch x accum)")
+    ap.add_argument("--batch", type=int, default=2, help="sentences per forward pass")
+    ap.add_argument("--accum", type=int, default=8, help="forward passes per optimiser step (effective batch = batch x accum)")
     ap.add_argument("--rank", type=int, default=16)
     ap.add_argument("--max-len", type=int, default=768)
     ap.add_argument("--evals", type=int, default=5, help="validation checks per run")
