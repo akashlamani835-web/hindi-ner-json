@@ -13,3 +13,4 @@ runs/*/chat_template.jinja
 runs/*/tokenizer_config.json
 *.zip
 kaggle_out/
+kaggle_fix/

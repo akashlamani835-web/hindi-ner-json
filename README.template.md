@@ -109,6 +109,29 @@ Paired bootstrap over test sentences (2,000 resamples, seed 0):
 
 **Is the gain larger than the noise?** {{verdict}}
 
+### Ablation: does the label-noise filtering help?
+
+Only the training data differs: 16,000 rows after the eight label-noise rules, or 16,000 rows from the same pool before them
+(test and validation leakage is removed from both). Same model, prompt, settings, seed and machine.
+
+* Filtered beats unfiltered by **+0.015 F1** with seed 1 (paired 95% interval +0.000 to +0.031), and by +0.005 with seed 2 (interval -0.009 to +0.020).
+* The two seeds on the same filtered data differ by 0.010 (interval -0.005 to +0.025), about as much as filtering changes the score.
+* So the filtering gives a small gain that is at the edge of the noise. It is clearest for LOC (0.817 against 0.774) and ORG (0.685 against 0.672); unfiltered data is slightly better for PER (0.814 against 0.806).
+* The unfiltered run has the *lowest* validation loss (0.1062 against 0.1176). The validation labels are machine-made too, so a model that learns their noise looks better on them. Validation loss on noisy labels is therefore a poor guide for comparing data choices, though it still serves to pick a checkpoint within one run.
+
+### Runs on two machines
+
+The seed 1 run was trained on Google Colab; the seed 2 and ablation runs were trained on Kaggle when the Colab GPU quota ran out.
+Both are Tesla T4 GPUs with the same code and library versions, except PyTorch (Kaggle: 2.11.0 with CUDA 13, `logs/env_*.txt`).
+
+On Kaggle, 3 of the 27 batches of 32 sentences came back as garbage text (starting with `â€™`) for **every** model, always the
+same 96 rows (`results/kaggle_broken_rows.json`). The other 771 outputs of the seed 1 adapter were byte-identical to Colab's.
+So this is an inference problem with padded batches in that setup, not a property of the models. Those 96 rows were run again
+one sentence at a time (no padding) for every Kaggle system, keeping all other rows as they were (`src/predict.py --redo-rows`).
+Control: after this, the seed 1 adapter's 867 Kaggle outputs are identical to its Colab outputs, so the Kaggle numbers above are
+comparable with the Colab one. The raw Kaggle files are kept (`results/*_s?.jsonl`, F1 {{f1_s1_kaggle_raw}} for seed 1 with 96 invalid outputs)
+next to the re-run ones (`results/*_fixed.jsonl`).
+
 ### Baseline
 
 The base model was run with two prompts, zero-shot and 4-shot (`src/prompts.py`), on 500 validation sentences;
@@ -172,8 +195,11 @@ What each kind needs:
 * The zero-shot prompt: the base model ignores "no markdown" and fences every answer (strict F1 0).
 * Training with 16 or 4 sentences per pass ran out of GPU memory (details above).
 * Kaggle was not used: its GPUs need a verified phone number. The runs used free Google Colab T4 sessions.
-* A Colab session ended during the ablation run (step 574 of 1,000); the run was restarted from the start on a new session. Finished results had already been saved.
-* The checkpoint is chosen by validation loss on machine-made labels, which are noisy; validation F1 would be closer to the goal but costs a full decoding pass per check.
+* Two free Colab sessions ended in the middle of the ablation run (the first at step 574 of 1,000, the second about 40 minutes after it started), and then the free GPU quota ran out. The ablation and the second seed were run on Kaggle instead.
+* On Kaggle, batched inference corrupted 3 batches out of 27 for every model; the fix and the control are described above. The first Kaggle attempt also lost its outputs because they were written outside `/kaggle/working`; only the logged scores survived, so it was run again.
+* Training on the laptop's 4 GB GTX 1650 (float16 weights, gradient checkpointing, 1 sentence per pass) works but takes 57 seconds per step, about 16 hours per run, so it was not used.
+* The Hugging Face Hub sign-up could not be completed (its CAPTCHA step never finished in any browser tried), so the adapters and the data are published as GitHub release files and in `data/`, with the same model and dataset cards.
+* The checkpoint is chosen by validation loss on machine-made labels, which are noisy (see the ablation); validation F1 would be closer to the goal but costs a full decoding pass per check. In all three runs the last checkpoint was the best, so one epoch is probably too short.
 * The label-noise rules were judged by reading their removed examples (`data/rule_examples.json`), not by a hand-labelled sample, so their precision is not measured.
 
 ## With one more week, and with a bigger GPU

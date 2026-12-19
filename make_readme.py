@@ -9,8 +9,13 @@ row = lambda n: f"| `data/{n}.jsonl` | {s[n]['rows']:,} | {s[n]['no_entities']:,
 f = lambda x: f"{x:.3f}"
 
 SYSTEMS = [("base_test_zero", "Base model, zero-shot"), ("base_test_few", "Base model, 4-shot (**baseline**)"),
-           ("filtered_s1", "LoRA, filtered data, seed 1"), ("filtered_s2", "LoRA, filtered data, seed 2"),
-           ("unfiltered_s1", "LoRA, unfiltered data, seed 1 (ablation)")]
+           ("filtered_s1", "LoRA, filtered data, seed 1, Colab (**submitted** `predictions.jsonl`)"),
+           ("filtered_s1_here_fixed", "LoRA, filtered data, seed 1, re-run on Kaggle"),
+           ("filtered_s2_fixed", "LoRA, filtered data, seed 2, Kaggle"),
+           ("unfiltered_s1_fixed", "LoRA, unfiltered data, seed 1, Kaggle (ablation)")]
+RUNS = ["filtered_s1", "filtered_s2", "unfiltered_s1"]
+COST = [("base_test_zero", "Base model, zero-shot"), ("base_test_few", "Base model, 4-shot"), ("filtered_s1", "LoRA, seed 1 (Colab)"),
+        ("filtered_s1_here", "LoRA, seed 1 (Kaggle)"), ("filtered_s2", "LoRA, seed 2 (Kaggle)"), ("unfiltered_s1", "LoRA, unfiltered (Kaggle)")]
 
 
 def results_table():
@@ -39,15 +44,20 @@ def paired(a, b):
 def comparisons():
     have = lambda k: os.path.exists(f"results/{k}.jsonl")
     out = []
-    for a, b, what in (("filtered_s1", "base_test_few", "Fine-tuned (seed 1) minus baseline"), ("filtered_s2", "base_test_few", "Fine-tuned (seed 2) minus baseline"),
-                       ("filtered_s1", "unfiltered_s1", "Filtered minus unfiltered data, seed 1 (ablation)"), ("filtered_s1", "filtered_s2", "Seed 1 minus seed 2 (same data)")):
+    for a, b, what in (("filtered_s1", "base_test_few", "Fine-tuned (seed 1, Colab) minus baseline"),
+                       ("filtered_s1_here_fixed", "base_test_few", "Fine-tuned (seed 1, Kaggle) minus baseline"),
+                       ("filtered_s2_fixed", "base_test_few", "Fine-tuned (seed 2, Kaggle) minus baseline"),
+                       ("filtered_s1_here_fixed", "unfiltered_s1_fixed", "**Ablation:** filtered minus unfiltered data, seed 1, same machine"),
+                       ("filtered_s2_fixed", "unfiltered_s1_fixed", "Filtered (seed 2) minus unfiltered (seed 1), same machine"),
+                       ("filtered_s1_here_fixed", "filtered_s2_fixed", "Seed 1 minus seed 2, same data, same machine"),
+                       ("filtered_s1", "filtered_s1_here_fixed", "Control: the same seed 1 adapter, Colab minus Kaggle")):
         if have(a) and have(b): out.append(f"| {what} | {paired(a, b)} |")
     return "| Difference in overall F1 | Value |\n|---|---|\n" + "\n".join(out)
 
 
 def training_table():
     out = ["| Run | Train rows | GPU | Training time | Peak GPU memory | Validation loss by step | Chosen checkpoint |", "|---|---:|---|---:|---:|---|---|"]
-    for key, _ in SYSTEMS[2:]:
+    for key in RUNS:
         t = J(f"runs/{key}/training_log.json")
         if not t: continue
         ev = ", ".join(f"{x['step']}: {x['eval_loss']:.4f}" for x in t["log"] if "eval_loss" in x)
@@ -62,7 +72,7 @@ def train_loss(key):
 
 def cost_table():
     out = ["| System | Tokens per test sentence (sentence only) | Test split, whole run | Outputs cut at 512 tokens |", "|---|---:|---:|---:|"]
-    for key, name in SYSTEMS:
+    for key, name in COST:
         m = J(f"results/{key}.jsonl.meta.json")
         if m: out.append(f"| {name} | {m['avg_sentence_tokens']} | {m['seconds'] / 60:.1f} min on {m['gpu']} | {m['hit_length_limit']} |")
     return "\n".join(out)
@@ -89,18 +99,21 @@ def verdict():
     from scorer import bootstrap, read_predictions, score
     gold = [entities(r["words"], r["ner"]) for r in load_split("raw/hi.zip", "test")]
     rows = []
-    for run in ("filtered_s1", "filtered_s2"):
+    for run in ("filtered_s1", "filtered_s1_here_fixed", "filtered_s2_fixed"):
         if not os.path.exists(f"results/{run}.jsonl"): continue
         a, pa = score(gold, read_predictions(f"results/{run}.jsonl")); b, pb = score(gold, read_predictions("results/base_test_few.jsonl"))
         lo, hi = bootstrap(pa, pb); rows.append((run, a["ALL"]["f1"] - b["ALL"]["f1"], lo, hi))
     if not rows: return "Pending."
     ok = all(lo > 0 for _, _, lo, _ in rows)
-    parts = "; ".join(f"{r}: {d:+.3f} (interval {lo:+.3f} to {hi:+.3f})" for r, d, lo, hi in rows)
+    parts = "; ".join(f"`{r}`: {d:+.3f} (interval {lo:+.3f} to {hi:+.3f})" for r, d, lo, hi in rows)
     return ("Yes. " if ok else "Not for every run. ") + f"Gain over the 4-shot baseline, {parts}. " + ("The whole interval is above zero for every run." if ok else "")
 
 
 HF_MODEL = os.environ.get("HF_MODEL", "<huggingface user>/gemma-3-1b-hindi-ner-json-lora")
 DONE = all(os.path.exists(f"results/{k}.jsonl") for k, _ in SYSTEMS)
+def numbers(key):
+    r = J(f"results/{key}.score.json")
+    return f"{r['ALL']['f1']:.3f}" if r else "?"
 STATUS = "" if DONE else "**Status: in progress.** Runs whose files are not in `results/` yet are missing from the tables."
 text = open("README.template.md", encoding="utf8").read()
 for k in ("validation_rules", "train_leakage", "train_filters"): text = text.replace("{{" + k + "}}", table(k))
@@ -108,6 +121,7 @@ for n in ("train", "train_unfiltered", "validation"): text = text.replace("{{row
 text = text.replace("{{pool}}", f"{s['train_filters'][-1]['left']:,}")
 repl = {"results_table": results_table, "comparisons": comparisons, "training_table": training_table, "cost_table": cost_table,
         "error_tables": error_tables, "reading": reading, "verdict": verdict, "status": lambda: STATUS, "hf_model": lambda: HF_MODEL if os.environ.get("HF_MODEL") else "filtered_s1",
+        "f1_s1": lambda: numbers("filtered_s1"), "f1_s1_kaggle_raw": lambda: numbers("filtered_s1_here"),
         "model_link": lambda: f"[Hugging Face](https://huggingface.co/{HF_MODEL})" if os.environ.get("HF_MODEL") else "[GitHub release download](https://github.com/akashlamani835-web/hindi-ner-json/releases/download/adapter-filtered-s1/adapter_filtered_s1.zip)",
         "data_link": lambda: f"[Hugging Face](https://huggingface.co/datasets/{os.environ['HF_DATA']})" if os.environ.get("HF_DATA") else "[`data/`](data/)", "train_loss_filtered_s1": lambda: train_loss("filtered_s1")}
 for k, fn in repl.items():
