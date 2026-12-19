@@ -11,7 +11,7 @@ Author: Akash Lamani. Resume: [Akash_Lamani_Resume.pdf](https://github.com/akash
 
 | Deliverable | Where |
 |---|---|
-| Fine-tuned adapter, with model card | [GitHub release download](https://github.com/akashlamani835-web/hindi-ner-json/releases/download/adapter-filtered-s1/adapter_filtered_s1.zip) · [MODEL_CARD.md](MODEL_CARD.md) |
+| Fine-tuned adapter, with model card | [GitHub release download](https://github.com/akashlamani835-web/hindi-ner-json/releases/download/adapter-filtered-s1/adapter_filtered_s1.zip) · [MODEL_CARD.md](MODEL_CARD.md). Also: [seed 2](https://github.com/akashlamani835-web/hindi-ner-json/releases/download/adapter-filtered_s2/adapter_filtered_s2.zip), [unfiltered ablation](https://github.com/akashlamani835-web/hindi-ner-json/releases/download/adapter-unfiltered_s1/adapter_unfiltered_s1.zip) |
 | Processed training set, with dataset card | [`data/`](data/) · [DATASET_CARD.md](DATASET_CARD.md) |
 | Test predictions (one line per test row, in test order) | [`predictions.jsonl`](predictions.jsonl) |
 | Data preparation, training, evaluation code and the scorer | `src/`, `pipeline.py`, `run.ipynb` |
@@ -275,7 +275,6 @@ What each kind needs:
 
 * The zero-shot prompt: the base model ignores "no markdown" and fences every answer (strict F1 0).
 * Training with 16 or 4 sentences per pass ran out of GPU memory (details above).
-* Kaggle was not used: its GPUs need a verified phone number. The runs used free Google Colab T4 sessions.
 * Two free Colab sessions ended in the middle of the ablation run (the first at step 574 of 1,000, the second about 40 minutes after it started), and then the free GPU quota ran out. The ablation and the second seed were run on Kaggle instead.
 * On Kaggle, batched inference corrupted 3 batches out of 27 for every model; the fix and the control are described above. The first Kaggle attempt also lost its outputs because they were written outside `/kaggle/working`; only the logged scores survived, so it was run again.
 * Training on the laptop's 4 GB GTX 1650 (float16 weights, gradient checkpointing, 1 sentence per pass) works but takes 57 seconds per step, about 16 hours per run, so it was not used.
