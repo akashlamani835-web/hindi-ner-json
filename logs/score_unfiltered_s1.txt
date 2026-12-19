@@ -1,0 +1,7 @@
+PER  P 0.7992  R 0.7759  F1 0.7874  (tp 613 fp 154 fn 177)
+ORG  P 0.6448  R 0.6362  F1 0.6405  (tp 334 fp 184 fn 191)
+LOC  P 0.7521  R 0.7215  F1 0.7365  (tp 443 fp 146 fn 171)
+ALL  P 0.7417  R 0.7206  F1 0.7310  (tp 1390 fp 484 fn 539)
+invalid outputs 96/867 = 11.07%
+95% bootstrap interval of overall F1: 0.7071 to 0.7541
+F1 gain 0.2737, 95% interval 0.2426 to 0.3023

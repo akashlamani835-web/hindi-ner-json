@@ -90,6 +90,19 @@ def main():
         sh("test_filtered_s1_here", "src/predict.py --adapter runs_release/filtered_s1 --out results/filtered_s1_here.jsonl", "results/filtered_s1_here.jsonl")
         score("filtered_s1_here", baseline=best)
         pack("filtered_s1_here", ["results", "logs"])
+    # Kaggle (PyTorch 2.11) returned 3 corrupted batches of 32 for every model, the same
+    # 96 rows each time. Those rows are run again one sentence at a time (no padding),
+    # for every model, and all other rows are kept as they were.
+    if os.path.exists("results/kaggle_broken_rows.json"):
+        for run, folder in (("filtered_s1_here", "runs_release/filtered_s1"), ("filtered_s2", "runs_release/filtered_s2"), ("unfiltered_s1", "runs_release/unfiltered_s1")):
+            if os.path.exists(f"results/{run}_fixed.jsonl"): continue
+            if not os.path.exists(f"{folder}/adapter_model.safetensors"):
+                name = folder.split("/")[1]
+                tag = {"filtered_s1": "adapter-filtered-s1"}.get(name, f"adapter-{name}")
+                subprocess.call(f"curl -sL -o a.zip https://github.com/akashlamani835-web/hindi-ner-json/releases/download/{tag}/adapter_{name}.zip && {sys.executable} -m zipfile -e a.zip runs_release && rm a.zip", shell=True)
+            sh(f"fix_{run}", f"src/predict.py --adapter {folder} --batch 1 --redo-rows results/kaggle_broken_rows.json --keep results/{run}.jsonl --out results/{run}_fixed.jsonl", f"results/{run}_fixed.jsonl")
+            score(f"{run}_fixed", baseline=best)
+        pack("fixed", ["results", "logs"])
     print("all stages done")
 
 
